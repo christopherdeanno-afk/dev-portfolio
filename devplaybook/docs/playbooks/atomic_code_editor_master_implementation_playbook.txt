@@ -1,0 +1,2539 @@
+ATOMIC_CODE_EDITOR.PY
+
+MASTER IMPLEMENTATION PLAYBOOK
+
+Purpose:
+A tiny, independently executable GUI source-code editor that lives inside the master application, obtains its editable script inventory exclusively from logic_path.py, loads the actual source file selected by the developer, and replaces that source file safely and atomically when SAVE is explicitly pressed.
+
+======================================================================
+0. NAME
+
+Canonical filename:
+
+atomic_code_editor.py
+
+Use the underscore form with no spaces.
+
+Recommended location:
+
+master_app/
+|
+|-- main.py
+|-- logic_path.py
+|
+|-- developer_tools/
+|   |
+|   `-- atomic_code_editor.py
+|
+|-- config/
+|-- debugger/
+|-- strainer/
+|-- expansion/
+|-- gui/
+|-- services/
+`-- ...
+
+It is physically part of the master application repository.
+
+It is logically a standalone developer tool.
+
+It can be executed independently:
+
+python developer_tools/atomic_code_editor.py
+
+======================================================================
+
+1. FUNDAMENTAL PURPOSE
+    ======================================================================
+
+The editor exists to solve one problem:
+
+ALLOW THE DEVELOPER TO EDIT ANY REGISTERED APPLICATION SCRIPT WITHOUT MANUALLY NAVIGATING THE PROJECT TREE.
+
+The workflow is:
+
+launch atomic_code_editor.py
+          |
+          v
+ask logic_path.py for editable scripts
+          |
+          v
+populate dropdown
+          |
+          v
+developer selects script
+          |
+          v
+logic_path supplies canonical file path
+          |
+          v
+editor reads actual file
+          |
+          v
+file contents appear immediately
+          |
+          v
+developer edits text
+          |
+          v
+       SAVE
+          |
+          v
+validate proposed source
+          |
+          v
+construct temporary replacement
+          |
+          v
+verify replacement
+          |
+          v
+atomically replace original
+          |
+          v
+verify saved file
+          |
+          v
+       SUCCESS
+
+======================================================================
+2. WHAT THIS PROGRAM IS NOT
+
+atomic_code_editor.py is NOT:
+
+* a full IDE
+* a clone of VS Code
+* an architecture scanner
+* a filesystem browser
+* a project manager
+* a debugger
+* a compiler
+* a terminal emulator
+* a Git client
+* a package manager
+* an automatic hot-reload engine
+* an AI coding assistant
+* a replacement for logic_path.py
+* a second source of architectural truth
+
+It is deliberately small.
+
+Its job is:
+
+SELECT SCRIPT
+READ SCRIPT
+EDIT SCRIPT
+VALIDATE SCRIPT
+ATOMically SAVE SCRIPT
+
+======================================================================
+3. SINGLE SOURCE OF TRUTH
+
+The editor must never maintain its own hard-coded list of application scripts.
+
+FORBIDDEN:
+
+SCRIPT_LIST = [
+    "database.py",
+    "gui.py",
+    "expansion_a.py"
+]
+
+FORBIDDEN:
+
+scan_every_py_file_in_repository()
+
+FORBIDDEN:
+
+recursively_guess_which_python_files_belong_to_the_program()
+
+Instead:
+
+atomic_code_editor.py
+        |
+        v
+    logic_path.py
+        |
+        v
+authoritative registered modules
+
+The editor asks logic-path:
+
+"Give me every registered script that is permitted to appear
+ in the code editor."
+
+Logic-path returns structured information.
+
+Conceptually:
+
+[
+    {
+        "id": "database_service",
+        "display_name": "database_service",
+        "path": "/master_app/services/database.py"
+    },
+    {
+        "id": "gui_primary",
+        "display_name": "gui_primary",
+        "path": "/master_app/gui/gui_primary.py"
+    }
+]
+
+The editor does not independently decide whether those paths are correct.
+
+======================================================================
+4. LOGIC_PATH API REQUIREMENT
+
+logic_path.py should expose a clean programmatic inspection API.
+
+Conceptually:
+
+get_editable_scripts()
+
+and:
+
+get_component(component_id)
+
+Possible returned data:
+
+component_id
+display_name
+module_path
+role
+status
+editable
+strained
+active
+contract
+
+The editor should only need something conceptually equivalent to:
+
+scripts = logic_path.get_editable_scripts()
+
+Then:
+
+selected = logic_path.get_component(selected_id)
+path = selected.module_path
+
+======================================================================
+5. LOGIC_PATH REMAINS AUTHORITATIVE
+
+The editor must not modify logic-path metadata merely because a source file was edited.
+
+Dependency direction:
+
+logic_path
+    |
+    v
+atomic_code_editor
+
+NOT:
+
+atomic_code_editor
+    |
+    v
+rewrite logic_path architecture
+
+If a developer creates an entirely new architectural component, that component must be registered properly through the normal architecture-development process.
+
+The editor merely edits existing registered source files.
+
+======================================================================
+6. STANDALONE EXECUTION
+
+The editor must be launchable without starting the master application.
+
+Command:
+
+python developer_tools/atomic_code_editor.py
+
+This must NOT cause:
+
+* the primary GUI to start
+* the normal application event loop to start
+* databases to connect unnecessarily
+* API servers to launch
+* schedulers to start
+* workers to spawn
+* ordinary business logic to execute
+
+The only application subsystem it needs architecturally is the safe inspection interface provided by logic_path.py.
+
+======================================================================
+7. INSPECTION-SAFE LOGIC_PATH ACCESS
+
+Because the editor depends on logic-path, logic-path must remain safe to import.
+
+Importing:
+
+import logic_path
+
+must not accidentally launch the application.
+
+The editor should call an inspection-safe function.
+
+Conceptually:
+
+scripts = logic_path.get_editable_scripts()
+
+NOT:
+
+start_application()
+
+NOT:
+
+bootstrap_entire_runtime()
+
+NOT:
+
+initialize_every_service()
+
+======================================================================
+8. RECOMMENDED GUI
+
+The GUI should remain intentionally small.
+
+Conceptual layout:
+
++--------------------------------------------------------------+
+| ATOMIC CODE EDITOR                                           |
++--------------------------------------------------------------+
+| Script: [ database_service                         ▼ ]         |
+|                                                              |
+| File: services/database.py                                   |
+| Status: ACTIVE                                               |
++--------------------------------------------------------------+
+|                                                              |
+|  def connect():                                              |
+|      ...                                                     |
+|                                                              |
+|                                                              |
+|                                                              |
+|                                                              |
+|                                                              |
++--------------------------------------------------------------+
+| Line: 125   Column: 37                MODIFIED                |
++--------------------------------------------------------------+
+| [ RELOAD ]                                      [ SAVE ]     |
++--------------------------------------------------------------+
+
+Minimum controls:
+
+1. Script dropdown.
+2. Read-only canonical path display.
+3. Large multiline text editor.
+4. Dirty/modified indicator.
+5. Reload button.
+6. Save button.
+7. Status/output line.
+
+======================================================================
+9. GUI FRAMEWORK
+
+For a deliberately tiny Python utility, Tkinter is sufficient unless the master application has a mandatory GUI framework.
+
+Advantages:
+
+* ships with standard Python on many installations
+* minimal dependency footprint
+* adequate multiline text widget
+* adequate dropdown
+* adequate buttons
+* simple standalone execution
+
+The architectural specification should not depend permanently on Tkinter, however.
+
+The editor logic should remain separable from the GUI implementation.
+
+Conceptually:
+
+EditorCore
+    |
+    +--> file loading
+    +--> validation
+    +--> hashing
+    +--> atomic replacement
+    +--> logic_path integration
+EditorGUI
+    |
+    +--> dropdown
+    +--> text area
+    +--> buttons
+    +--> status display
+
+======================================================================
+10. STARTUP SEQUENCE
+
+On launch:
+
+atomic_code_editor.py
+        |
+        v
+initialize editor diagnostics
+        |
+        v
+safely import logic_path
+        |
+        v
+request editable script registry
+        |
+        v
+validate returned registry
+        |
+        v
+populate dropdown
+        |
+        v
+display editor window
+
+If logic-path cannot provide a valid editable script list:
+
+FAIL FAST.
+
+Do not open a half-functional editor.
+
+======================================================================
+11. SCRIPT INVENTORY VALIDATION
+
+Before populating the dropdown, validate every returned entry.
+
+Every editable script should have:
+
+component_id
+display_name
+canonical_path
+editable = true
+
+Validate:
+
+* component ID is unique
+* path is absolute or canonically resolvable
+* file exists
+* file is a regular file
+* file is inside the authorized master application root
+* extension is permitted
+* component remains registered
+* duplicate canonical paths do not exist unexpectedly
+
+If registry validation fails:
+
+FATAL ERROR.
+
+Do not silently remove bad entries from the dropdown.
+
+======================================================================
+12. PATH SECURITY / CORRECTNESS RULE
+
+The editor may only edit files explicitly returned as editable by logic-path.
+
+It must not accept arbitrary typed paths.
+
+There should be no general:
+
+Open File...
+
+dialog in the canonical first version.
+
+This prevents the tiny editor from gradually becoming a generic filesystem editor.
+
+Its universe is:
+
+REGISTERED APPLICATION SCRIPTS.
+
+======================================================================
+13. SCRIPT SELECTION
+
+When the developer selects an item:
+
+dropdown selection
+       |
+       v
+obtain component ID
+       |
+       v
+ask logic_path for canonical component information
+       |
+       v
+obtain canonical file path
+       |
+       v
+validate file
+       |
+       v
+read bytes/text
+       |
+       v
+calculate file fingerprint
+       |
+       v
+populate editor
+       |
+       v
+mark CLEAN
+
+Do not rely solely on the path cached when the dropdown was originally populated.
+
+Reconfirm the component through logic-path.
+
+======================================================================
+14. FILE FINGERPRINT
+
+When loading a script, calculate and store a cryptographic fingerprint.
+
+Recommended:
+
+SHA-256
+
+Store:
+
+loaded_component_id
+loaded_path
+loaded_hash
+loaded_mtime_ns
+loaded_size
+loaded_encoding
+
+Purpose:
+
+Detect whether the real file changed externally after being loaded.
+
+======================================================================
+15. WHY EXTERNAL-CHANGE DETECTION MATTERS
+
+Example:
+
+1. Editor loads database.py.
+2. Developer starts editing.
+3. Another process or IDE changes database.py.
+4. Developer presses SAVE in atomic editor.
+
+Without detection, the editor could overwrite newer work.
+
+Therefore SAVE must compare the current on-disk file against the snapshot captured when it was loaded.
+
+If it changed externally:
+
+FAIL THE SAVE.
+
+Example:
+
+SAVE ABORTED
+The target file changed after it was loaded.
+Expected SHA-256:
+ABC...
+Current SHA-256:
+XYZ...
+Original file was NOT modified.
+
+No silent merge.
+
+No automatic conflict resolution.
+
+No guessing.
+
+======================================================================
+16. DIRTY STATE
+
+The editor tracks whether the text buffer differs from the loaded content.
+
+States:
+
+CLEAN
+
+Editor contents exactly match the loaded source.
+
+MODIFIED
+
+Editor contents differ from loaded source.
+
+After successful SAVE:
+
+MODIFIED -> CLEAN
+
+After RELOAD:
+
+MODIFIED -> CLEAN
+
+======================================================================
+17. CHANGING DROPDOWN WITH UNSAVED EDITS
+
+If the user selects another script while the current buffer is MODIFIED:
+
+DO NOT silently discard the changes.
+
+The GUI should explicitly require one of:
+
+SAVE
+DISCARD
+CANCEL
+
+This is not a fallback.
+
+It is an explicit user decision.
+
+======================================================================
+18. RELOAD
+
+RELOAD means:
+
+DISCARD THE CURRENT EDITOR BUFFER AND READ THE ACTUAL SOURCE FILE AGAIN.
+
+Sequence:
+
+press RELOAD
+    |
+    v
+if dirty, explicitly confirm discard
+    |
+    v
+query logic_path again
+    |
+    v
+validate canonical path
+    |
+    v
+read source from disk
+    |
+    v
+calculate new fingerprint
+    |
+    v
+replace editor contents
+    |
+    v
+mark CLEAN
+
+======================================================================
+19. SAVE IS EXPLICIT
+
+Typing does NOT alter the real script.
+
+The real file is modified only when:
+
+SAVE
+
+is explicitly pressed.
+
+No automatic background saves in Version 1.
+
+No save-on-keystroke.
+
+No hidden delayed save timer.
+
+The developer chooses when the source file is replaced.
+
+======================================================================
+20. SAVE TRANSACTION
+
+SAVE must be treated as a transaction.
+
+The intended invariant:
+
+EITHER THE OLD FILE REMAINS COMPLETE
+
+OR
+
+THE NEW FILE EXISTS COMPLETE.
+
+NEVER:
+
+HALF OF THE NEW FILE.
+
+======================================================================
+21. SAVE PIPELINE
+
+Canonical SAVE sequence:
+
+SAVE PRESSED
+    |
+    v
+identify selected component
+    |
+    v
+re-query logic_path
+    |
+    v
+resolve canonical path
+    |
+    v
+verify path matches loaded target
+    |
+    v
+read current on-disk original
+    |
+    v
+verify external-change fingerprint
+    |
+    v
+collect editor text
+    |
+    v
+validate encoding
+    |
+    v
+validate Python syntax
+    |
+    v
+optionally validate module contract
+    |
+    v
+create temporary file in SAME DIRECTORY
+    |
+    v
+write complete proposed source
+    |
+    v
+flush
+    |
+    v
+fsync temporary file
+    |
+    v
+read temporary file back
+    |
+    v
+verify exact content
+    |
+    v
+validate temporary source again
+    |
+    v
+atomically replace original
+    |
+    v
+fsync directory where supported
+    |
+    v
+read final file
+    |
+    v
+verify final content
+    |
+    v
+calculate new fingerprint
+    |
+    v
+mark CLEAN
+    |
+    v
+display SAVE SUCCESSFUL
+
+======================================================================
+22. SAME-DIRECTORY TEMPORARY FILE
+
+The temporary replacement should be created in the same filesystem/directory as the target file whenever possible.
+
+Why?
+
+Atomic rename/replacement guarantees are strongest when source and destination are on the same filesystem.
+
+Conceptually:
+
+services/
+    database.py
+    .database.py.atomic_tmp_ABC123
+
+Then:
+
+os.replace(temp_path, target_path)
+
+The temporary file must never be mistaken for a registered application module.
+
+======================================================================
+23. ATOMIC REPLACEMENT
+
+Use the operating system’s atomic replacement primitive.
+
+In Python, conceptually:
+
+os.replace(temp_path, target_path)
+
+Do not:
+
+1. delete original
+2. create new original
+3. write new contents
+
+That creates a window where the file is missing or incomplete.
+
+The replacement operation should switch:
+
+OLD COMPLETE FILE
+
+directly to:
+
+NEW COMPLETE FILE
+
+======================================================================
+24. WRITE DURABILITY
+
+Before replacement:
+
+write
+flush
+fsync
+
+Conceptually:
+
+temp_file.write(new_content)
+temp_file.flush()
+os.fsync(temp_file.fileno())
+
+After replacement, directory synchronization may be performed where meaningful/supported.
+
+The implementation should clearly distinguish:
+
+ATOMICITY
+
+from:
+
+DURABILITY.
+
+Atomicity prevents partial replacement.
+
+Flush/fsync improves confidence that written bytes have reached the filesystem appropriately.
+
+======================================================================
+25. PYTHON SYNTAX VALIDATION
+
+Before replacing a .py file, the proposed source must compile syntactically.
+
+Recommended initial validation:
+
+compile(source_text, filename, "exec")
+
+or:
+
+ast.parse(source_text, filename=filename)
+
+The important requirement:
+
+SYNTAX MUST BE VALID BEFORE THE ORIGINAL FILE IS REPLACED.
+
+If proposed code contains:
+
+def whatever(
+    print("broken")
+
+SAVE FAILS.
+
+Original file remains untouched.
+
+======================================================================
+26. COMPILE VALIDATION
+
+A stronger Python-specific validation can additionally use:
+
+py_compile
+
+against the temporary file.
+
+The temporary file can therefore be validated as an actual Python source file before replacement.
+
+Possible sequence:
+
+compile()
+    |
+    v
+temporary file written
+    |
+    v
+py_compile temporary file
+    |
+    v
+replacement permitted
+
+======================================================================
+27. CONTRACT VALIDATION
+
+Where practical, logic-path may identify required structural contracts for the selected module.
+
+Example:
+
+gui_primary
+
+requires:
+
+validate
+initialize
+start
+shutdown
+
+Before SAVE completes, the editor may validate the proposed source structurally.
+
+Important distinction:
+
+Do not import and execute arbitrary proposed code merely to validate it if doing so could create side effects.
+
+Prefer static inspection where possible.
+
+For example:
+
+AST can confirm required function definitions exist.
+
+======================================================================
+28. STATIC CONTRACT CHECKING
+
+For a module requiring:
+
+validate()
+start()
+shutdown()
+
+AST inspection can confirm:
+
+FunctionDef(name="validate")
+FunctionDef(name="start")
+FunctionDef(name="shutdown")
+
+without executing the module.
+
+This is preferable during save validation.
+
+======================================================================
+29. SAVE FAILURE RULE
+
+If ANY required SAVE stage fails:
+
+ORIGINAL FILE MUST REMAIN UNCHANGED.
+
+Examples:
+
+syntax failure
+-> no replacement
+
+hash conflict
+-> no replacement
+
+temporary write failure
+-> no replacement
+
+temporary verification failure
+-> no replacement
+
+contract validation failure
+-> no replacement
+
+filesystem replacement failure
+-> report fatal save error
+
+final verification mismatch
+-> fatal integrity error
+
+======================================================================
+30. NO SILENT SOURCE MODIFICATION
+
+The editor must never automatically “fix” source code.
+
+It must not:
+
+* repair indentation
+* insert missing syntax
+* reformat source automatically
+* remove unused imports automatically
+* rewrite quotes
+* change variable names
+* normalize code
+* silently modify line endings
+* silently repair encoding
+
+unless such behavior is explicitly added later and explicitly invoked by the developer.
+
+What gets saved should be what is in the editor.
+
+======================================================================
+31. CONTENT EQUALITY VERIFICATION
+
+Before replacement:
+
+hash(temp_file_contents)
+    ==
+hash(editor_intended_contents)
+
+After replacement:
+
+hash(target_file_contents)
+    ==
+hash(editor_intended_contents)
+
+If not:
+
+FAIL LOUDLY.
+
+======================================================================
+32. FILE ENCODING
+
+For the canonical implementation, UTF-8 should be the default expected source encoding.
+
+However, Python source files may contain encoding declarations.
+
+The implementation should correctly detect Python source encoding using standard Python facilities where appropriate.
+
+Do not blindly corrupt a source file with a different encoding.
+
+======================================================================
+33. LINE ENDINGS
+
+Preserve existing line-ending convention when reasonably possible.
+
+If source loads with:
+
+LF
+
+do not silently rewrite it all as:
+
+CRLF
+
+unless intentionally configured.
+
+The editor should avoid producing meaningless whole-file diffs.
+
+======================================================================
+34. FILE PERMISSIONS
+
+Atomic replacement can create permission/metadata problems if implemented carelessly.
+
+Before replacement, capture important target metadata where appropriate:
+
+* permission mode
+* ownership where applicable and permitted
+* executable bit
+
+The replacement should preserve required permissions.
+
+======================================================================
+35. OPTIONAL BACKUP POLICY
+
+Atomic replacement itself protects against partial writes.
+
+A separate backup policy is optional.
+
+If backups are implemented, they must be explicit.
+
+Example configuration:
+
+CREATE_PRE_SAVE_BACKUP = true
+
+Possible:
+
+database.py
+database.py.atomic_backup
+
+However, backup creation must NOT become a silent fallback mechanism.
+
+The backup is recovery history.
+
+It is not:
+
+“Save failed, so quietly use the backup.”
+
+======================================================================
+36. VERSION 1 RECOMMENDATION
+
+For the first real implementation:
+
+Use:
+
+atomic replacement
+external-change detection
+syntax validation
+final verification
+
+Do not initially build a giant version-control subsystem into the editor.
+
+Keep the product tiny.
+
+======================================================================
+37. ERROR HANDLING
+
+The editor follows the master application philosophy:
+
+NO SILENT FAILURE.
+
+For recoverable user-action errors, clearly report them without corrupting state.
+
+Example:
+
+SAVE REJECTED
+Python syntax invalid.
+Original file unchanged.
+
+For actual unexpected exceptions:
+
+FULL TRACEBACK.
+
+======================================================================
+38. FATAL TRACEBACK
+
+Unexpected failures should produce something conceptually equivalent to:
+
+============================================================
+ATOMIC CODE EDITOR FATAL EXCEPTION
+============================================================
+Component:
+atomic_code_editor
+Selected module:
+database_service
+Target:
+/master_app/services/database.py
+Operation:
+atomic_save
+Traceback:
+File ...
+File ...
+File ...
+
+No swallowed exceptions.
+
+======================================================================
+39. GUI ERROR DISPLAY VERSUS TERMINAL
+
+The GUI may display a concise visible failure message.
+
+Example:
+
+SAVE FAILED
+SyntaxError at line 147.
+Original file unchanged.
+
+The terminal should contain the complete diagnostic traceback/details.
+
+This preserves usability without hiding debugging information.
+
+======================================================================
+40. EDITOR STARTUP FAILURE
+
+If startup fails before the GUI can safely operate:
+
+DO NOT open a partially functional window.
+
+Example:
+
+LOGIC PATH REGISTRY INVALID
+ATOMIC CODE EDITOR CANNOT START
+FULL TRACEBACK...
+
+Then terminate.
+
+======================================================================
+41. LOGIC_PATH INTEGRATION
+
+Recommended conceptual API:
+
+logic_path.get_editable_scripts()
+
+Returns:
+
+[
+    EditableComponent(...),
+    EditableComponent(...),
+    ...
+]
+
+Possible object:
+
+EditableComponent(
+    id="database_service",
+    display_name="database_service",
+    path=Path(...),
+    role="database",
+    status="ACTIVE",
+    editable=True
+)
+
+======================================================================
+42. DROPDOWN POPULATION
+
+The dropdown should preferably display stable architecture names rather than bare filenames.
+
+Example:
+
+config
+debugger
+strainer
+logic_path
+database_service
+gui_primary
+gui_reserve_a
+expansion_a
+expansion_b_database
+
+The canonical path appears separately.
+
+That keeps architecture identity distinct from filesystem identity.
+
+======================================================================
+43. OPTIONAL GROUPING
+
+Later versions may group dropdown entries:
+
+CORE
+CONFIG
+DEBUGGER
+STRAINER
+SERVICES
+GUI
+EXPANSION
+DEVELOPER TOOLS
+
+But grouping is optional.
+
+Version 1 can use a simple sorted dropdown.
+
+======================================================================
+44. SCRIPT INFO PANEL
+
+A small read-only information area can display logic-path metadata.
+
+Example:
+
+COMPONENT:
+database_service
+ROLE:
+database
+STATUS:
+ACTIVE
+PATH:
+services/database.py
+STRAINED:
+NO
+REPLACEMENT:
+NONE
+
+This information comes from logic-path.
+
+It does not need to be re-derived by the editor.
+
+======================================================================
+45. OPTIONAL IMPACT BUTTON
+
+A later enhancement could add:
+
+[ IMPACT ]
+
+which asks logic-path:
+
+get_impact(component_id)
+
+and displays:
+
+USED BY:
+account_service
+history_service
+STARTUP IMPACT:
+YES
+GUI IMPACT:
+INDIRECT
+
+This should remain optional.
+
+It must not complicate the core editor.
+
+======================================================================
+46. SAVE DOES NOT MEAN HOT RELOAD
+
+This distinction must remain explicit.
+
+SAVE means:
+
+THE SOURCE FILE ON DISK HAS BEEN REPLACED.
+
+It does NOT automatically mean:
+
+THE ALREADY-RUNNING PYTHON PROCESS IS NOW EXECUTING THE NEW CODE.
+
+Python modules already imported into a running process generally remain loaded in memory.
+
+Therefore:
+
+FILE UPDATED
+
+and:
+
+RUNNING PROCESS UPDATED
+
+are different things.
+
+Version 1 should NOT attempt automatic module hot-reloading.
+
+======================================================================
+47. RESTART REQUIREMENT
+
+After saving a module used by an already-running application, the new source normally takes effect the next time that code is loaded, typically after restart.
+
+The editor may display:
+
+FILE SAVED SUCCESSFULLY
+Running application restart may be required.
+
+Do not secretly restart the application.
+
+======================================================================
+48. EDITING ATOMIC_CODE_EDITOR.PY ITSELF
+
+If logic-path marks atomic_code_editor.py editable, the editor may edit its own source file.
+
+That is valid.
+
+However:
+
+the currently running editor process continues using the code already loaded into memory.
+
+Saving its own source changes the next execution, not the current in-memory implementation.
+
+No automatic self-restart is required.
+
+======================================================================
+49. EDITING LOGIC_PATH.PY
+
+If logic_path.py itself appears as editable:
+
+The editor may load and edit it.
+
+On SAVE:
+
+validate syntax
+validate required logic-path structural contract
+atomically replace
+
+The current editor retains the logic-path version already loaded into memory until restarted.
+
+Again:
+
+NO SECRET HOT RELOAD.
+
+======================================================================
+50. STRAINED MODULES
+
+A strained module may still be editable.
+
+In fact, that can be useful.
+
+Example dropdown:
+
+legacy_database [STRAINED]
+
+The editor can load it because:
+
+STRAINED means DO NOT EXECUTE.
+
+It does not necessarily mean:
+
+DO NOT INSPECT OR EDIT.
+
+Whether strained files are editable should be a logic-path metadata decision.
+
+======================================================================
+51. RESERVE GUI FILES
+
+Reserve GUI scripts should appear normally if marked editable.
+
+Example:
+
+gui_primary [ACTIVE]
+gui_reserve_a [RESERVE]
+gui_reserve_b [RESERVE]
+gui_reserve_c [RESERVE]
+
+This makes the atomic editor particularly useful when rebuilding a failed GUI path.
+
+======================================================================
+52. EXPANSION FILES
+
+All editable expansion slots can appear automatically because logic-path already knows them.
+
+Example:
+
+expansion_a [UNASSIGNED]
+expansion_b_database [ACTIVE]
+expansion_c [UNASSIGNED]
+
+Select:
+
+expansion_c
+
+and immediately begin implementing whatever new subsystem is needed.
+
+No navigation through folders.
+
+======================================================================
+53. PROGRAM REGISTRATION
+
+Because the editor itself belongs to the master repository, register it with logic-path.
+
+Conceptually:
+
+component_id:
+    atomic_code_editor
+role:
+    developer_tool
+path:
+    developer_tools/atomic_code_editor.py
+startup:
+    standalone
+normal_runtime_required:
+    false
+editable:
+    true
+
+It exists in the architecture without being part of ordinary application execution.
+
+======================================================================
+54. NORMAL APPLICATION RELATIONSHIP
+
+The main application does NOT need to invoke atomic editor during startup.
+
+Normal runtime:
+
+main.py
+    |
+    v
+logic_path
+    |
+    v
+application
+
+Standalone tool:
+
+atomic_code_editor.py
+    |
+    v
+logic_path inspection API
+    |
+    v
+editable script registry
+
+These are separate execution paths.
+
+======================================================================
+55. IDE-LIKE FEATURES TO AVOID INITIALLY
+
+Do NOT immediately add:
+
+* autocomplete
+* IntelliSense
+* embedded terminal
+* code execution
+* Git panels
+* debugger panes
+* package installation
+* project creation
+* AI chat
+* workspace management
+* file explorer
+* plugin ecosystem
+* split editors
+* remote development
+
+Those features destroy the reason this tool exists.
+
+The tool should remain understandable enough that its entire behavior can be reasoned about quickly.
+
+======================================================================
+56. OPTIONAL QUALITY-OF-LIFE FEATURES
+
+Useful later without changing the architecture:
+
+* line numbers
+* current line/column indicator
+* find
+* find/replace
+* Ctrl+S
+* Ctrl+F
+* monospace font
+* adjustable font size
+* syntax highlighting
+* go-to-line
+* word wrap toggle
+
+These are interface conveniences.
+
+They do not change the save architecture.
+
+======================================================================
+57. NO PLACEHOLDER SAVE
+
+Never allow:
+
+SAVE SUCCESSFUL
+
+unless the final target file was actually verified.
+
+Success requires:
+
+final file exists
+final file readable
+final file contents match intended contents
+final file passed required validation
+
+======================================================================
+58. SAVE RESULT STATES
+
+Canonical outcomes:
+
+SAVE SUCCESSFUL
+SAVE REJECTED — SYNTAX ERROR
+SAVE REJECTED — CONTRACT VIOLATION
+SAVE REJECTED — FILE CHANGED EXTERNALLY
+SAVE FAILED — TEMPORARY WRITE ERROR
+SAVE FAILED — ATOMIC REPLACEMENT ERROR
+SAVE FAILED — FINAL VERIFICATION ERROR
+
+Never generic:
+
+Something went wrong.
+
+======================================================================
+59. EXTERNAL-CHANGE CONFLICT WORKFLOW
+
+If hash mismatch occurs:
+
+TARGET CHANGED EXTERNALLY
+        |
+        v
+do not write
+        |
+        v
+show expected/current fingerprint
+        |
+        v
+developer chooses what to do next
+
+Possible explicit actions:
+
+RELOAD FROM DISK
+
+or:
+
+CANCEL
+
+Do not initially implement blind:
+
+FORCE OVERWRITE
+
+unless deliberately added later.
+
+======================================================================
+60. CRASH DURING TEMPORARY WRITE
+
+If process crashes while creating the temporary file:
+
+Original remains unchanged.
+
+At next launch, stale editor temporary files may exist.
+
+The editor can identify its own temp naming convention.
+
+Example:
+
+.database.py.atomic_tmp_*
+
+It may report:
+
+STALE ATOMIC TEMP FILE DETECTED
+
+Do not silently promote it to the real source.
+
+======================================================================
+61. STALE TEMP CLEANUP
+
+Possible behavior:
+
+On startup, scan only authorized source directories for temp files created by this editor’s known naming convention.
+
+If found:
+
+REPORT THEM.
+
+Possible later explicit command:
+
+CLEAN STALE TEMP FILES
+
+Do not silently delete unknown files.
+
+======================================================================
+62. FILE LOCKING
+
+Where practical, use advisory locking or an application-level save lock to prevent two atomic-editor save operations from racing.
+
+However, locking does not replace hash-based external-change detection.
+
+Both solve different problems.
+
+======================================================================
+63. THREADING
+
+The first implementation should remain single-process and mostly single-threaded unless the GUI framework requires otherwise.
+
+File operations are tiny.
+
+Do not create threading complexity without need.
+
+======================================================================
+64. DIRECTORY BOUNDARY
+
+Logic-path should expose the canonical project root.
+
+The editor should verify:
+
+selected_path.resolve()
+
+belongs to:
+
+project_root.resolve()
+
+A registered path escaping the project root should fail validation unless the architecture explicitly allows external source locations.
+
+======================================================================
+65. SYMBOLIC LINKS
+
+Resolve symbolic links before authorization checks.
+
+Do not simply test the textual path prefix.
+
+Canonical path validation should determine the real target.
+
+======================================================================
+66. READ PROCESS
+
+Canonical load:
+
+receive component ID
+    |
+    v
+query logic-path
+    |
+    v
+resolve path
+    |
+    v
+authorize path
+    |
+    v
+detect encoding
+    |
+    v
+read complete source
+    |
+    v
+hash original bytes
+    |
+    v
+populate editor
+    |
+    v
+mark clean
+
+======================================================================
+67. SAVE PROCESS — FULL VERSION
+
+USER PRESSES SAVE
+        |
+        v
+VERIFY SELECTED COMPONENT EXISTS
+        |
+        v
+RE-QUERY LOGIC_PATH
+        |
+        v
+VERIFY COMPONENT STILL EDITABLE
+        |
+        v
+RESOLVE CANONICAL PATH
+        |
+        v
+VERIFY PATH HAS NOT CHANGED
+        |
+        v
+READ CURRENT DISK VERSION
+        |
+        v
+VERIFY HASH == LOADED HASH
+        |
+        v
+GET TEXT FROM EDITOR
+        |
+        v
+VALIDATE SOURCE ENCODING
+        |
+        v
+COMPILE/AST VALIDATE
+        |
+        v
+VALIDATE REQUIRED STATIC CONTRACT
+        |
+        v
+CREATE SAME-DIRECTORY TEMP FILE
+        |
+        v
+PRESERVE REQUIRED FILE METADATA
+        |
+        v
+WRITE COMPLETE CONTENT
+        |
+        v
+FLUSH
+        |
+        v
+FSYNC
+        |
+        v
+READ TEMP FILE BACK
+        |
+        v
+VERIFY TEMP HASH
+        |
+        v
+COMPILE TEMP FILE
+        |
+        v
+ATOMIC OS.REPLACE
+        |
+        v
+OPTIONAL DIRECTORY FSYNC
+        |
+        v
+READ FINAL TARGET
+        |
+        v
+VERIFY FINAL HASH
+        |
+        v
+UPDATE LOADED HASH
+        |
+        v
+UPDATE MTIME/SIZE
+        |
+        v
+MARK BUFFER CLEAN
+        |
+        v
+DISPLAY SAVE SUCCESS
+
+======================================================================
+68. FAILURE INVARIANT
+
+Before os.replace():
+
+ANY FAILURE
+->
+ORIGINAL FILE MUST STILL BE IDENTICAL TO ITS PRE-SAVE VERSION.
+
+After os.replace():
+
+ANY VERIFICATION FAILURE
+->
+LOUD FATAL INTEGRITY ERROR.
+
+Never pretend success.
+
+======================================================================
+69. TEST PLAN — SCRIPT DISCOVERY
+
+TEST:
+Logic-path returns three editable modules.
+
+EXPECTED:
+Dropdown contains exactly those three.
+
+TEST:
+Logic-path returns non-editable module.
+
+EXPECTED:
+It is not returned by get_editable_scripts() or is rejected explicitly according to the API contract.
+
+TEST:
+Duplicate component ID.
+
+EXPECTED:
+FAIL.
+
+TEST:
+Duplicate canonical path unexpectedly assigned to two components.
+
+EXPECTED:
+FAIL unless architecture explicitly permits aliasing.
+
+======================================================================
+70. TEST PLAN — LOADING
+
+TEST:
+Select valid script.
+
+EXPECTED:
+Exact source appears.
+
+TEST:
+File missing.
+
+EXPECTED:
+FAIL loudly.
+
+TEST:
+Permission denied.
+
+EXPECTED:
+FAIL loudly.
+
+TEST:
+Invalid encoding.
+
+EXPECTED:
+FAIL loudly.
+
+TEST:
+Path outside authorized root.
+
+EXPECTED:
+FAIL.
+
+======================================================================
+71. TEST PLAN — SAVE
+
+TEST:
+Valid modification.
+
+EXPECTED:
+Atomic replacement succeeds.
+
+TEST:
+Syntax error.
+
+EXPECTED:
+Save rejected.
+Original unchanged.
+
+TEST:
+Temporary-write error.
+
+EXPECTED:
+Original unchanged.
+
+TEST:
+External modification after load.
+
+EXPECTED:
+Save rejected.
+External version unchanged.
+
+TEST:
+Atomic replacement failure.
+
+EXPECTED:
+Full failure report.
+
+TEST:
+Final contents mismatch intended hash.
+
+EXPECTED:
+Fatal integrity failure.
+
+======================================================================
+72. TEST PLAN — UNSAVED CHANGES
+
+TEST:
+Modify buffer and select another script.
+
+EXPECTED:
+Explicit SAVE / DISCARD / CANCEL decision.
+
+TEST:
+Modify buffer and close editor.
+
+EXPECTED:
+Explicit SAVE / DISCARD / CANCEL decision.
+
+TEST:
+Clean buffer and close.
+
+EXPECTED:
+Close normally.
+
+======================================================================
+73. TEST PLAN — NO SIDE EFFECTS
+
+Launching editor must not:
+
+* launch master GUI
+* start master application
+* connect production database
+* start scheduler
+* execute expansion modules unnecessarily
+* activate strained modules
+
+Test these explicitly.
+
+======================================================================
+74. TEST PLAN — LOGIC_PATH CHANGES
+
+TEST:
+Component removed from logic-path after editor launch.
+
+Then SAVE pressed.
+
+EXPECTED:
+Re-query detects mismatch.
+Save rejected.
+
+TEST:
+Component path changed after load.
+
+EXPECTED:
+Save rejected rather than writing to stale path.
+
+TEST:
+Component becomes non-editable.
+
+EXPECTED:
+Save rejected.
+
+======================================================================
+75. TEST PLAN — SELF EDITING
+
+Select:
+
+atomic_code_editor
+
+Make syntactically valid change.
+
+SAVE.
+
+EXPECTED:
+Disk source updates.
+Current process continues unchanged.
+Next launch uses new source.
+
+======================================================================
+76. COMMAND-LINE OPTIONS
+
+The canonical initial command is simply:
+
+python atomic_code_editor.py
+
+Optional future arguments:
+
+python atomic_code_editor.py --component database_service
+
+Launch with that script selected.
+
+python atomic_code_editor.py --readonly
+
+Inspect without permitting SAVE.
+
+These are optional convenience features.
+
+======================================================================
+77. CONFIGURATION
+
+Keep editor-specific configuration minimal.
+
+Possible settings:
+
+font family
+font size
+window size
+wrap mode
+create backup
+show line numbers
+
+Architecture does not belong in this config.
+
+Script inventory belongs to logic-path.
+
+======================================================================
+78. NO SECOND REGISTRY
+
+This rule deserves repetition.
+
+Do NOT create:
+
+atomic_editor_scripts.json
+
+containing another list of application scripts.
+
+Do NOT create:
+
+editor_registry.py
+
+duplicating logic-path.
+
+Do NOT hard-code application paths into the GUI.
+
+ONE SOURCE:
+
+logic_path.py
+
+======================================================================
+79. INTERNAL COMPONENT DESIGN
+
+Even though the utility is tiny, keep responsibilities clean.
+
+Conceptually:
+
+AtomicCodeEditorApp
+LogicPathAdapter
+SourceDocument
+SourceValidator
+AtomicFileWriter
+
+Responsibilities:
+
+LogicPathAdapter
+
+Talks to logic_path only.
+
+SourceDocument
+
+Holds:
+
+component ID
+canonical path
+loaded content
+loaded hash
+encoding
+modification state
+
+SourceValidator
+
+Performs:
+
+syntax validation
+compile validation
+static contract validation
+
+AtomicFileWriter
+
+Performs:
+
+temp creation
+write
+flush
+fsync
+verification
+os.replace
+final verification
+
+AtomicCodeEditorApp
+
+Owns:
+
+GUI events
+selection
+editor buffer
+explicit user actions
+
+======================================================================
+80. DO NOT OVER-ABSTRACT
+
+The above responsibilities do not require dozens of files.
+
+For a tiny utility, all may initially live cleanly inside:
+
+atomic_code_editor.py
+
+using a few small classes/functions.
+
+The architectural separation is conceptual.
+
+Do not turn a 500-line utility into a 37-file framework for no reason.
+
+======================================================================
+81. SOURCE DOCUMENT STATE
+
+Useful internal state:
+
+component_id
+display_name
+path
+original_bytes
+original_text
+original_hash
+current_text
+encoding
+newline_style
+mode_bits
+loaded_mtime_ns
+dirty
+
+This creates one clear representation of the currently loaded document.
+
+======================================================================
+82. SAVE LOCK
+
+During SAVE:
+
+Disable:
+
+dropdown
+reload
+save
+text mutation if necessary
+
+until transaction completes.
+
+This prevents two overlapping UI operations from corrupting transaction assumptions.
+
+======================================================================
+83. SAVE SUCCESS OUTPUT
+
+Example:
+
+SAVE SUCCESSFUL
+Component:
+database_service
+File:
+services/database.py
+SHA-256:
+91AF...
+Validation:
+PASS
+Atomic replacement:
+PASS
+
+Short GUI status may simply show:
+
+SAVED — database_service
+
+======================================================================
+84. SAVE REJECTED OUTPUT
+
+Example:
+
+SAVE REJECTED
+=============
+Component:
+database_service
+Reason:
+Python syntax validation failed.
+File:
+services/database.py
+Proposed source line:
+487
+Original file:
+UNCHANGED
+
+======================================================================
+85. PHILOSOPHY OF ATOMIC EDITOR
+
+This editor follows the same philosophy as the master architecture.
+
+It does not guess.
+
+It does not hide.
+
+It does not fake.
+
+It does not silently repair.
+
+It does not silently overwrite conflicting external changes.
+
+It does not maintain a competing architectural registry.
+
+It does not replace a valid source file until the replacement has proven itself sufficiently valid for the configured contract.
+
+======================================================================
+86. RELATIONSHIP TO LOGIC_PATH
+
+Think of:
+
+logic_path.py
+
+as the application’s wiring diagram.
+
+Think of:
+
+atomic_code_editor.py
+
+as the maintenance access panel.
+
+Logic-path says:
+
+"Here are the actual components and where they physically live."
+
+Atomic editor says:
+
+"Select one and I will let you safely modify its real source."
+
+======================================================================
+87. RELATIONSHIP TO DEBUGGER
+
+Workflow:
+
+Debugger reports:
+
+FATAL EXCEPTION
+database_service.py
+line 487
+
+Developer runs:
+
+atomic_code_editor.py
+
+Dropdown:
+
+database_service
+
+File opens immediately.
+
+Developer edits line 487.
+
+SAVE.
+
+Atomic editor:
+
+validates
+replaces source
+verifies
+
+Then application is restarted/tested.
+
+This creates a very short failure-to-repair path.
+
+======================================================================
+88. RELATIONSHIP TO STRAINER
+
+Workflow:
+
+Module becomes hopeless.
+
+Strainer:
+
+legacy_parser [STRAINED]
+
+Atomic editor can still inspect the source if logic-path marks it editable.
+
+Developer instead selects:
+
+expansion_c [UNASSIGNED]
+
+and writes the clean replacement there.
+
+The architecture remains comprehensible throughout.
+
+======================================================================
+89. RELATIONSHIP TO GUI RESERVES
+
+Current:
+
+gui_primary [FUBAR]
+
+Configuration:
+
+gui_primary [DISABLED]
+gui_reserve_a [ACTIVE]
+
+Atomic editor dropdown:
+
+gui_primary
+gui_reserve_a
+gui_reserve_b
+gui_reserve_c
+
+Developer selects:
+
+gui_reserve_a
+
+and develops the clean replacement directly in the registered reserve path.
+
+======================================================================
+90. VERSION 1 FEATURE LIST
+
+REQUIRED:
+
+[ ] standalone executable
+
+[ ] lives inside master application repository
+
+[ ] registered with logic-path
+
+[ ] imports logic-path safely
+
+[ ] obtains script list only from logic-path
+
+[ ] dropdown script selection
+
+[ ] canonical file path display
+
+[ ] text editor
+
+[ ] exact file loading
+
+[ ] dirty-state tracking
+
+[ ] reload
+
+[ ] explicit save
+
+[ ] external-change SHA-256 detection
+
+[ ] Python syntax validation
+
+[ ] static contract validation where declared
+
+[ ] same-directory temporary file
+
+[ ] flush + fsync
+
+[ ] temp-content verification
+
+[ ] atomic os.replace
+
+[ ] final file verification
+
+[ ] preserve important file metadata
+
+[ ] full terminal traceback on unexpected failure
+
+[ ] explicit unsaved-change handling
+
+[ ] no normal application startup
+
+[ ] no automatic hot reload
+
+======================================================================
+91. VERSION 2 POSSIBILITIES
+
+OPTIONAL:
+
+[ ] line numbers
+
+[ ] syntax highlighting
+
+[ ] find
+
+[ ] replace
+
+[ ] go-to-line
+
+[ ] logic-path impact display
+
+[ ] reverse dependencies panel
+
+[ ] current module status
+
+[ ] strained indicator
+
+[ ] expansion indicator
+
+[ ] reserve GUI indicator
+
+[ ] optional backups
+
+[ ] component search
+
+[ ] read-only mode
+
+[ ] architecture metadata sidebar
+
+======================================================================
+92. FEATURES THAT SHOULD REQUIRE DELIBERATE RECONSIDERATION
+
+Do not casually add:
+
+[ ] automatic code execution
+
+[ ] automatic hot reloading
+
+[ ] automatic architecture rewrites
+
+[ ] AI rewriting source on save
+
+[ ] automatic formatter on save
+
+[ ] arbitrary filesystem editing
+
+[ ] package installation
+
+[ ] Git mutation
+
+[ ] automatic conflict merging
+
+Those fundamentally change the tool’s trust boundary.
+
+======================================================================
+93. COMPLETE EXECUTION DIAGRAM
+
+                USER
+                  |
+                  v
+       atomic_code_editor.py
+                  |
+                  v
+            logic_path.py
+                  |
+                  v
+      GET EDITABLE COMPONENTS
+                  |
+                  v
+           POPULATE DROPDOWN
+                  |
+                  v
+             SELECT MODULE
+                  |
+                  v
+       GET CANONICAL FILE PATH
+                  |
+                  v
+            READ REAL SOURCE
+                  |
+                  v
+          CALCULATE SHA-256
+                  |
+                  v
+           DISPLAY SOURCE
+                  |
+                  v
+               EDIT
+                  |
+                  v
+               SAVE
+                  |
+                  v
+      RE-QUERY LOGIC_PATH
+                  |
+                  v
+        VERIFY TARGET ID/PATH
+                  |
+                  v
+     VERIFY ORIGINAL FILE HASH
+                  |
+                  v
+         VALIDATE NEW SOURCE
+                  |
+                  v
+        CREATE TEMPORARY FILE
+                  |
+                  v
+         WRITE COMPLETE SOURCE
+                  |
+                  v
+             FLUSH / FSYNC
+                  |
+                  v
+          VERIFY TEMP SOURCE
+                  |
+                  v
+             OS.REPLACE()
+                  |
+                  v
+          VERIFY FINAL SOURCE
+                  |
+                  v
+          UPDATE DOCUMENT HASH
+                  |
+                  v
+                CLEAN
+
+======================================================================
+94. FAILURE DIAGRAM
+
+At any point before replacement:
+
+            FAILURE
+               |
+               v
+         STOP SAVE
+               |
+               v
+     ORIGINAL UNCHANGED
+               |
+               v
+        EXPLAIN FAILURE
+               |
+               v
+    FULL TERMINAL DETAILS
+
+No alternate source is silently substituted.
+
+======================================================================
+95. DEFINITION OF DONE
+
+atomic_code_editor.py is complete when:
+
+1. It launches independently.
+2. It obtains its entire editable script inventory from logic-path.
+3. It contains no duplicate application-script registry.
+4. Selecting a component immediately loads its actual source.
+5. The editor knows the canonical path of that source.
+6. Typing does not alter the source file.
+7. SAVE is explicit.
+8. SAVE detects external modifications.
+9. Invalid Python cannot replace valid Python.
+10. Declared structural contracts can be checked safely.
+11. The replacement file is completely written before the original is touched.
+12. Replacement uses an atomic filesystem operation.
+13. Final saved contents are verified.
+14. Unexpected failures produce full tracebacks.
+15. Save failures do not silently modify the original.
+16. The tool does not start the normal application.
+17. The tool can edit expansion modules.
+18. The tool can edit GUI reserve modules.
+19. The tool can inspect/edit strained modules if logic-path permits it.
+20. The tool itself can be registered as an application developer tool.
+21. The implementation remains small enough to understand quickly.
+
+======================================================================
+96. ONE-SENTENCE REQUIREMENT
+
+RUN THE EDITOR, PICK ANY SCRIPT THAT LOGIC_PATH SAYS BELONGS TO THE PROGRAM, EDIT THE REAL SOURCE, PRESS SAVE, AND EITHER THE ENTIRE VALIDATED NEW FILE ATOMICALLY REPLACES THE OLD ONE OR THE OLD FILE REMAINS UNTOUCHED.
+
+======================================================================
+97. FINAL PHILOSOPHY
+
+atomic_code_editor.py should be almost boring in its simplicity.
+
+Logic-path already knows what the application contains.
+
+Therefore the editor does not rediscover the application.
+
+It asks.
+
+The filesystem already contains the authoritative source.
+
+Therefore the editor does not maintain another copy.
+
+It reads the real file.
+
+The developer decides when a change becomes real.
+
+Therefore editing alone changes nothing.
+
+SAVE initiates the transaction.
+
+A source file is too important to partially rewrite.
+
+Therefore the replacement is constructed separately, validated separately, verified separately, and only then atomically substituted for the original.
+
+If validation fails:
+
+DO NOTHING TO THE ORIGINAL.
+
+If the file changed externally:
+
+DO NOTHING TO THE ORIGINAL.
+
+If temporary creation fails:
+
+DO NOTHING TO THE ORIGINAL.
+
+If the proposed Python is invalid:
+
+DO NOTHING TO THE ORIGINAL.
+
+If every required check succeeds:
+
+REPLACE THE COMPLETE FILE IN ONE ATOMIC OPERATION.
+
+LOGIC_PATH IS THE MAP.
+
+ATOMIC_CODE_EDITOR IS THE MAINTENANCE PANEL.
+
+THE DEVELOPER SELECTS THE PART.
+
+THE EDITOR OPENS THE REAL PART.
+
+THE DEVELOPER CHANGES IT.
+
+THE EDITOR PROVES THE REPLACEMENT IS READY.
+
+THEN, AND ONLY THEN, THE OLD SOURCE IS REPLACED.

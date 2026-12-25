@@ -1,0 +1,139 @@
+# THE LAW OF CAUSAL COHERENCE (MACRO TEST)
+## Application to the Earth–Moon System
+
+### I. SYSTEM PARAMETERS
+| Quantity | Symbol | Value |
+|-----------|---------|--------|
+| Earth mass | \( M_E \) | \( 5.972 \times 10^{24} \, \mathrm{kg} \) |
+| Moon mass | \( M_M \) | \( 7.347 \times 10^{22} \, \mathrm{kg} \) |
+| Orbital radius | \( r \) | \( 3.844 \times 10^8 \, \mathrm{m} \) |
+| Speed of light | \( c \) | \( 2.998 \times 10^8 \, \mathrm{m/s} \) |
+| Gravitational constant | \( G \) | \( 6.674 \times 10^{-11} \, \mathrm{m^3\,kg^{-1}\,s^{-2}} \) |
+
+---
+
+### II. THE CAUSAL BANDWIDTH ("LATENCY OF GRAVITY")
+The round-trip causal latency between Earth and Moon:
+
+\[
+\tau = \frac{2r}{c} = \frac{2(3.844\times10^8)}{2.998\times10^8}
+    = 2.56 \, \mathrm{s}
+\]
+
+This represents the **heartbeat** of the gravitational field between Earth and Moon — the time it takes for the system to exchange one full "causal update."
+
+\[
+f_\text{bandwidth} = \frac{1}{\tau} \approx 0.39 \, \mathrm{Hz}
+\]
+
+---
+
+### III. ORBITAL COHERENCE (PHASE-LOCK CONDITION)
+The orbital period of the Moon is
+
+\[
+T_\text{orbit} = 2\pi\sqrt{\frac{r^3}{G M_E}}
+               = 2.36\times10^6 \, \mathrm{s}
+               = 27.3 \, \mathrm{days}.
+\]
+
+The ratio of orbital period to causal latency is
+
+\[
+\frac{T_\text{orbit}}{\tau} \approx 9.2\times10^5.
+\]
+
+**Interpretation:**  
+The system operates at a causal bandwidth **six orders of magnitude below** the coherence limit — well within the stable (phase-locked) regime.
+
+---
+
+### IV. LOCAL CURVATURE (CAUSAL BANDWIDTH DEFICIT)
+From GR, curvature strength is expressed by the Schwarzschild factor:
+
+\[
+\epsilon = \frac{2 G M_M}{r_M c^2}
+         = \frac{2(6.674\times10^{-11})(7.347\times10^{22})}
+                {(1.737\times10^6)(2.998\times10^8)^2}
+         = 1.26\times10^{-11}.
+\]
+
+This defines the fractional **bandwidth reduction** in the Moon’s local spacetime:
+
+\[
+\mathcal{B} = 1 - \epsilon = 1 - 1.26\times10^{-11}.
+\]
+
+At the distance of Earth, this deficit weakens by the geometric ratio \( r_M / r \approx 1/220 \):
+
+\[
+\epsilon_\text{Earth} = 5.7\times10^{-14}.
+\]
+
+---
+
+### V. ENERGY BALANCE (MACRO CONFINEMENT)
+The orbital kinetic energy per unit mass is
+
+\[
+E_k = \frac{1}{2}v^2 = \frac{1}{2}\frac{G M_E}{r}
+    = 5.18\times10^6 \, \mathrm{J/kg},
+\]
+corresponding to an orbital velocity
+
+\[
+v = \sqrt{\frac{G M_E}{r}} = 1.022 \, \mathrm{km/s}.
+\]
+
+The gravitational potential energy per unit mass is
+
+\[
+E_p = -\frac{G M_E}{r} = -1.04\times10^7 \, \mathrm{J/kg}.
+\]
+
+The **binding energy** (the difference) is precisely the energy stored in the phase-locked causal delay — the macro analog of QCD string tension.
+
+---
+
+### VI. TIDAL LOCKING AS MACRO PHASE SYNCHRONIZATION
+Tidal torque drives the Moon’s rotation period \(T_\text{spin}\) toward its orbital period \(T_\text{orbit}\).  
+At full synchronization:
+
+\[
+\frac{d(\Delta\phi)}{dt} = 0,
+\]
+where \(\Delta\phi\) is the causal phase difference between orbital and rotational frames.
+
+Locking time (~10⁹ years) is the timescale for dissipation of this residual causal mismatch via internal friction — energy lost as heat to restore full coherence.
+
+---
+
+### VII. THE BLACK HOLE LIMIT (ZERO BANDWIDTH)
+The limit condition for causal collapse remains universal:
+
+\[
+\frac{2GM}{rc^2} \to 1
+\quad \Rightarrow \quad
+\mathcal{B} \to 0.
+\]
+
+At this point, the "update rate" of space drops to zero, producing the event horizon — a region where no further causal synchronization is possible.
+
+---
+
+### VIII. ONTOLOGICAL INTERPRETATION
+| Scale | Physical Process | Causal-Coherence Interpretation |
+|--------|------------------|--------------------------------|
+| QCD | quark confinement | bandwidth saturation in color field |
+| Atomic | electron orbitals | light-cone coherence of EM field |
+| Planetary | orbital mechanics | gravitational phase-lock |
+| Relativistic limit | black hole | zero-bandwidth causal collapse |
+
+---
+
+### IX. CONCLUSION
+The Moon’s gravitational field curves spacetime by **1 part in 10¹¹** locally and **1 part in 10¹⁴** at Earth’s distance.  
+Its orbit remains coherent because the causal-update period (2.56 s) is a million times shorter than its dynamical cycle (27.3 days).  
+Thus, the **Law of Causal Coherence** holds perfectly at planetary scale:  
+curvature, mass, and motion all emerge from finite causal bandwidth — the universal latency of the vacuum.
+

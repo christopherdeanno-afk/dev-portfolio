@@ -1,0 +1,5 @@
+[project]
+name = "dynamic-pass06"
+version = "0.1.0"
+[project.scripts]
+dynamic = "dynamic.cli:main"

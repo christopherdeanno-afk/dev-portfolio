@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Inkwell</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <meta name="inkwell-build" content="%BUILD_ID%" />
+    <script>
+      // Bootstrap error display: anything that fails before React mounts is shown instead of a blank page.
+      (function () {
+        function show(msg) {
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          root.innerHTML =
+            '<div style="font:14px system-ui;color:#e8e5de;padding:32px;max-width:720px;margin:10vh auto">' +
+            '<div style="font-size:18px;font-weight:600;margin-bottom:8px">Inkwell could not start</div>' +
+            '<div style="color:#a09d95;margin-bottom:12px">Your project files are untouched. Copy this message when reporting:</div>' +
+            '<pre style="white-space:pre-wrap;background:#1b1b20;padding:12px;border-radius:6px;color:#c74b4b">' + msg + '</pre>' +
+            '<button onclick="location.reload()" style="margin-top:12px;padding:6px 12px;border-radius:6px;border:0;background:#8b2635;color:#fff">Reload</button></div>';
+        }
+        window.addEventListener('error', function (e) { show((e.error && e.error.stack) || e.message); });
+        window.addEventListener('unhandledrejection', function (e) { show((e.reason && (e.reason.stack || e.reason.message)) || String(e.reason)); });
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

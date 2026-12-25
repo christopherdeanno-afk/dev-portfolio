@@ -1,0 +1,19 @@
+{
+  "pass": 10,
+  "status": "explicit_nonclaims",
+  "unsupported_or_unverified": [
+    "universal/current/future ChatGPT export compatibility",
+    "Claude/Gemini importers",
+    "provider binary image/audio/video payload recovery",
+    "OCR/transcription/media understanding/playback",
+    "many office/spreadsheet extractors",
+    "cloud/network/removable storage connector behavior",
+    "canonical ownership portability of universal asset bytes",
+    "canonical merge into existing libraries",
+    "future cross-version/cross-platform recovery guarantees",
+    "compiled Tauri/Rust native desktop shell, compiled/executed Rust call_engine supervision, and real native file workflows",
+    "frozen sidecar/customer installer/signing/update pipeline",
+    "product-wide privacy/security/offline/no-AI-runtime certification",
+    "release readiness"
+  ]
+}

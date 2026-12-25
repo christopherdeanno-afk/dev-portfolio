@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block body %}
+<h2>Before-Action Snapshot</h2>
+<p>Create this before risky work. It writes memory/BEFORE_ACTION_SNAPSHOTS.md and logs/pre_action_snapshots/.</p>
+<form method="post">
+<label>Planned action</label><textarea name="planned_action" required></textarea>
+<label>Risk level</label><input name="risk_level" value="UNKNOWN">
+<label>Files likely affected</label><textarea name="files_likely_affected">unknown</textarea>
+<label>Expected outcome</label><textarea name="expected_outcome">unknown</textarea>
+<label>Backup status</label><input name="backup_status" value="not checked">
+<label>Approval status</label><input name="approval_status" value="not required or not requested">
+<button>Create snapshot</button>
+</form>
+{% if result %}<h3>Result</h3><pre>{{ result.model_dump_json(indent=2) }}</pre>{% endif %}
+{% endblock %}

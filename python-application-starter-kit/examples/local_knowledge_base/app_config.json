@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Local Knowledge Base",
+    "package": "local_knowledge_base",
+    "description": "Configuration placeholder for local Markdown knowledge.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "document",
+      "label": "Document",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "slug",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "content",
+          "type": "long_text"
+        },
+        {
+          "name": "status",
+          "type": "choice",
+          "options": [
+            "draft",
+            "published"
+          ],
+          "default": "draft"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true,
+    "markdown": true,
+    "backlinks": true
+  }
+}

@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+p.on('console', m => console.log('[console.' + m.type() + ']', m.text().slice(0, 500)));
+p.on('pageerror', e => console.log('[pageerror]', e.message, e.stack?.split('\n').slice(0,4).join(' | ')));
+p.on('requestfailed', r => console.log('[reqfail]', r.url(), r.failure()?.errorText));
+await p.goto(process.argv[2] ?? 'http://127.0.0.1:4747/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(2500);
+console.log('root children:', await p.evaluate(() => document.getElementById('root')?.childElementCount));
+console.log('text:', (await p.evaluate(() => document.body.innerText)).slice(0, 400).replace(/\n+/g,' | '));
+await p.screenshot({ path: '/tmp/inkwell-shot.png' });
+await b.close();

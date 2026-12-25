@@ -1,0 +1,23 @@
+# Source-only push allowlist for scripts/push_source_from_pod.sh
+# One path per line, relative to repo root.
+
+README.md
+requirements.txt
+pytest.ini
+app
+config/allowed_paths.yaml
+config/app_settings.yaml
+config/tool_permissions.yaml
+config/pod_sync_excludes.txt
+config/source_push_include.txt
+playbooks
+scripts
+docker
+docs
+VERSION_3_RELEASE_NOTES.md
+VERSION_4_RELEASE_NOTES.md
+VERSION_5_RELEASE_NOTES.md
+VERSION_6_RELEASE_NOTES.md
+VERSION_7_RELEASE_NOTES.md
+VERSION_8_RELEASE_NOTES.md
+VERSION_9_RELEASE_NOTES.md

@@ -1,0 +1,15 @@
+---
+const { config } = Astro.props;
+---
+<section class="card">
+  <h2>{config.launch.title}</h2>
+  <p>{config.launch.body}</p>
+  <dl class="readiness-grid">
+    {config.launch.items.map((item: { label: string; value: string }) => (
+      <div>
+        <dt>{item.label}</dt>
+        <dd>{item.value}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

@@ -1,0 +1,18 @@
+@page { margin: 1em; }
+html { font-size: 100%; }
+body { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; line-height: 1.5; max-width: 38em; margin: 0 auto; padding: 0 1em; color: #111; background: #fff; }
+h1 { font-size: 1.6em; font-weight: normal; text-align: center; margin: 3em 0 1.5em; page-break-before: always; break-before: page; letter-spacing: 0.02em; }
+h1:first-of-type { page-break-before: auto; }
+p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+h1 + p, .scene-break + p, blockquote p { text-indent: 0; }
+p.scene-break { text-align: center; text-indent: 0; margin: 1.2em 0; letter-spacing: 0.5em; }
+em { font-style: italic; }
+blockquote { margin: 1em 2em; font-style: italic; }
+hr { border: 0; text-align: center; margin: 1.2em 0; }
+hr::after { content: "* * *"; letter-spacing: 0.5em; }
+#title-block-header, .title { text-align: center; margin-top: 30%; }
+.title { font-size: 2em; }
+.subtitle { font-size: 1.2em; font-style: italic; }
+.author { margin-top: 2em; font-size: 1.1em; }
+nav#TOC ol { list-style: none; padding-left: 0; }
+nav#TOC li { margin: 0.4em 0; }

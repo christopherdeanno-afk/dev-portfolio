@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conversation-foundry"
+version = "0.0.8.dev8"
+description = "Private-development Conversation Foundry runtime"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=5.9,<6"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+desktop-sidecar-build = ["pyinstaller>=6.22,<7"]

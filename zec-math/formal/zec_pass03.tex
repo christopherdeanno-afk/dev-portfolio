@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+\title{Zero-Excitation Cosmology: Classical Lorentzian Mirror, Pass 03}
+\author{Research workspace}
+\date{24 August 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct a convention-locked classical mirror for sourceful
+Einstein--Maxwell theory. Under an orientation-reversing isometry, the mirror
+pulls back the electromagnetic curvature with a minus sign and the current
+three-form without one. This preserves the local field equations, positive
+energy density, and branch-local retarded causality. These results are
+classical covariance statements only; no physical Tate coefficient object or
+Tate-to-modular index map is constructed.
+\end{abstract}
+
+\section{Mirror data}
+\begin{definition}[Classical mirror data]
+Let
+\[
+U_\pm=(M_\pm,g_\pm,\mathfrak o_\pm,\mathfrak o_{t,\pm},P_\pm,A_\pm,\mathcal J_\pm)
+\]
+be oriented time-oriented Lorentzian $U(1)$ configurations. A minimal
+classical mirror is an orientation-reversing isometry $r:M_+\to M_-$ with
+\[
+r^*g_-=g_+,
+\qquad r^*F_-=-F_+,
+\qquad r^*\mathcal J_-=\mathcal J_+.
+\]
+The target time orientation is chosen so that $r$ maps the future cone of
+$U_+$ to the intrinsic future cone of $U_-$.
+\end{definition}
+
+For an orientation-reversing isometry,
+\[
+r^*(*_-\alpha)=-*_+r^*\alpha.
+\]
+
+\section{Einstein--Maxwell covariance}
+\begin{theorem}[Maxwell mirror covariance]
+If
+\[
+dF_+=0,
+\qquad d(*_+F_+)=\mathcal J_+,
+\]
+then the mirror fields satisfy
+\[
+dF_-=0,
+\qquad d(*_-F_-)=\mathcal J_-.
+\]
+\end{theorem}
+\begin{proof}
+Pulling back the first target equation gives $d(-F_+)=0$. For the second,
+\[
+r^*(*_-F_-)=-*_+r^*F_-=*_+F_+.
+\]
+Its exterior derivative is $\mathcal J_+=r^*\mathcal J_-$. Injectivity of
+pullback by $r$ proves the result.
+\end{proof}
+
+\begin{proposition}[Stress tensor and Einstein equation]
+For
+\[
+T^{\rm EM}_{ab}=F_{ac}F_b{}^c-\frac14g_{ab}F_{cd}F^{cd},
+\]
+the mirror data imply
+\[
+r^*T^{\rm EM}_-=T^{\rm EM}_+.
+\]
+Consequently the Einstein equation
+\[
+G_{ab}+\Lambda g_{ab}=8\pi G T^{\rm EM}_{ab}
+\]
+holds on $U_+$ if and only if it holds on $U_-$.
+\end{proposition}
+\begin{proof}
+The sign of $F$ cancels in the quadratic stress tensor, and the Einstein
+tensor is natural under pullback of the metric.
+\end{proof}
+
+In a shared frame $t\mapsto-t$,
+\[
+\mathbf E\mapsto\mathbf E,
+\qquad
+\mathbf B\mapsto-\mathbf B,
+\qquad
+u_{\rm EM}=\tfrac12(\mathbf E^2+\mathbf B^2)\mapsto u_{\rm EM},
+\qquad
+\mathbf S=\mathbf E\times\mathbf B\mapsto-\mathbf S.
+\]
+
+\section{ADM and causal consequences}
+Choose
+\[
+K_{ij}=\frac{1}{2N}(\partial_t h_{ij}-D_iN_j-D_jN_i).
+\]
+\begin{proposition}[ADM parity]
+Under the shared mirror,
+\[
+h_{ij}\mapsto h_{ij},\qquad N\mapsto N,\qquad N^i\mapsto-N^i,
+\]
+and hence
+\[
+K_{ij}\mapsto-K_{ij},\qquad\pi^{ij}\mapsto-\pi^{ij}.
+\]
+The Hamiltonian constraint is even and the momentum constraint is odd.
+\end{proposition}
+
+\begin{proposition}[Fixed surface]
+If the mirror is a smooth isometric involution with a spacelike fixed
+hypersurface $\Sigma$, then
+\[
+K_{ij}|_\Sigma=0.
+\]
+\end{proposition}
+\begin{proof}
+At a fixed point, mirror oddness gives $K_{ij}=-K_{ij}$.
+\end{proof}
+
+\begin{proposition}[Causal and Green-operator covariance]
+Suppose the branches are globally hyperbolic and a natural Green-hyperbolic
+operator obeys $r^*P_-=P_+r^*$. Then the intrinsic causal orders are
+isomorphic and
+\[
+r^*E^-_{\rm ret}=E^+_{\rm ret}r^*,
+\qquad
+r^*E^-_{\rm adv}=E^+_{\rm adv}r^*.
+\]
+In a single shared time orientation, the same reflection exchanges retarded
+and advanced operators.
+\end{proposition}
+
+\section{Toy model and limitation}
+For global de Sitter,
+\[
+ds^2=-d\eta^2+H^{-2}\cosh^2(H\eta)d\Omega_3^2,
+\qquad\Lambda=3H^2,
+\]
+the slice $\eta=0$ is a smooth mirror surface with $K_{ij}=0$. It is a
+time-symmetric bounce, not a zero-size Big Bang.
+
+\begin{remark}[No ontic conclusion]
+The difference of two equal mirror-related actions vanishes after the mirror
+constraint is imposed, but that is not a variational equation and does not
+imply a vanishing Tate class. The physical history group, its integral
+$C_2$-action, and any map to modular/Fredholm index data remain unspecified.
+\end{remark}
+\end{document}

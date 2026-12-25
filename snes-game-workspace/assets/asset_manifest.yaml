@@ -1,0 +1,7 @@
+# Human-readable pointer for the versioned source-asset manifest.
+schema_version: 1
+status: source_and_runtime_bundle_verified
+owner_path: "assets"
+implementation_verified: true
+canonical_manifest: "assets/asset_manifest.json"
+scope: "Kenney CC0 starter source registration plus one bounded processed SDL-native BMP runtime bundle."

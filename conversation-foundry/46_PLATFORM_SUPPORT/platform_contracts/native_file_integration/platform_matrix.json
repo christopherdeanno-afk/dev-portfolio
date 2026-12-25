@@ -1,0 +1,21 @@
+{
+  "contract_version": 1,
+  "linux": {
+    "native_dialog": "Tauri dialog plugin",
+    "file_manager": "system-selected file manager through Tauri opener reveal",
+    "default_open": "Tauri opener",
+    "hardcoded_file_manager": false
+  },
+  "windows": {
+    "native_dialog": "Tauri dialog plugin",
+    "file_manager": "File Explorer through Tauri opener reveal",
+    "default_open": "Tauri opener",
+    "hardcoded_file_manager": false
+  },
+  "macos": {
+    "native_dialog": "Tauri dialog plugin",
+    "file_manager": "Finder through Tauri opener reveal",
+    "default_open": "Tauri opener",
+    "hardcoded_file_manager": false
+  }
+}

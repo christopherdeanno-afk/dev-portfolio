@@ -1,0 +1,34 @@
+# Android / Gradle / IDE
+**/build/
+**/.gradle/
+**/.idea/
+local.properties
+*.iml
+.gradle/
+.idea/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Env / secrets
+.env
+.env.*
+*.keystore
+keystore.jks
+
+# APK / AAB outputs
+*.apk
+*.aab
+
+# Logs / dumps
+logs/
+**/logs/
+*.log
+*.trace
+
+# Generated wrappers (optional)
+# If you generate a Gradle wrapper, you may still want it in source control.
+# For source-only zips, it is acceptable to include wrapper scripts.

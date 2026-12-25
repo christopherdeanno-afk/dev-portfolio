@@ -1,0 +1,11 @@
+{
+  "pass": 10,
+  "title": "Shared GUI Development Host",
+  "status": "pass_10_gui_development_host_validation",
+  "product_capability_baseline": "pass_10_shared_gui_development_host",
+  "evidence": "36_EVIDENCE_AND_AUDIT/PASS_10_GUI_DEVELOPMENT_HOST_EVIDENCE.md",
+  "release_status": "blocked",
+  "closure": "36_EVIDENCE_AND_AUDIT/PASS_10_CLOSURE_STATUS.md",
+  "active_workspace_closure": "pass",
+  "navigation_integrity_regression": "full_mode_pass_46_896_seconds_after_production_rust_source"
+}

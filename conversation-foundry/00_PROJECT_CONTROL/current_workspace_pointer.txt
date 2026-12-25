@@ -1,0 +1,5 @@
+LOGICAL WORKSPACE STATE ONLY — NO HOST-SPECIFIC PATHS
+Current pass: 09 Documentation Hardening and Continuity
+Immutable base: Pass 08 Desktop Integration Foundation
+Product capability baseline: Pass 08 retained
+Release: blocked

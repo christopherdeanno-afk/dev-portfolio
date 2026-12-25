@@ -1,0 +1,16 @@
+# Core dependencies
+openai>=1.0.0
+fastapi==0.111.0
+uvicorn[standard]==0.40.0
+python-multipart==0.0.21
+python-dotenv==1.2.1
+pydantic==2.12.5
+pydantic-settings==2.12.0
+
+# Optional (for future phases)
+jinja2==3.1.4
+requests==2.31.0
+beautifulsoup4==4.12.0
+lxml==5.1.0
+
+# Future: openai-agents==0.7.0 (when we upgrade from simple OpenAI to Agents SDK)

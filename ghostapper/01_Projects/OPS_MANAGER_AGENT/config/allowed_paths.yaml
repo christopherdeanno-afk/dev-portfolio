@@ -1,0 +1,10 @@
+allowed_paths:
+  - .
+  - /workspace
+  - /mnt/data
+blocked_paths:
+  - /etc
+  - /root/.ssh
+  - /proc
+  - /sys
+  - /dev

@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+p.on('pageerror', e => console.log('[pageerror]', e.message));
+await p.goto('http://127.0.0.1:4747/chat?new=1', { waitUntil: 'networkidle' }); await p.waitForTimeout(2000);
+const sel = p.locator('select').first();
+console.log('chat picker before:', await sel.inputValue());
+await sel.selectOption('gpt-5.4'); await p.waitForTimeout(1500);
+await p.goto('http://127.0.0.1:4747/settings', { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+console.log('settings primary after:', await p.locator('select').first().inputValue());
+await b.close();

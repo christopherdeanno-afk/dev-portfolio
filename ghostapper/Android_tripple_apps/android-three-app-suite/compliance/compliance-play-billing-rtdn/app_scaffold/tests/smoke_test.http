@@ -1,0 +1,16 @@
+### health
+GET http://localhost:8080/health
+
+### create
+POST http://localhost:8080/api/compliance/play-billing-rtdn/records
+Content-Type: application/json
+
+{
+  "actorId": "user_001",
+  "payload": {
+    "event": "billing notification event"
+  }
+}
+
+### list
+GET http://localhost:8080/api/compliance/play-billing-rtdn/records

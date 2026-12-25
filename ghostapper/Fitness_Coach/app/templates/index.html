@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Coach - AI Health Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1>🏋️ Fitness Coach</h1>
+                <p class="tagline">AI Health Assistant • Zero Hallucination • Citation Enforced</p>
+            </div>
+            <div class="header-status">
+                <span class="status-indicator" id="status-indicator">●</span>
+                <span id="status-text">Connected</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Chat Container -->
+            <div class="chat-container">
+                <div class="chat-messages" id="chat-messages">
+                    <!-- Welcome message -->
+                    <div class="message assistant">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <div class="message-text">
+                                <p><strong>Welcome to Fitness Coach!</strong></p>
+                                <p>I'm your AI health assistant with:</p>
+                                <ul>
+                                    <li>🍖 <strong>Nutrition tools</strong>: Macro calculations, food approval, meal planning</li>
+                                    <li>💪 <strong>Workout generation</strong>: Custom workouts for your location & time</li>
+                                    <li>📖 <strong>Research-backed answers</strong>: Every claim cited with file:line</li>
+                                </ul>
+                                <p>Try asking:</p>
+                                <ul>
+                                    <li>"Calculate my macros (90kg, 180cm, 35yo, male, moderate activity)"</li>
+                                    <li>"Generate a workout (in-cab, 15 minutes)"</li>
+                                    <li>"Why are seed oils toxic?"</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="chat-input-container">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="user-input" 
+                            placeholder="Ask me anything about nutrition, workouts, or health science..."
+                            rows="1"
+                        ></textarea>
+                        <button id="send-button" class="send-button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="sidebar-section">
+                    <h3>💬 Conversation</h3>
+                    <div class="conversation-stats">
+                        <div class="stat">
+                            <span class="stat-label">Messages:</span>
+                            <span class="stat-value" id="message-count">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Tools Used:</span>
+                            <span class="stat-value" id="tools-count">0</span>
+                        </div>
+                    </div>
+                    <div class="mode-control">
+                        <label for="chat-mode" class="mode-label">Chat Mode:</label>
+                        <select id="chat-mode" class="mode-select">
+                            <option value="openai">OpenAI (Default)</option>
+                            <option value="local">Local Model</option>
+                        </select>
+                    </div>
+                    <button class="action-button" id="clear-chat">🗑️ Clear Chat</button>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>🔧 Recent Tools</h3>
+                    <div id="recent-tools" class="recent-tools">
+                        <p class="empty-state">No tools used yet</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>📚 Recent Sources</h3>
+                    <div id="recent-sources" class="recent-sources">
+                        <p class="empty-state">No sources cited yet</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>ℹ️ System Info</h3>
+                    <div class="system-info">
+                        <div class="info-item">
+                            <span class="info-label">Model:</span>
+                            <span class="info-value" id="model-name">Loading...</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">RAG Chunks:</span>
+                            <span class="info-value" id="rag-chunks">Loading...</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Citation Gate:</span>
+                            <span class="info-value">✅ Enabled</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Runtime Mode:</span>
+                            <span class="info-value" id="runtime-mode">OpenAI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div class="loading-indicator" id="loading-indicator">
+        <div class="loading-spinner"></div>
+        <span>Thinking...</span>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "record": [
+    {"title": "Example API record", "description": "CRUD works through the CLI; FastAPI routes are not generated yet."}
+  ]
+}

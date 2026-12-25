@@ -1,0 +1,9 @@
+module: compliance-support-page
+title: "Support Page"
+slug: support-page
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/support-page.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-support-page/app_scaffold
+primary_table: support_tickets

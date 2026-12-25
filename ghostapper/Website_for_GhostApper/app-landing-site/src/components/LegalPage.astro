@@ -1,0 +1,26 @@
+---
+import type { LegalSection } from '../lib/config';
+
+interface Props {
+  section: LegalSection;
+}
+
+const { section } = Astro.props;
+---
+<section class="card legal-page">
+  <p class="eyebrow">{section.status}</p>
+  <h1>{section.title}</h1>
+  <p class="muted"><strong>Effective date:</strong> {section.effectiveDate}</p>
+  <p>{section.intro}</p>
+  {section.sections.map((item) => (
+    <section class="legal-section">
+      <h2>{item.heading}</h2>
+      <p>{item.body}</p>
+    </section>
+  ))}
+  {section.contractorNote && (
+    <aside class="notice-box">
+      <strong>Contractor note:</strong> {section.contractorNote}
+    </aside>
+  )}
+</section>

@@ -1,0 +1,866 @@
+MASTER SOFTWARE ARCHITECTURE PLAYBOOK
+=====================================
+PURPOSE
+-------
+Every application is built from inception as the actual finished product.
+There is no prototype architecture.
+There is no demonstration architecture.
+There is no temporary MVP architecture.
+There is no fake implementation that is supposed to somehow become production later.
+The system is designed from day one as the real application.
+Development may physically occur one file, function, subsystem, or feature at a time because code has to be written sequentially, but every piece being written belongs to the real production architecture.
+If the product is demonstrated, the actual product is demonstrated.
+If something does not exist yet, it does not pretend to exist.
+If something fails, it fails loudly.
+If something becomes unusable, the architecture already contains ways to isolate it, replace it, or route around it without rebuilding the entire application.
+======================================================================
+1. FUNDAMENTAL RULE: BUILD THE PRODUCT, NOT A PROTOTYPE
+======================================================================
+The architecture is designed around the complete intended application from the beginning.
+Do not create:
+- throwaway demonstration code
+- fake backends
+- hard-coded demo responses
+- temporary database layers
+- fake service implementations
+- pseudocode masquerading as functionality
+- placeholder behavior that returns a believable result
+- "we'll fix the architecture later" components
+If a feature is implemented, it is implemented as a real feature inside the actual product architecture.
+The repository may temporarily contain only part of the finished functionality while development is underway, but the implemented portion is real production code.
+The application should never evolve through:
+DEMO
+  ->
+PROTOTYPE
+  ->
+MVP
+  ->
+PATCHED MVP
+  ->
+FRANKENSTEIN PRODUCTION APPLICATION
+Instead:
+FULL PRODUCT ARCHITECTURE
+  ->
+IMPLEMENT REAL COMPONENT
+  ->
+VALIDATE
+  ->
+IMPLEMENT NEXT REAL COMPONENT
+  ->
+VALIDATE
+  ->
+CONTINUE UNTIL COMPLETE
+======================================================================
+2. FAIL FAST
+======================================================================
+There are no silent fallbacks.
+There are no hidden degraded modes.
+There are no fake success states.
+There are no automatic substitutions intended to conceal a failure.
+If the program requires something and that requirement is not satisfied, the program stops.
+Examples:
+Required configuration missing?
+STOP.
+Required module cannot import?
+STOP.
+Database connection required but unavailable?
+STOP.
+Invalid data violates a required contract?
+STOP.
+Required dependency is missing?
+STOP.
+Unexpected state reached?
+STOP.
+Critical API response invalid?
+STOP.
+Startup validation fails?
+STOP.
+The preferred failure is:
+LOUD
+IMMEDIATE
+LOCAL
+TRACEABLE
+rather than:
+QUIET
+DELAYED
+PROPAGATED
+AMBIGUOUS
+======================================================================
+3. NO SILENT FALLBACKS
+======================================================================
+A failure must never secretly become another behavior.
+BAD:
+try:
+    use_real_database()
+except:
+    use_local_fake_database()
+BAD:
+if config_missing:
+    use_default_value()
+BAD:
+if module_failed:
+    continue_anyway()
+BAD:
+if result_invalid:
+    return None
+BAD:
+try:
+    something()
+except Exception:
+    pass
+If the required path fails, the process should raise the error and terminate.
+An alternate implementation may exist, but switching to it must be an explicit architectural decision.
+The system does not secretly decide:
+"That broke, so I'll use something else."
+Instead:
+"That broke. Execution stops."
+Then the developer deliberately decides whether to repair, quarantine, replace, or reroute the component.
+======================================================================
+4. FULL TRACEBACKS
+======================================================================
+Every fatal exception must expose the complete traceback.
+Example:
+FATAL EXCEPTION
+File "/app/service.py", line 487, in process_request
+    result = process_data(payload)
+File "/app/processor.py", line 387, in process_data
+    validated = validate_payload(payload)
+File "/app/validator.py", line 214, in validate_payload
+    raise InvalidPayloadError(...)
+InvalidPayloadError: expected X, received Y
+If the exception passed through twenty functions, the traceback should show the twenty-function path.
+Do not reduce a useful traceback to:
+ERROR 500
+or:
+Something went wrong.
+or:
+Unable to continue.
+The purpose of the traceback is to provide the complete execution path leading to the failure.
+A broken application should provide its own autopsy.
+======================================================================
+5. DEBUGGER SUBSYSTEM
+======================================================================
+The application includes a real debugging subsystem from day one.
+Example conceptual component:
+debugger.py
+The debugger is not something added after problems appear.
+It is part of the application's permanent architecture.
+AUTOMATIC MODE
+--------------
+The debugger infrastructure is always available during normal execution.
+If the application experiences a fatal exception:
+1. The error is intercepted at the appropriate global boundary.
+2. The complete traceback is emitted.
+3. Relevant diagnostic information is emitted.
+4. The process terminates.
+The debugger does not conceal the exception.
+It exposes it.
+MANUAL MODE
+-----------
+The debugger can also be deliberately entered or attached during development.
+This allows the developer to observe the application while it is running.
+Depending on the application, manual debugging may expose:
+- function execution
+- module transitions
+- state changes
+- object values
+- API requests
+- API responses
+- database operations
+- configuration values
+- routing decisions
+- subprocess activity
+- validation results
+- event handling
+- GUI events
+- startup sequence
+- shutdown sequence
+- exceptions
+- full tracebacks
+The point is that debugging capability already exists before it is needed.
+======================================================================
+6. STARTUP VALIDATION
+======================================================================
+Startup is not merely:
+"Launch the program."
+Startup is:
+"Prove that the program's required structure is valid, then launch."
+Before entering normal operation, validate everything that can reasonably be validated.
+Examples:
+- required directories exist
+- required files exist
+- configuration loads
+- configuration schema is valid
+- required values exist
+- required modules import
+- expansion subsystem imports
+- expansion modules validate
+- GUI routes exist
+- active GUI route validates
+- debugger initializes
+- strainer configuration validates
+- required interfaces exist
+- required functions are callable
+- dependencies are available
+- database configuration is valid
+- service configuration is valid
+- runtime environment is valid
+If required startup validation fails:
+DO NOT CONTINUE.
+Print the traceback and terminate.
+======================================================================
+7. EXPANSION SUBSYSTEM
+======================================================================
+Every application includes a generic expansion subsystem from day one.
+Example:
+expansion/
+    __init__.py
+    expansion_a.py
+    expansion_b.py
+    expansion_c.py
+    expansion_d.py
+    ...
+    expansion_x.py
+These are not pseudocode files.
+They are not TODO files.
+They are not fake implementations.
+They are real Python modules with valid entry points.
+They import correctly.
+They validate correctly.
+They are wired into the application architecture from the beginning.
+DUMMY DOES NOT MEAN FAKE
+------------------------
+An unused expansion module may contain only a very small legitimate function.
+For example:
+def validate():
+    return True
+That function does not pretend that some future feature exists.
+Its purpose is structural.
+It proves:
+- the file exists
+- Python can import it
+- the package can reach it
+- its required interface exists
+- startup validation can execute it
+- the expansion slot is connected correctly
+The expansion bay is empty of business functionality but fully connected structurally.
+EXPANSION PACKAGE
+-----------------
+The application should normally interact with the expansion subsystem rather than independently knowing about every expansion file.
+Conceptually:
+import expansion
+The expansion package owns:
+expansion_a
+expansion_b
+expansion_c
+...
+expansion_x
+It validates its own modules and exposes whatever public interfaces are required.
+USING AN EXPANSION SLOT
+-----------------------
+Suppose later development reveals:
+"Goddammit, we need a database connection subsystem that wasn't anticipated."
+Do not tear apart the architecture.
+Take an existing expansion slot.
+For example:
+expansion_a.py
+becomes something conceptually equivalent to:
+expansion_a_database_connect.py
+Then implement the real database functionality inside that already-connected architectural location.
+The feature uses the application's real configuration, debugging, validation, logging, and dependency structure.
+The expansion slot becomes real functionality.
+No architectural grafting is required.
+======================================================================
+8. EXPANSION RULE
+======================================================================
+Expansion exists because one fact about future software development is nearly certain:
+SOMETHING WILL BE NEEDED LATER THAT WAS NOT THOUGHT OF TODAY.
+The goal is not to predict every future feature.
+The goal is to guarantee that unforeseen functionality already has somewhere legitimate to go.
+Future feature development should preferably be:
+FILL AN EXISTING EXPANSION BAY
+rather than:
+CUT OPEN THE ARCHITECTURE AND INVENT SOMEWHERE TO ATTACH THIS THING.
+======================================================================
+9. EXPLICIT DEPENDENCIES
+======================================================================
+Every real module clearly declares the system components it depends on.
+For example:
+from config import whatever
+import expansion
+from whatever_package import whatever_service
+Dependencies should be obvious when opening the file.
+Avoid mysterious runtime dependencies that appear from nowhere.
+Avoid functionality that secretly reaches across unrelated layers.
+A module should make it reasonably clear:
+- what it imports
+- what it needs
+- what calls it
+- what it calls
+- what interface it exposes
+When an expansion slot becomes a real subsystem, give it the imports required by that subsystem and ensure those dependencies are validated.
+======================================================================
+10. MODULE CONTRACTS
+======================================================================
+Pre-wired components must have legitimate entry points.
+An empty expansion bay is still expected to satisfy its structural contract.
+A GUI implementation is expected to satisfy its GUI contract.
+A replacement subsystem is expected to satisfy the contract of the subsystem it replaces.
+Examples of possible contracts:
+validate()
+initialize()
+start()
+stop()
+shutdown()
+health_check()
+handle_event()
+connect()
+execute()
+The exact names depend on the application.
+The important rule is:
+A component does not become part of the system merely because a file exists.
+It becomes part of the system because it satisfies the required interface and passes validation.
+======================================================================
+11. GUI RESERVE ARCHITECTURE
+======================================================================
+GUI implementations deserve dedicated reserve paths because GUI systems tend to become deeply wired into event handling, state management, rendering, framework behavior, callbacks, threads, and user interaction.
+Therefore, do not rely exclusively on generic expansion slots for complete GUI replacement.
+Create multiple real GUI paths from day one.
+Example:
+gui/
+    primary/
+    reserve_1/
+    reserve_2/
+    reserve_3/
+or:
+gui_primary.py
+gui_reserve_a.py
+gui_reserve_b.py
+gui_reserve_c.py
+All GUI routes are legitimate modules.
+All required entry points exist.
+All are structurally wired to the application.
+All pass validation.
+Only the selected GUI implementation is active.
+======================================================================
+12. GUI ROUTER
+======================================================================
+The core application should not care whether GUI A, B, or C is active.
+A routing/configuration layer determines the active GUI.
+Conceptually:
+CORE
+  |
+  v
+GUI ROUTER
+  |
+  +--> GUI PRIMARY
+  |
+  +--> GUI RESERVE A
+  |
+  +--> GUI RESERVE B
+  |
+  +--> GUI RESERVE C
+The core talks to the GUI contract.
+The router selects the implementation.
+======================================================================
+13. GUI REPLACEMENT PROCEDURE
+======================================================================
+Suppose the primary GUI becomes a complete Frankenstein FUBAR mess.
+Do not rebuild the application.
+Do not rewrite the backend.
+Do not attempt endless surgery on an interface that has become unmaintainable.
+Instead:
+1. Shut down the bad GUI path.
+2. Disable its route in configuration.
+3. Activate one of the already-wired GUI reserve paths.
+4. Begin coding the replacement GUI from clean ground.
+5. Connect it through the existing GUI contract.
+6. Validate it.
+7. Test it against the real backend.
+8. Promote it to the active GUI.
+The core application remains intact.
+Conceptually:
+GUI_A = BROKEN
+CONFIG:
+GUI_A = disabled
+GUI_B = enabled
+CORE
+  |
+  v
+GUI ROUTER
+  |
+  v
+GUI_B
+Now rebuild the interface cleanly in GUI_B.
+======================================================================
+14. GUI RESERVES ARE NOT FAKE GUIS
+======================================================================
+A reserve GUI path does not pretend to contain a finished interface.
+It contains enough legitimate executable structure to prove that:
+- the module exists
+- it imports
+- the router can select it
+- its required entry point exists
+- configuration can activate it
+- startup validation recognizes it
+- the core application can hand control to it
+The GUI implementation itself may be intentionally empty until needed.
+Again:
+FUNCTIONALLY UNOCCUPIED
+does not mean:
+STRUCTURALLY FAKE.
+======================================================================
+15. CONFIGURATION AS SWITCHBOARD
+======================================================================
+Configuration controls architectural routing decisions.
+Examples include:
+- active GUI
+- disabled GUI
+- strained modules
+- enabled components
+- service selections
+- runtime modes
+- implementation routing
+The application should not require invasive source-code surgery merely to select between implementations that were intentionally designed to be selectable.
+If a GUI route changes, configuration changes.
+If a module is quarantined, configuration changes.
+The architecture then obeys that configuration explicitly.
+======================================================================
+16. STRAINER SUBSYSTEM
+======================================================================
+The application includes a strainer mechanism from day one.
+The strainer exists to completely exclude a known-bad module from execution.
+This is not a fallback system.
+This is not exception swallowing.
+This is not:
+"Try the broken module and ignore the error."
+The module is explicitly designated as quarantined.
+CONCEPTUAL CONFIGURATION
+------------------------
+STRAINER:
+ignore:
+    broken_module
+BEHAVIOR
+--------
+When the loader encounters a module listed in the strainer configuration:
+DO NOT LOAD IT.
+DO NOT EXECUTE IT.
+DO NOT CALL IT.
+DO NOT ATTEMPT TO RECOVER THROUGH IT.
+DO NOT SILENTLY SUBSTITUTE SOMETHING ELSE.
+It has been deliberately removed from the active application graph.
+======================================================================
+17. WHY THE STRAINER EXISTS
+======================================================================
+Sometimes a module becomes so damaged, tangled, obsolete, or unreliable that repairing it in place is no longer sensible.
+Without a strainer, the developer may be forced to immediately:
+- delete it
+- rewrite imports
+- alter routing
+- modify unrelated modules
+- change startup code
+- change configuration
+- change dependency relationships
+That creates unnecessary blast radius.
+The strainer provides an architectural quarantine mechanism.
+The bad module can remain physically present for examination while becoming logically absent from execution.
+======================================================================
+18. STRAINER + EXPANSION REPLACEMENT WORKFLOW
+======================================================================
+Suppose:
+module_old.py
+has become unusable.
+Procedure:
+1. Add module_old to STRAINER.
+2. Application now refuses to load module_old.
+3. Select an unused expansion slot.
+4. Implement a clean replacement.
+5. Give the replacement the required real imports.
+6. Implement the required contract.
+7. Validate the replacement.
+8. Route the required functionality to the replacement.
+9. Test using the real application.
+10. Remove the old module later when appropriate.
+Conceptually:
+BROKEN MODULE
+     |
+     v
+  STRAINER
+     |
+     X
+DO NOT LOAD
+EXPANSION SLOT
+     |
+     v
+CLEAN REPLACEMENT
+     |
+     v
+REAL APPLICATION
+======================================================================
+19. STRAINER IS EXPLICIT, NOT SILENT
+======================================================================
+There must be no confusion between:
+SILENT FALLBACK
+and:
+EXPLICIT QUARANTINE.
+Silent fallback:
+"Module A failed, so the software secretly used Module B."
+FORBIDDEN.
+Explicit quarantine:
+"Module A has been deliberately disabled in configuration. Module B is now explicitly configured as the replacement."
+ALLOWED.
+The distinction is developer intent and visibility.
+======================================================================
+20. FAILURE SHOULD NOT PROPAGATE THROUGH CORRUPTED STATE
+======================================================================
+The reason for fail-fast behavior is not merely aesthetic.
+If invalid state enters the system and execution continues, the original problem may become buried beneath secondary failures.
+Example:
+Bad configuration
+  ->
+wrong object created
+  ->
+wrong value stored
+  ->
+database receives garbage
+  ->
+GUI displays nonsense
+  ->
+later function crashes
+Now the visible crash may be five layers removed from the real cause.
+Fail fast instead:
+Bad configuration
+  ->
+FATAL ERROR
+  ->
+FULL TRACEBACK
+  ->
+PROCESS TERMINATES
+The closer the failure occurs to the violated assumption, the easier the problem is to diagnose.
+======================================================================
+21. ONE STRONG RUNTIME INVARIANT
+======================================================================
+The architecture should aim for this principle:
+IF THE PROGRAM IS RUNNING, EVERY REQUIRED CONDITION THAT HAS BEEN CHECKED SO FAR HAS PASSED.
+That does not mean bugs are impossible.
+It means the program refuses to knowingly continue through an invalid required state.
+======================================================================
+22. DEMONSTRATION RULE
+======================================================================
+Never create special demonstration software.
+If someone asks to see the application:
+SHOW THE APPLICATION.
+If feature X is being demonstrated:
+Feature X uses:
+- the real code
+- the real architecture
+- the real data flow
+- the real validation
+- the real error handling
+- the real persistence
+- the real services
+- the real GUI
+- the real execution path
+If the product crashes during the demonstration, then the actual product has revealed an actual bug.
+Fix the product.
+Do not patch a demo.
+======================================================================
+23. NO PLACEHOLDER SUCCESS
+======================================================================
+Never make unfinished functionality return a fake successful result just so another component can continue.
+If a feature does not exist:
+it does not exist.
+If an expansion bay is empty:
+it validates structurally but does not impersonate future functionality.
+If a GUI reserve has no real GUI yet:
+it validates structurally but does not impersonate the finished interface.
+A placeholder may prove architecture.
+It must never pretend to prove functionality.
+======================================================================
+24. COMPONENT REPLACEABILITY
+======================================================================
+A major design goal is:
+IMPLEMENTATIONS ARE REPLACEABLE.
+ARCHITECTURAL CONTRACTS ARE STABLE.
+Examples:
+Bad GUI?
+Replace GUI implementation.
+Bad database connector?
+Strain it and replace it.
+Unexpected new subsystem?
+Use expansion.
+Broken service adapter?
+Quarantine and replace.
+The application should not treat every implementation as permanent.
+======================================================================
+25. MINIMIZE BLAST RADIUS
+======================================================================
+When one component becomes FUBAR, its failure should not require rebuilding unrelated parts of the application.
+The architecture should encourage:
+ONE BROKEN MODULE
+  ->
+ONE MODULE REPLACEMENT
+rather than:
+ONE BROKEN MODULE
+  ->
+REWRITE HALF THE FUCKING APPLICATION
+======================================================================
+26. FROM-DAY-ONE PROJECT SKELETON
+======================================================================
+A conceptual starting structure might resemble:
+project/
+|
+|-- main.py
+|
+|-- config/
+|   |-- __init__.py
+|   |-- settings.*
+|   |-- routing.*
+|   `-- validation.py
+|
+|-- debugger/
+|   |-- __init__.py
+|   |-- debugger.py
+|   `-- traceback_handler.py
+|
+|-- strainer/
+|   |-- __init__.py
+|   |-- strainer.py
+|   `-- validation.py
+|
+|-- expansion/
+|   |-- __init__.py
+|   |-- expansion_a.py
+|   |-- expansion_b.py
+|   |-- expansion_c.py
+|   |-- expansion_d.py
+|   |-- ...
+|   `-- expansion_x.py
+|
+|-- gui/
+|   |-- __init__.py
+|   |-- router.py
+|   |-- gui_primary.py
+|   |-- gui_reserve_a.py
+|   |-- gui_reserve_b.py
+|   `-- gui_reserve_c.py
+|
+|-- core/
+|   |-- __init__.py
+|   |-- startup.py
+|   |-- validation.py
+|   |-- lifecycle.py
+|   `-- contracts.py
+|
+|-- services/
+|
+|-- data/
+|
+|-- tests/
+|
+`-- logs/
+The exact folders depend on the application.
+The important part is that the architectural escape mechanisms exist before the application becomes complicated.
+======================================================================
+27. CONCEPTUAL STARTUP SEQUENCE
+======================================================================
+Application startup should conceptually proceed like:
+1. Start diagnostic infrastructure.
+2. Load configuration.
+3. Validate configuration.
+4. Initialize strainer.
+5. Determine which modules are explicitly excluded.
+6. Load core modules.
+7. Load expansion subsystem.
+8. Validate every expansion slot.
+9. Load GUI router.
+10. Validate all required GUI routes.
+11. Determine active GUI.
+12. Validate required services.
+13. Validate database requirements.
+14. Validate external integration requirements.
+15. Validate required contracts.
+16. If anything required fails:
+       print complete traceback
+       terminate immediately
+17. If all required validation succeeds:
+       start real application.
+======================================================================
+28. DEVELOPMENT WORKFLOW
+======================================================================
+When implementing something new:
+1. Determine where it belongs in the finished architecture.
+2. If an existing subsystem owns it, implement it there.
+3. If it is unforeseen functionality, assign an expansion slot.
+4. Add the real dependencies.
+5. Implement the real entry point.
+6. Implement real validation.
+7. Connect it to the real application.
+8. Run startup validation.
+9. Enter the debugger when deeper observation is useful.
+10. Exercise the real code path.
+11. Allow failures to crash loudly.
+12. Read the complete traceback.
+13. Fix the actual failure.
+14. Repeat until the real feature works.
+======================================================================
+29. REPLACEMENT WORKFLOW
+======================================================================
+When an existing module becomes unmaintainable:
+1. Decide whether repair is still rational.
+2. If not, quarantine the bad module with STRAINER.
+3. Select an appropriate replacement path.
+Generic subsystem:
+    use EXPANSION.
+GUI:
+    use a dedicated GUI RESERVE.
+4. Build the clean implementation from scratch.
+5. Preserve the required interface contract.
+6. Connect required dependencies explicitly.
+7. Validate the replacement.
+8. Test it through the real application.
+9. Explicitly route the application to the replacement.
+10. Only then retire the old implementation.
+======================================================================
+30. GUI DISASTER WORKFLOW
+======================================================================
+If GUI_PRIMARY becomes Frankenstein FUBAR:
+DO NOT:
+- keep adding patches forever
+- contaminate the backend with GUI-specific fixes
+- redesign the core around the broken GUI
+- start the entire application from scratch
+DO:
+1. Disable GUI_PRIMARY in configuration.
+2. Activate GUI_RESERVE_A.
+3. Confirm GUI_RESERVE_A passes structural validation.
+4. Build the new GUI cleanly inside GUI_RESERVE_A.
+5. Connect it only through the defined GUI/core contracts.
+6. Test against the real backend.
+7. Promote GUI_RESERVE_A to production.
+The old GUI can remain available for reference until deliberately removed.
+======================================================================
+31. RULE FOR FUTURE SCRIPTS
+======================================================================
+Every new script must enter the architecture correctly.
+Before considering the script part of the application, confirm:
+[ ] It is located in the correct subsystem.
+[ ] It has explicit required imports.
+[ ] It uses the real configuration system.
+[ ] It participates in debugging/traceback behavior.
+[ ] It exposes the required entry point.
+[ ] It satisfies the appropriate interface contract.
+[ ] It has real validation.
+[ ] It contains no silent fallbacks.
+[ ] It contains no fake successful behavior.
+[ ] Required failure terminates appropriately.
+[ ] It can be reached through the intended real application path.
+======================================================================
+32. RULE FOR EXPANSION SCRIPTS
+======================================================================
+Every unused expansion slot must:
+[ ] physically exist
+[ ] be valid Python
+[ ] import successfully
+[ ] expose its required structural entry point
+[ ] be reachable through the expansion package
+[ ] pass startup validation
+[ ] contain no fake business functionality
+[ ] remain available for future assignment
+======================================================================
+33. RULE FOR GUI RESERVE SCRIPTS
+======================================================================
+Every GUI reserve must:
+[ ] physically exist
+[ ] import successfully
+[ ] satisfy the GUI structural contract
+[ ] be recognized by the GUI router
+[ ] be selectable through configuration
+[ ] pass validation
+[ ] contain no fake finished GUI
+[ ] remain sufficiently isolated that it can be rebuilt cleanly
+======================================================================
+34. RULE FOR STRAINER
+======================================================================
+STRAINER must:
+[ ] load before optional/problematic modules
+[ ] validate its configuration
+[ ] identify explicitly quarantined modules
+[ ] prevent those modules from entering execution
+[ ] announce that exclusion clearly
+[ ] never quietly substitute another implementation
+[ ] allow the developer to explicitly route a replacement afterward
+======================================================================
+35. RULE FOR DEBUGGER
+======================================================================
+DEBUGGER must:
+[ ] exist from day one
+[ ] capture fatal exceptions
+[ ] expose complete tracebacks
+[ ] preserve filenames
+[ ] preserve line numbers
+[ ] preserve call-chain information
+[ ] provide useful runtime context where appropriate
+[ ] support deliberate live inspection during development
+[ ] never turn a fatal error into silent success
+======================================================================
+36. ARCHITECTURAL PHILOSOPHY
+======================================================================
+Expect software to change.
+Expect unforeseen requirements.
+Expect some implementations to eventually become garbage.
+Expect GUIs to occasionally need complete replacement.
+Expect modules to occasionally need quarantine.
+Expect debugging to be necessary.
+Expect failures.
+Therefore:
+BUILD THE ESCAPE HATCHES BEFORE THE FIRE.
+======================================================================
+37. CORE PRINCIPLES
+======================================================================
+1. Build the real product from inception.
+2. Never build a fake demo architecture.
+3. Demonstrate the actual product.
+4. Fail fast.
+5. Never silently fall back.
+6. Never swallow required failures.
+7. Print complete tracebacks.
+8. Keep debugging infrastructure permanently wired in.
+9. Validate aggressively at startup.
+10. Pre-wire generic expansion capacity.
+11. Make expansion slots executable and structurally valid.
+12. Give GUIs dedicated replacement paths.
+13. Keep multiple GUI reserve paths wired from day one.
+14. Use configuration to explicitly select implementations.
+15. Quarantine broken modules using STRAINER.
+16. Replace quarantined functionality cleanly through existing architectural paths.
+17. Keep dependencies explicit.
+18. Require stable component contracts.
+19. Keep implementations replaceable.
+20. Minimize blast radius.
+21. Never let unfinished functionality pretend to be finished.
+22. Never allow the system to knowingly limp forward in an invalid state.
+23. If something is broken, make it obvious.
+24. If something must be replaced, already have somewhere for the replacement to go.
+25. If the application is still running, every required condition already checked should have passed.
+======================================================================
+38. THE SHORT VERSION
+======================================================================
+BUILD THE WHOLE MACHINE'S SKELETON FIRST.
+MAKE EVERY REQUIRED FAILURE KILL THE PROGRAM.
+MAKE EVERY FAILURE SCREAM EXACTLY WHERE IT DIED.
+KEEP THE DEBUGGER BUILT IN.
+KEEP EXPANSION BAYS BUILT IN.
+KEEP SPARE GUI ROUTES BUILT IN.
+KEEP A STRAINER AVAILABLE TO QUARANTINE BROKEN MODULES.
+MAKE EVERY MODULE PROVE THAT IT IS VALID.
+NEVER FAKE SUCCESS.
+NEVER SILENTLY FALL BACK.
+NEVER BUILD A DEMO THAT ISN'T THE REAL PRODUCT.
+WHEN SOMETHING NEW IS NEEDED:
+FILL AN EXPANSION BAY.
+WHEN A MODULE IS FUCKED:
+STRAIN IT AND BUILD ITS REPLACEMENT.
+WHEN THE GUI IS FUCKED:
+TURN OFF THAT GUI PATH AND BUILD CLEANLY IN AN ALREADY-WIRED RESERVE.
+THE ARCHITECTURE SHOULD EXPECT THAT PARTS WILL CHANGE WITHOUT REQUIRING THE APPLICATION ITSELF TO BE REBUILT.

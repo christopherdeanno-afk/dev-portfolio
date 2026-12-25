@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Automation Control Center",
+    "package": "automation_control_center",
+    "description": "Configuration placeholder for approved local jobs.",
+    "theme": "dark_console"
+  },
+  "entities": [
+    {
+      "name": "job",
+      "label": "Job",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "long_text"
+        },
+        {
+          "name": "enabled",
+          "type": "boolean",
+          "default": false
+        },
+        {
+          "name": "timeout_seconds",
+          "type": "integer"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "job_runner": true,
+    "approved_commands_only": true,
+    "history": true
+  }
+}

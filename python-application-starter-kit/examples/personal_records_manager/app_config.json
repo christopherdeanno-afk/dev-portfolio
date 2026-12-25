@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "_status": "WORKING_ATTACHMENT_EXAMPLE_WITH_DATABASE_METADATA_AND_BROWSER_CONTROLS",
+  "application": {
+    "name": "Personal Records Manager",
+    "package": "personal_records_manager",
+    "description": "Working personal records example with file fields, image fields, general attachments, and validated backup/restore.",
+    "theme": "warm_personal"
+  },
+  "entities": [
+    {
+      "name": "record",
+      "label": "Record",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "long_text"
+        },
+        {
+          "name": "status",
+          "type": "choice",
+          "options": [
+            "active",
+            "archived"
+          ],
+          "default": "active"
+        },
+        {
+          "name": "created_at",
+          "type": "datetime",
+          "default": "$now"
+        },
+        {
+          "name": "document",
+          "label": "Primary Document",
+          "type": "file",
+          "attachment": {
+            "max_size_bytes": 5242880,
+            "allowed_extensions": [
+              ".pdf",
+              ".txt",
+              ".md"
+            ],
+            "allowed_mime_types": [
+              "application/pdf",
+              "text/plain",
+              "text/markdown"
+            ]
+          }
+        },
+        {
+          "name": "photo",
+          "label": "Photo",
+          "type": "image",
+          "attachment": {
+            "max_size_bytes": 5242880,
+            "preview": true
+          }
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true,
+    "attachments": {
+      "enabled": true,
+      "general_record_attachments": true,
+      "max_size_bytes": 10485760,
+      "image_preview": true
+    },
+    "backup_restore": true
+  }
+}

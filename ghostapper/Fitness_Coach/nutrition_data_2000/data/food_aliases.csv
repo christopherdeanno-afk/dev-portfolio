@@ -1,0 +1,2689 @@
+alias_id,food_id,alias,alias_type
+1,1,"beef, ground, 73/27, raw",canonical
+2,1,"beef, ground, 73/27",short_form
+3,1,ground beef,synonym
+4,1,hamburger meat,synonym
+5,1,beef mince,regional
+6,2,"beef, ground, 73/27, pan-browned",canonical
+7,2,ground beef,synonym
+8,2,hamburger meat,synonym
+9,2,beef mince,regional
+10,3,"beef, ground, 80/20, raw",canonical
+11,3,"beef, ground, 80/20",short_form
+12,3,ground beef,synonym
+13,3,hamburger meat,synonym
+14,3,beef mince,regional
+15,3,ground beef 80 20,variant
+16,4,"beef, ground, 80/20, pan-browned",canonical
+17,4,ground beef,synonym
+18,4,hamburger meat,synonym
+19,4,beef mince,regional
+20,4,ground beef 80 20,variant
+21,5,"beef, ground, 85/15, raw",canonical
+22,5,"beef, ground, 85/15",short_form
+23,5,ground beef,synonym
+24,5,hamburger meat,synonym
+25,5,beef mince,regional
+26,6,"beef, ground, 85/15, pan-browned",canonical
+27,6,ground beef,synonym
+28,6,hamburger meat,synonym
+29,6,beef mince,regional
+30,7,"beef, ground, 90/10, raw",canonical
+31,7,"beef, ground, 90/10",short_form
+32,7,ground beef,synonym
+33,7,hamburger meat,synonym
+34,7,beef mince,regional
+35,8,"beef, ground, 90/10, pan-browned",canonical
+36,8,ground beef,synonym
+37,8,hamburger meat,synonym
+38,8,beef mince,regional
+39,9,"beef, ground, 93/7, raw",canonical
+40,9,"beef, ground, 93/7",short_form
+41,9,ground beef,synonym
+42,9,hamburger meat,synonym
+43,9,beef mince,regional
+44,10,"beef, ground, 93/7, pan-browned",canonical
+45,10,ground beef,synonym
+46,10,hamburger meat,synonym
+47,10,beef mince,regional
+48,11,"beef, ribeye, lean and fat, 1/8 inch trim, raw",canonical
+49,11,"beef, ribeye, lean and fat, 1/8 inch trim",short_form
+50,11,rib eye,spacing_variant
+51,11,ribeye steak,synonym
+52,12,"beef, ribeye, lean only, raw",canonical
+53,12,"beef, ribeye, lean only",short_form
+54,12,rib eye,spacing_variant
+55,12,ribeye steak,synonym
+56,13,"beef, ribeye, lean and fat, 1/8 inch trim, grilled",canonical
+57,13,"beef, ribeye, lean and fat, 1/8 inch trim",short_form
+58,13,rib eye,spacing_variant
+59,13,ribeye steak,synonym
+60,14,"beef, ribeye, lean only, grilled",canonical
+61,14,"beef, ribeye, lean only",short_form
+62,14,rib eye,spacing_variant
+63,14,ribeye steak,synonym
+64,15,"beef, sirloin, lean and fat, 1/8 inch trim, raw",canonical
+65,15,"beef, sirloin, lean and fat, 1/8 inch trim",short_form
+66,15,sirloin steak,synonym
+67,16,"beef, sirloin, lean only, raw",canonical
+68,16,"beef, sirloin, lean only",short_form
+69,16,sirloin steak,synonym
+70,17,"beef, sirloin, lean and fat, 1/8 inch trim, grilled",canonical
+71,17,"beef, sirloin, lean and fat, 1/8 inch trim",short_form
+72,17,sirloin steak,synonym
+73,18,"beef, sirloin, lean only, grilled",canonical
+74,18,"beef, sirloin, lean only",short_form
+75,18,sirloin steak,synonym
+76,19,"beef, top loin (strip steak), lean and fat, 1/8 inch trim, raw",canonical
+77,19,"beef, top loin (strip steak), lean and fat, 1/8 inch trim",short_form
+78,19,"variant_2_beef, top loin (strip steak), lean and fat, 1/8 inch trim, raw",system_generated
+79,20,"beef, top loin (strip steak), lean only, raw",canonical
+80,20,"beef, top loin (strip steak), lean only",short_form
+81,20,"variant_2_beef, top loin (strip steak), lean only, raw",system_generated
+82,21,"beef, top loin (strip steak), lean and fat, 1/8 inch trim, grilled",canonical
+83,21,"beef, top loin (strip steak), lean and fat, 1/8 inch trim",short_form
+84,21,"variant_2_beef, top loin (strip steak), lean and fat, 1/8 inch trim, grilled",system_generated
+85,22,"beef, top loin (strip steak), lean only, grilled",canonical
+86,22,"beef, top loin (strip steak), lean only",short_form
+87,22,"variant_2_beef, top loin (strip steak), lean only, grilled",system_generated
+88,23,"beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim, raw",canonical
+89,23,"beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim",short_form
+90,23,filet,short_form
+91,23,tenderloin,synonym
+92,24,"beef, tenderloin (filet mignon), lean only, raw",canonical
+93,24,"beef, tenderloin (filet mignon), lean only",short_form
+94,24,filet,short_form
+95,24,tenderloin,synonym
+96,25,"beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim, grilled",canonical
+97,25,"beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim",short_form
+98,25,filet,short_form
+99,25,tenderloin,synonym
+100,26,"beef, tenderloin (filet mignon), lean only, grilled",canonical
+101,26,"beef, tenderloin (filet mignon), lean only",short_form
+102,26,filet,short_form
+103,26,tenderloin,synonym
+104,27,"beef, chuck roast, lean and fat, 1/8 inch trim, raw",canonical
+105,27,"beef, chuck roast, lean and fat, 1/8 inch trim",short_form
+106,27,"variant_2_beef, chuck roast, lean and fat, 1/8 inch trim, raw",system_generated
+107,28,"beef, chuck roast, lean only, raw",canonical
+108,28,"beef, chuck roast, lean only",short_form
+109,28,"variant_2_beef, chuck roast, lean only, raw",system_generated
+110,29,"beef, chuck roast, lean and fat, 1/8 inch trim, braised",canonical
+111,29,"variant_1_beef, chuck roast, lean and fat, 1/8 inch trim, braised",system_generated
+112,29,"variant_2_beef, chuck roast, lean and fat, 1/8 inch trim, braised",system_generated
+113,30,"beef, chuck roast, lean only, braised",canonical
+114,30,"variant_1_beef, chuck roast, lean only, braised",system_generated
+115,30,"variant_2_beef, chuck roast, lean only, braised",system_generated
+116,31,"beef, brisket, lean and fat, 1/8 inch trim, raw",canonical
+117,31,"beef, brisket, lean and fat, 1/8 inch trim",short_form
+118,31,"variant_2_beef, brisket, lean and fat, 1/8 inch trim, raw",system_generated
+119,32,"beef, brisket, lean only, raw",canonical
+120,32,"beef, brisket, lean only",short_form
+121,32,"variant_2_beef, brisket, lean only, raw",system_generated
+122,33,"beef, brisket, lean and fat, 1/8 inch trim, braised",canonical
+123,33,"variant_1_beef, brisket, lean and fat, 1/8 inch trim, braised",system_generated
+124,33,"variant_2_beef, brisket, lean and fat, 1/8 inch trim, braised",system_generated
+125,34,"beef, brisket, lean only, braised",canonical
+126,34,"variant_1_beef, brisket, lean only, braised",system_generated
+127,34,"variant_2_beef, brisket, lean only, braised",system_generated
+128,35,"beef, short ribs, lean and fat, 1/8 inch trim, raw",canonical
+129,35,"beef, short ribs, lean and fat, 1/8 inch trim",short_form
+130,35,"variant_2_beef, short ribs, lean and fat, 1/8 inch trim, raw",system_generated
+131,36,"beef, short ribs, lean only, raw",canonical
+132,36,"beef, short ribs, lean only",short_form
+133,36,"variant_2_beef, short ribs, lean only, raw",system_generated
+134,37,"beef, short ribs, lean and fat, 1/8 inch trim, braised",canonical
+135,37,"variant_1_beef, short ribs, lean and fat, 1/8 inch trim, braised",system_generated
+136,37,"variant_2_beef, short ribs, lean and fat, 1/8 inch trim, braised",system_generated
+137,38,"beef, short ribs, lean only, braised",canonical
+138,38,"variant_1_beef, short ribs, lean only, braised",system_generated
+139,38,"variant_2_beef, short ribs, lean only, braised",system_generated
+140,39,"beef, back ribs, lean and fat, 1/8 inch trim, raw",canonical
+141,39,"beef, back ribs, lean and fat, 1/8 inch trim",short_form
+142,39,"variant_2_beef, back ribs, lean and fat, 1/8 inch trim, raw",system_generated
+143,40,"beef, back ribs, lean only, raw",canonical
+144,40,"beef, back ribs, lean only",short_form
+145,40,"variant_2_beef, back ribs, lean only, raw",system_generated
+146,41,"beef, back ribs, lean and fat, 1/8 inch trim, roasted",canonical
+147,41,"beef, back ribs, lean and fat, 1/8 inch trim",short_form
+148,41,"variant_2_beef, back ribs, lean and fat, 1/8 inch trim, roasted",system_generated
+149,42,"beef, back ribs, lean only, roasted",canonical
+150,42,"beef, back ribs, lean only",short_form
+151,42,"variant_2_beef, back ribs, lean only, roasted",system_generated
+152,43,"beef, liver, lean and fat, 1/8 inch trim, raw",canonical
+153,43,"beef, liver, lean and fat, 1/8 inch trim",short_form
+154,43,"variant_2_beef, liver, lean and fat, 1/8 inch trim, raw",system_generated
+155,44,"beef, liver, lean only, raw",canonical
+156,44,"beef, liver, lean only",short_form
+157,44,"variant_2_beef, liver, lean only, raw",system_generated
+158,45,"beef, liver, lean and fat, 1/8 inch trim, pan-fried",canonical
+159,45,"beef, liver, lean and fat, 1/8 inch trim",short_form
+160,45,"variant_2_beef, liver, lean and fat, 1/8 inch trim, pan-fried",system_generated
+161,46,"beef, liver, lean only, pan-fried",canonical
+162,46,"beef, liver, lean only",short_form
+163,46,"variant_2_beef, liver, lean only, pan-fried",system_generated
+164,47,"beef, heart, lean and fat, 1/8 inch trim, raw",canonical
+165,47,"beef, heart, lean and fat, 1/8 inch trim",short_form
+166,47,"variant_2_beef, heart, lean and fat, 1/8 inch trim, raw",system_generated
+167,48,"beef, heart, lean only, raw",canonical
+168,48,"beef, heart, lean only",short_form
+169,48,"variant_2_beef, heart, lean only, raw",system_generated
+170,49,"beef, heart, lean and fat, 1/8 inch trim, braised",canonical
+171,49,"variant_1_beef, heart, lean and fat, 1/8 inch trim, braised",system_generated
+172,49,"variant_2_beef, heart, lean and fat, 1/8 inch trim, braised",system_generated
+173,50,"beef, heart, lean only, braised",canonical
+174,50,"variant_1_beef, heart, lean only, braised",system_generated
+175,50,"variant_2_beef, heart, lean only, braised",system_generated
+176,51,"pork, loin chop, boneless, raw",canonical
+177,51,"pork, loin chop, boneless",short_form
+178,51,"variant_2_pork, loin chop, boneless, raw",system_generated
+179,52,"pork, loin chop, boneless, grilled",canonical
+180,52,"pork, loin chop, boneless",short_form
+181,52,"variant_2_pork, loin chop, boneless, grilled",system_generated
+182,53,"pork, loin chop, bone-in, raw",canonical
+183,53,"pork, loin chop, bone-in",short_form
+184,53,"variant_2_pork, loin chop, bone-in, raw",system_generated
+185,54,"pork, loin chop, bone-in, grilled",canonical
+186,54,"pork, loin chop, bone-in",short_form
+187,54,"variant_2_pork, loin chop, bone-in, grilled",system_generated
+188,55,"pork, tenderloin, raw",canonical
+189,55,"pork, tenderloin",short_form
+190,55,"variant_2_pork, tenderloin, raw",system_generated
+191,56,"pork, tenderloin, roasted",canonical
+192,56,"pork, tenderloin",short_form
+193,56,"variant_2_pork, tenderloin, roasted",system_generated
+194,57,"pork, shoulder, boston butt, raw",canonical
+195,57,"pork, shoulder, boston butt",short_form
+196,57,"variant_2_pork, shoulder, boston butt, raw",system_generated
+197,58,"pork, shoulder, boston butt, braised",canonical
+198,58,"variant_1_pork, shoulder, boston butt, braised",system_generated
+199,58,"variant_2_pork, shoulder, boston butt, braised",system_generated
+200,59,"pork, spare ribs, raw",canonical
+201,59,"pork, spare ribs",short_form
+202,59,"variant_2_pork, spare ribs, raw",system_generated
+203,60,"pork, spare ribs, roasted",canonical
+204,60,"pork, spare ribs",short_form
+205,60,"variant_2_pork, spare ribs, roasted",system_generated
+206,61,"pork, baby back ribs, raw",canonical
+207,61,"pork, baby back ribs",short_form
+208,61,"variant_2_pork, baby back ribs, raw",system_generated
+209,62,"pork, baby back ribs, grilled",canonical
+210,62,"pork, baby back ribs",short_form
+211,62,"variant_2_pork, baby back ribs, grilled",system_generated
+212,63,"pork, ground pork, raw",canonical
+213,63,"pork, ground pork",short_form
+214,63,"variant_2_pork, ground pork, raw",system_generated
+215,64,"pork, ground pork, cooked",canonical
+216,64,"pork, ground pork",short_form
+217,64,"variant_2_pork, ground pork, cooked",system_generated
+218,65,"pork, bacon, pan-fried",canonical
+219,65,"pork, bacon",short_form
+220,65,bacon,short_form
+221,65,bacon strips,synonym
+222,66,"pork, bacon, thick cut, pan-fried",canonical
+223,66,"pork, bacon, thick cut",short_form
+224,66,bacon,short_form
+225,66,bacon strips,synonym
+226,67,"pork, canadian bacon",canonical
+227,67,"variant_1_pork, canadian bacon",system_generated
+228,67,"variant_2_pork, canadian bacon",system_generated
+229,68,"pork, ham, sliced, deli",canonical
+230,68,"variant_1_pork, ham, sliced, deli",system_generated
+231,68,"variant_2_pork, ham, sliced, deli",system_generated
+232,69,"pork, ham, whole, roasted",canonical
+233,69,"pork, ham, whole",short_form
+234,69,"variant_2_pork, ham, whole, roasted",system_generated
+235,70,"pork, prosciutto",canonical
+236,70,"variant_1_pork, prosciutto",system_generated
+237,70,"variant_2_pork, prosciutto",system_generated
+238,71,"pork, sausage, breakfast links, cooked",canonical
+239,71,"pork, sausage, breakfast links",short_form
+240,71,breakfast sausage,synonym
+241,71,sausage links,synonym
+242,71,sausage patties,variant
+243,72,"pork, sausage, breakfast patty, cooked",canonical
+244,72,"pork, sausage, breakfast patty",short_form
+245,72,breakfast sausage,synonym
+246,72,sausage links,variant
+247,72,sausage patties,synonym
+248,73,"pork, sausage, italian, raw",canonical
+249,73,"pork, sausage, italian",short_form
+250,73,"variant_2_pork, sausage, italian, raw",system_generated
+251,74,"pork, sausage, italian, cooked",canonical
+252,74,"pork, sausage, italian",short_form
+253,74,"variant_2_pork, sausage, italian, cooked",system_generated
+254,75,"pork, bratwurst, cooked",canonical
+255,75,"pork, bratwurst",short_form
+256,75,brat,nickname
+257,75,brats,plural
+258,76,"pork, chorizo, raw",canonical
+259,76,"pork, chorizo",short_form
+260,76,"variant_2_pork, chorizo, raw",system_generated
+261,77,"pork, hot dog, pork",canonical
+262,77,"variant_1_pork, hot dog, pork",system_generated
+263,77,"variant_2_pork, hot dog, pork",system_generated
+264,78,"chicken, breast, boneless, skinless, raw",canonical
+265,78,"chicken, breast, boneless, skinless",short_form
+266,78,chicken breast,synonym
+267,78,chicken breasts,plural
+268,79,"chicken, breast, boneless, skinless, grilled",canonical
+269,79,"chicken, breast, boneless, skinless",short_form
+270,79,chicken breast,synonym
+271,79,chicken breasts,plural
+272,80,"chicken, breast, boneless, skinless, baked",canonical
+273,80,"chicken, breast, boneless, skinless",short_form
+274,80,chicken breast,synonym
+275,80,chicken breasts,plural
+276,81,"chicken, breast, bone-in, with skin, raw",canonical
+277,81,"chicken, breast, bone-in, with skin",short_form
+278,81,chicken breast,synonym
+279,81,chicken breasts,plural
+280,82,"chicken, breast, bone-in, with skin, roasted",canonical
+281,82,"chicken, breast, bone-in, with skin",short_form
+282,82,chicken breast,synonym
+283,82,chicken breasts,plural
+284,83,"chicken, thigh, boneless, skinless, raw",canonical
+285,83,"chicken, thigh, boneless, skinless",short_form
+286,83,chicken thigh,synonym
+287,83,chicken thighs,plural
+288,84,"chicken, thigh, boneless, skinless, grilled",canonical
+289,84,"chicken, thigh, boneless, skinless",short_form
+290,84,chicken thigh,synonym
+291,84,chicken thighs,plural
+292,85,"chicken, thigh, boneless, skinless, baked",canonical
+293,85,"chicken, thigh, boneless, skinless",short_form
+294,85,chicken thigh,synonym
+295,85,chicken thighs,plural
+296,86,"chicken, thigh, bone-in, with skin, raw",canonical
+297,86,"chicken, thigh, bone-in, with skin",short_form
+298,86,chicken thigh,synonym
+299,86,chicken thighs,plural
+300,87,"chicken, thigh, bone-in, with skin, roasted",canonical
+301,87,"chicken, thigh, bone-in, with skin",short_form
+302,87,chicken thigh,synonym
+303,87,chicken thighs,plural
+304,88,"chicken, drumstick, with skin, raw",canonical
+305,88,"chicken, drumstick, with skin",short_form
+306,88,"variant_2_chicken, drumstick, with skin, raw",system_generated
+307,89,"chicken, drumstick, with skin, roasted",canonical
+308,89,"chicken, drumstick, with skin",short_form
+309,89,"variant_2_chicken, drumstick, with skin, roasted",system_generated
+310,90,"chicken, drumstick, with skin, fried",canonical
+311,90,"chicken, drumstick, with skin",short_form
+312,90,"variant_2_chicken, drumstick, with skin, fried",system_generated
+313,91,"chicken, wing, with skin, raw",canonical
+314,91,"chicken, wing, with skin",short_form
+315,91,chicken wing,synonym
+316,91,chicken wings,plural
+317,91,wings,short_form
+318,92,"chicken, wing, with skin, roasted",canonical
+319,92,"chicken, wing, with skin",short_form
+320,92,chicken wing,synonym
+321,92,chicken wings,plural
+322,92,wings,short_form
+323,93,"chicken, wing, with skin, fried",canonical
+324,93,"chicken, wing, with skin",short_form
+325,93,chicken wing,synonym
+326,93,chicken wings,plural
+327,93,wings,short_form
+328,94,"chicken, whole chicken, with skin, raw",canonical
+329,94,"chicken, whole chicken, with skin",short_form
+330,94,"variant_2_chicken, whole chicken, with skin, raw",system_generated
+331,95,"chicken, whole chicken, with skin, roasted",canonical
+332,95,"chicken, whole chicken, with skin",short_form
+333,95,"variant_2_chicken, whole chicken, with skin, roasted",system_generated
+334,96,"chicken, ground chicken, raw",canonical
+335,96,"chicken, ground chicken",short_form
+336,96,"variant_2_chicken, ground chicken, raw",system_generated
+337,97,"chicken, ground chicken, cooked",canonical
+338,97,"chicken, ground chicken",short_form
+339,97,"variant_2_chicken, ground chicken, cooked",system_generated
+340,98,"chicken, liver, raw",canonical
+341,98,"chicken, liver",short_form
+342,98,"variant_2_chicken, liver, raw",system_generated
+343,99,"chicken, liver, pan-fried",canonical
+344,99,"chicken, liver",short_form
+345,99,"variant_2_chicken, liver, pan-fried",system_generated
+346,100,"turkey, breast, boneless, skinless, raw",canonical
+347,100,"turkey, breast, boneless, skinless",short_form
+348,100,"variant_2_turkey, breast, boneless, skinless, raw",system_generated
+349,101,"turkey, breast, boneless, skinless, roasted",canonical
+350,101,"turkey, breast, boneless, skinless",short_form
+351,101,"variant_2_turkey, breast, boneless, skinless, roasted",system_generated
+352,102,"turkey, ground turkey, 93/7, raw",canonical
+353,102,"turkey, ground turkey, 93/7",short_form
+354,102,"variant_2_turkey, ground turkey, 93/7, raw",system_generated
+355,103,"turkey, ground turkey, 93/7, cooked",canonical
+356,103,"turkey, ground turkey, 93/7",short_form
+357,103,"variant_2_turkey, ground turkey, 93/7, cooked",system_generated
+358,104,"turkey, ground turkey, 85/15, raw",canonical
+359,104,"turkey, ground turkey, 85/15",short_form
+360,104,"variant_2_turkey, ground turkey, 85/15, raw",system_generated
+361,105,"turkey, ground turkey, 85/15, cooked",canonical
+362,105,"turkey, ground turkey, 85/15",short_form
+363,105,"variant_2_turkey, ground turkey, 85/15, cooked",system_generated
+364,106,"turkey, whole turkey, with skin, raw",canonical
+365,106,"turkey, whole turkey, with skin",short_form
+366,106,"variant_2_turkey, whole turkey, with skin, raw",system_generated
+367,107,"turkey, whole turkey, with skin, roasted",canonical
+368,107,"turkey, whole turkey, with skin",short_form
+369,107,"variant_2_turkey, whole turkey, with skin, roasted",system_generated
+370,108,"turkey, deli turkey, sliced, prepared",canonical
+371,108,"variant_1_turkey, deli turkey, sliced, prepared",system_generated
+372,108,"variant_2_turkey, deli turkey, sliced, prepared",system_generated
+373,109,"duck, whole, with skin, raw",canonical
+374,109,"duck, whole, with skin",short_form
+375,109,"variant_2_duck, whole, with skin, raw",system_generated
+376,110,"duck, whole, with skin, roasted",canonical
+377,110,"duck, whole, with skin",short_form
+378,110,"variant_2_duck, whole, with skin, roasted",system_generated
+379,111,"duck breast, boneless, raw",canonical
+380,111,"duck breast, boneless",short_form
+381,111,"variant_2_duck breast, boneless, raw",system_generated
+382,112,"fish, salmon, atlantic, farmed, raw",canonical
+383,112,"fish, salmon, atlantic, farmed",short_form
+384,112,salmon,short_form
+385,112,salmon fillet,synonym
+386,112,atlantic salmon,variant
+387,113,"fish, salmon, atlantic, farmed, baked",canonical
+388,113,"fish, salmon, atlantic, farmed",short_form
+389,113,salmon,short_form
+390,113,salmon fillet,synonym
+391,113,atlantic salmon,variant
+392,114,"fish, salmon, atlantic, farmed, grilled",canonical
+393,114,"fish, salmon, atlantic, farmed",short_form
+394,114,salmon,short_form
+395,114,salmon fillet,synonym
+396,114,atlantic salmon,variant
+397,115,"fish, salmon, atlantic, wild, raw",canonical
+398,115,"fish, salmon, atlantic, wild",short_form
+399,115,salmon,short_form
+400,115,salmon fillet,synonym
+401,115,atlantic salmon,variant
+402,116,"fish, salmon, atlantic, wild, baked",canonical
+403,116,"fish, salmon, atlantic, wild",short_form
+404,116,salmon,short_form
+405,116,salmon fillet,synonym
+406,116,atlantic salmon,variant
+407,117,"fish, salmon, atlantic, wild, grilled",canonical
+408,117,"fish, salmon, atlantic, wild",short_form
+409,117,salmon,short_form
+410,117,salmon fillet,synonym
+411,117,atlantic salmon,variant
+412,118,"fish, salmon, sockeye, wild, raw",canonical
+413,118,"fish, salmon, sockeye, wild",short_form
+414,118,salmon,short_form
+415,118,salmon fillet,synonym
+416,119,"fish, salmon, sockeye, wild, baked",canonical
+417,119,"fish, salmon, sockeye, wild",short_form
+418,119,salmon,short_form
+419,119,salmon fillet,synonym
+420,120,"fish, salmon, canned, with bones, canned",canonical
+421,120,salmon,short_form
+422,120,salmon fillet,synonym
+423,121,"fish, mackerel, atlantic, raw",canonical
+424,121,"fish, mackerel, atlantic",short_form
+425,121,mackerel,short_form
+426,121,mackerel fillet,synonym
+427,122,"fish, mackerel, atlantic, baked",canonical
+428,122,"fish, mackerel, atlantic",short_form
+429,122,mackerel,short_form
+430,122,mackerel fillet,synonym
+431,123,"fish, mackerel, pacific (chub), raw",canonical
+432,123,"fish, mackerel, pacific (chub)",short_form
+433,123,mackerel,short_form
+434,123,mackerel fillet,synonym
+435,124,"fish, mackerel, pacific (chub), baked",canonical
+436,124,"fish, mackerel, pacific (chub)",short_form
+437,124,mackerel,short_form
+438,124,mackerel fillet,synonym
+439,125,"fish, sardines, canned in oil, canned",canonical
+440,125,sardines,short_form
+441,125,sardine,singular
+442,126,"fish, sardines, canned in water, canned",canonical
+443,126,sardines,short_form
+444,126,sardine,singular
+445,127,"fish, herring, atlantic, raw",canonical
+446,127,"fish, herring, atlantic",short_form
+447,127,"variant_2_fish, herring, atlantic, raw",system_generated
+448,128,"fish, herring, atlantic, pickled",canonical
+449,128,"variant_1_fish, herring, atlantic, pickled",system_generated
+450,128,"variant_2_fish, herring, atlantic, pickled",system_generated
+451,129,"fish, anchovies, canned in oil, canned",canonical
+452,129,"variant_1_fish, anchovies, canned in oil, canned",system_generated
+453,129,"variant_2_fish, anchovies, canned in oil, canned",system_generated
+454,130,"fish, cod, atlantic, raw",canonical
+455,130,"fish, cod, atlantic",short_form
+456,130,"variant_2_fish, cod, atlantic, raw",system_generated
+457,131,"fish, cod, atlantic, baked",canonical
+458,131,"fish, cod, atlantic",short_form
+459,131,"variant_2_fish, cod, atlantic, baked",system_generated
+460,132,"fish, haddock, raw",canonical
+461,132,"fish, haddock",short_form
+462,132,"variant_2_fish, haddock, raw",system_generated
+463,133,"fish, haddock, baked",canonical
+464,133,"fish, haddock",short_form
+465,133,"variant_2_fish, haddock, baked",system_generated
+466,134,"fish, tilapia, raw",canonical
+467,134,"fish, tilapia",short_form
+468,134,"variant_2_fish, tilapia, raw",system_generated
+469,135,"fish, tilapia, baked",canonical
+470,135,"fish, tilapia",short_form
+471,135,"variant_2_fish, tilapia, baked",system_generated
+472,136,"fish, halibut, raw",canonical
+473,136,"fish, halibut",short_form
+474,136,"variant_2_fish, halibut, raw",system_generated
+475,137,"fish, halibut, grilled",canonical
+476,137,"fish, halibut",short_form
+477,137,"variant_2_fish, halibut, grilled",system_generated
+478,138,"fish, mahi mahi, raw",canonical
+479,138,"fish, mahi mahi",short_form
+480,138,"variant_2_fish, mahi mahi, raw",system_generated
+481,139,"fish, mahi mahi, grilled",canonical
+482,139,"fish, mahi mahi",short_form
+483,139,"variant_2_fish, mahi mahi, grilled",system_generated
+484,140,"fish, sea bass, raw",canonical
+485,140,"fish, sea bass",short_form
+486,140,"variant_2_fish, sea bass, raw",system_generated
+487,141,"fish, sea bass, baked",canonical
+488,141,"fish, sea bass",short_form
+489,141,"variant_2_fish, sea bass, baked",system_generated
+490,142,"fish, tuna, bluefin, raw",canonical
+491,142,"fish, tuna, bluefin",short_form
+492,142,tuna,short_form
+493,143,"fish, tuna, yellowfin (ahi), raw",canonical
+494,143,"fish, tuna, yellowfin (ahi)",short_form
+495,143,tuna,short_form
+496,144,"fish, tuna, canned in water, drained",canonical
+497,144,tuna,short_form
+498,144,canned tuna,synonym
+499,145,"fish, tuna, canned in oil, drained",canonical
+500,145,tuna,short_form
+501,145,canned tuna,synonym
+502,146,"fish, tuna, albacore, canned in water",canonical
+503,146,tuna,short_form
+504,146,canned tuna,synonym
+505,147,"shrimp, raw",canonical
+506,147,shrimp,short_form
+507,147,"variant_2_shrimp, raw",system_generated
+508,148,"shrimp, cooked, boiled",canonical
+509,148,"shrimp, boiled",short_form
+510,148,"variant_2_shrimp, cooked, boiled",system_generated
+511,149,"shrimp, breaded, fried",canonical
+512,149,"shrimp, breaded",short_form
+513,149,"variant_2_shrimp, breaded, fried",system_generated
+514,150,"crab, alaska king, raw",canonical
+515,150,"crab, alaska king",short_form
+516,150,"variant_2_crab, alaska king, raw",system_generated
+517,151,"crab, blue, cooked",canonical
+518,151,"crab, blue",short_form
+519,151,"variant_2_crab, blue, cooked",system_generated
+520,152,"crab, imitation (surimi)",canonical
+521,152,"variant_1_crab, imitation (surimi)",system_generated
+522,152,"variant_2_crab, imitation (surimi)",system_generated
+523,153,"lobster, northern, cooked",canonical
+524,153,"lobster, northern",short_form
+525,153,"variant_2_lobster, northern, cooked",system_generated
+526,154,"scallops, raw",canonical
+527,154,scallops,short_form
+528,154,"variant_2_scallops, raw",system_generated
+529,155,"scallops, cooked",canonical
+530,155,scallops,short_form
+531,155,"variant_2_scallops, cooked",system_generated
+532,156,"oysters, eastern, raw",canonical
+533,156,"oysters, eastern",short_form
+534,156,"variant_2_oysters, eastern, raw",system_generated
+535,157,"mussels, blue, cooked",canonical
+536,157,"mussels, blue",short_form
+537,157,"variant_2_mussels, blue, cooked",system_generated
+538,158,"clams, cooked",canonical
+539,158,clams,short_form
+540,158,"variant_2_clams, cooked",system_generated
+541,159,"whole milk, 3.25%",canonical
+542,159,whole milk,synonym
+543,159,milk,short_form
+544,160,"reduced fat milk, 2%",canonical
+545,160,"variant_1_reduced fat milk, 2%",system_generated
+546,160,"variant_2_reduced fat milk, 2%",system_generated
+547,161,"low fat milk, 1%",canonical
+548,161,"variant_1_low fat milk, 1%",system_generated
+549,161,"variant_2_low fat milk, 1%",system_generated
+550,162,"nonfat milk, skim",canonical
+551,162,"variant_1_nonfat milk, skim",system_generated
+552,162,"variant_2_nonfat milk, skim",system_generated
+553,163,half and half cream,canonical
+554,163,variant_1_half and half cream,system_generated
+555,163,variant_2_half and half cream,system_generated
+556,164,heavy whipping cream,canonical
+557,164,variant_1_heavy whipping cream,system_generated
+558,164,variant_2_heavy whipping cream,system_generated
+559,165,"sour cream, regular",canonical
+560,165,"variant_1_sour cream, regular",system_generated
+561,165,"variant_2_sour cream, regular",system_generated
+562,166,"sour cream, light",canonical
+563,166,"variant_1_sour cream, light",system_generated
+564,166,"variant_2_sour cream, light",system_generated
+565,167,"butter, salted",canonical
+566,167,butter,short_form
+567,167,salted butter,variant
+568,168,"butter, unsalted",canonical
+569,168,butter,short_form
+570,168,salted butter,variant
+571,169,"butter, grass-fed, salted",canonical
+572,169,butter,short_form
+573,169,salted butter,variant
+574,170,ghee (clarified butter),canonical
+575,170,butter,short_form
+576,170,variant_2_ghee (clarified butter),system_generated
+577,171,"cheese, cheddar",canonical
+578,171,cheddar cheese,synonym
+579,171,cheddar,short_form
+580,172,"cheese, mozzarella",canonical
+581,172,mozzarella cheese,synonym
+582,172,mozzarella,short_form
+583,172,mozarella,misspelling
+584,173,"cheese, swiss",canonical
+585,173,"variant_1_cheese, swiss",system_generated
+586,173,"variant_2_cheese, swiss",system_generated
+587,174,"cheese, parmesan",canonical
+588,174,"variant_1_cheese, parmesan",system_generated
+589,174,"variant_2_cheese, parmesan",system_generated
+590,175,"cheese, provolone",canonical
+591,175,"variant_1_cheese, provolone",system_generated
+592,175,"variant_2_cheese, provolone",system_generated
+593,176,"cheese, american",canonical
+594,176,"variant_1_cheese, american",system_generated
+595,176,"variant_2_cheese, american",system_generated
+596,177,"cheese, monterey jack",canonical
+597,177,"variant_1_cheese, monterey jack",system_generated
+598,177,"variant_2_cheese, monterey jack",system_generated
+599,178,"cheese, pepper jack",canonical
+600,178,"variant_1_cheese, pepper jack",system_generated
+601,178,"variant_2_cheese, pepper jack",system_generated
+602,179,"cheese, colby",canonical
+603,179,"variant_1_cheese, colby",system_generated
+604,179,"variant_2_cheese, colby",system_generated
+605,180,"cheese, brie",canonical
+606,180,"variant_1_cheese, brie",system_generated
+607,180,"variant_2_cheese, brie",system_generated
+608,181,"cheese, camembert",canonical
+609,181,"variant_1_cheese, camembert",system_generated
+610,181,"variant_2_cheese, camembert",system_generated
+611,182,"cheese, feta",canonical
+612,182,"variant_1_cheese, feta",system_generated
+613,182,"variant_2_cheese, feta",system_generated
+614,183,"cheese, goat cheese",canonical
+615,183,"variant_1_cheese, goat cheese",system_generated
+616,183,"variant_2_cheese, goat cheese",system_generated
+617,184,"cheese, blue cheese",canonical
+618,184,"variant_1_cheese, blue cheese",system_generated
+619,184,"variant_2_cheese, blue cheese",system_generated
+620,185,"cheese, gorgonzola",canonical
+621,185,"variant_1_cheese, gorgonzola",system_generated
+622,185,"variant_2_cheese, gorgonzola",system_generated
+623,186,"cheese, muenster",canonical
+624,186,muenster,short_form
+625,186,munster,misspelling
+626,187,"cheese, gouda",canonical
+627,187,"variant_1_cheese, gouda",system_generated
+628,187,"variant_2_cheese, gouda",system_generated
+629,188,"cheese, havarti",canonical
+630,188,"variant_1_cheese, havarti",system_generated
+631,188,"variant_2_cheese, havarti",system_generated
+632,189,"cheese, gruyere",canonical
+633,189,"variant_1_cheese, gruyere",system_generated
+634,189,"variant_2_cheese, gruyere",system_generated
+635,190,"cheese, cottage cheese, 4% milkfat",canonical
+636,190,"variant_1_cheese, cottage cheese, 4% milkfat",system_generated
+637,190,"variant_2_cheese, cottage cheese, 4% milkfat",system_generated
+638,191,"cheese, cottage cheese, 2% milkfat",canonical
+639,191,"variant_1_cheese, cottage cheese, 2% milkfat",system_generated
+640,191,"variant_2_cheese, cottage cheese, 2% milkfat",system_generated
+641,192,"cheese, ricotta cheese, whole milk",canonical
+642,192,whole milk,synonym
+643,192,milk,short_form
+644,193,"cheese, cream cheese",canonical
+645,193,"variant_1_cheese, cream cheese",system_generated
+646,193,"variant_2_cheese, cream cheese",system_generated
+647,194,"cheese, neufchatel",canonical
+648,194,"variant_1_cheese, neufchatel",system_generated
+649,194,"variant_2_cheese, neufchatel",system_generated
+650,195,"yogurt, plain, whole milk",canonical
+651,195,whole milk,synonym
+652,195,milk,short_form
+653,196,"yogurt, plain, low fat",canonical
+654,196,"variant_1_yogurt, plain, low fat",system_generated
+655,196,"variant_2_yogurt, plain, low fat",system_generated
+656,197,"yogurt, plain, nonfat",canonical
+657,197,"variant_1_yogurt, plain, nonfat",system_generated
+658,197,"variant_2_yogurt, plain, nonfat",system_generated
+659,198,"yogurt, greek, plain, whole milk",canonical
+660,198,whole milk,synonym
+661,198,milk,short_form
+662,199,"yogurt, greek, plain, nonfat",canonical
+663,199,"variant_1_yogurt, greek, plain, nonfat",system_generated
+664,199,"variant_2_yogurt, greek, plain, nonfat",system_generated
+665,200,"yogurt, greek, vanilla, nonfat",canonical
+666,200,"variant_1_yogurt, greek, vanilla, nonfat",system_generated
+667,200,"variant_2_yogurt, greek, vanilla, nonfat",system_generated
+668,201,"kefir, plain, whole milk",canonical
+669,201,whole milk,synonym
+670,201,milk,short_form
+671,202,"ice cream, vanilla, regular",canonical
+672,202,"variant_1_ice cream, vanilla, regular",system_generated
+673,202,"variant_2_ice cream, vanilla, regular",system_generated
+674,203,"ice cream, chocolate, regular",canonical
+675,203,"variant_1_ice cream, chocolate, regular",system_generated
+676,203,"variant_2_ice cream, chocolate, regular",system_generated
+677,204,"ice cream, strawberry, regular",canonical
+678,204,"variant_1_ice cream, strawberry, regular",system_generated
+679,204,"variant_2_ice cream, strawberry, regular",system_generated
+680,205,"egg, whole, raw, large",canonical
+681,205,"egg, whole, large",short_form
+682,205,egg,short_form
+683,205,eggs,plural
+684,206,"egg, whole, cooked, hard-boiled",canonical
+685,206,"egg, whole, hard-boiled",short_form
+686,206,egg,short_form
+687,206,eggs,plural
+688,207,"egg, whole, cooked, scrambled",canonical
+689,207,"egg, whole, scrambled",short_form
+690,207,egg,short_form
+691,207,eggs,plural
+692,208,"egg, whole, cooked, fried",canonical
+693,208,"egg, whole, fried",short_form
+694,208,egg,short_form
+695,208,eggs,plural
+696,209,"egg, whole, cooked, poached",canonical
+697,209,"egg, whole, poached",short_form
+698,209,egg,short_form
+699,209,eggs,plural
+700,210,"egg, whole, cooked, omelet",canonical
+701,210,"egg, whole, omelet",short_form
+702,210,egg,short_form
+703,210,eggs,plural
+704,211,"egg white, raw",canonical
+705,211,egg white,short_form
+706,211,"variant_2_egg white, raw",system_generated
+707,212,"egg white, cooked",canonical
+708,212,egg white,short_form
+709,212,"variant_2_egg white, cooked",system_generated
+710,213,"egg yolk, raw",canonical
+711,213,egg yolk,short_form
+712,213,"variant_2_egg yolk, raw",system_generated
+713,214,"egg yolk, cooked",canonical
+714,214,egg yolk,short_form
+715,214,"variant_2_egg yolk, cooked",system_generated
+716,215,"egg, duck, whole, raw",canonical
+717,215,"egg, duck, whole",short_form
+718,215,"variant_2_egg, duck, whole, raw",system_generated
+719,216,"egg, quail, whole, raw",canonical
+720,216,"egg, quail, whole",short_form
+721,216,"variant_2_egg, quail, whole, raw",system_generated
+722,217,beef tallow,canonical
+723,217,tallow,short_form
+724,217,beef fat,synonym
+725,218,lard (pork fat),canonical
+726,218,lard,short_form
+727,218,pork fat,synonym
+728,219,duck fat,canonical
+729,219,variant_1_duck fat,system_generated
+730,219,variant_2_duck fat,system_generated
+731,220,chicken fat (schmaltz),canonical
+732,220,variant_1_chicken fat (schmaltz),system_generated
+733,220,variant_2_chicken fat (schmaltz),system_generated
+734,221,suet (beef kidney fat),canonical
+735,221,variant_1_suet (beef kidney fat),system_generated
+736,221,variant_2_suet (beef kidney fat),system_generated
+737,222,"olive oil, extra virgin",canonical
+738,222,olive oil,short_form
+739,222,evoo,acronym
+740,223,"olive oil, refined",canonical
+741,223,olive oil,short_form
+742,223,"variant_2_olive oil, refined",system_generated
+743,224,avocado oil,canonical
+744,224,variant_1_avocado oil,system_generated
+745,224,variant_2_avocado oil,system_generated
+746,225,macadamia nut oil,canonical
+747,225,variant_1_macadamia nut oil,system_generated
+748,225,variant_2_macadamia nut oil,system_generated
+749,226,coconut oil,canonical
+750,226,coconut oil,short_form
+751,226,variant_2_coconut oil,system_generated
+752,227,palm oil,canonical
+753,227,variant_1_palm oil,system_generated
+754,227,variant_2_palm oil,system_generated
+755,228,cocoa butter,canonical
+756,228,butter,short_form
+757,228,variant_2_cocoa butter,system_generated
+758,229,soybean oil,canonical
+759,229,soybean oil,short_form
+760,229,soy oil,synonym
+761,230,corn oil,canonical
+762,230,variant_1_corn oil,system_generated
+763,230,variant_2_corn oil,system_generated
+764,231,canola oil,canonical
+765,231,canola oil,short_form
+766,231,rapeseed oil,synonym
+767,232,sunflower oil,canonical
+768,232,variant_1_sunflower oil,system_generated
+769,232,variant_2_sunflower oil,system_generated
+770,233,safflower oil,canonical
+771,233,variant_1_safflower oil,system_generated
+772,233,variant_2_safflower oil,system_generated
+773,234,cottonseed oil,canonical
+774,234,variant_1_cottonseed oil,system_generated
+775,234,variant_2_cottonseed oil,system_generated
+776,235,grapeseed oil,canonical
+777,235,variant_1_grapeseed oil,system_generated
+778,235,variant_2_grapeseed oil,system_generated
+779,236,peanut oil,canonical
+780,236,variant_1_peanut oil,system_generated
+781,236,variant_2_peanut oil,system_generated
+782,237,sesame oil,canonical
+783,237,variant_1_sesame oil,system_generated
+784,237,variant_2_sesame oil,system_generated
+785,238,vegetable oil blend,canonical
+786,238,vegetable oil,short_form
+787,238,variant_2_vegetable oil blend,system_generated
+788,239,"spinach, raw",canonical
+789,239,spinach,short_form
+790,239,"spinach, raw alt 1",system_generated
+791,240,"spinach, cooked",canonical
+792,240,spinach,short_form
+793,240,"spinach, cooked alt 1",system_generated
+794,241,"kale, raw",canonical
+795,241,kale,short_form
+796,241,"variant_2_kale, raw",system_generated
+797,242,"kale, cooked",canonical
+798,242,kale,short_form
+799,242,"variant_2_kale, cooked",system_generated
+800,243,"broccoli, raw",canonical
+801,243,broccoli,short_form
+802,243,brocoli,misspelling
+803,244,"broccoli, cooked",canonical
+804,244,broccoli,short_form
+805,244,brocoli,misspelling
+806,245,"cauliflower, raw",canonical
+807,245,cauliflower,short_form
+808,245,"cauliflower, raw alt 1",system_generated
+809,246,"cauliflower, cooked",canonical
+810,246,cauliflower,short_form
+811,246,"cauliflower, cooked alt 1",system_generated
+812,247,"carrots, raw",canonical
+813,247,carrots,short_form
+814,247,"variant_2_carrots, raw",system_generated
+815,248,"carrots, cooked",canonical
+816,248,carrots,short_form
+817,248,"variant_2_carrots, cooked",system_generated
+818,249,"celery, raw",canonical
+819,249,celery,short_form
+820,249,"variant_2_celery, raw",system_generated
+821,250,"celery, cooked",canonical
+822,250,celery,short_form
+823,250,"variant_2_celery, cooked",system_generated
+824,251,"cucumber, raw",canonical
+825,251,cucumber,short_form
+826,251,"variant_2_cucumber, raw",system_generated
+827,252,"cucumber, cooked",canonical
+828,252,cucumber,short_form
+829,252,"variant_2_cucumber, cooked",system_generated
+830,253,"lettuce, romaine, raw",canonical
+831,253,"lettuce, romaine",short_form
+832,253,"variant_2_lettuce, romaine, raw",system_generated
+833,254,"lettuce, romaine, cooked",canonical
+834,254,"lettuce, romaine",short_form
+835,254,"variant_2_lettuce, romaine, cooked",system_generated
+836,255,"lettuce, iceberg, raw",canonical
+837,255,"lettuce, iceberg",short_form
+838,255,"variant_2_lettuce, iceberg, raw",system_generated
+839,256,"lettuce, iceberg, cooked",canonical
+840,256,"lettuce, iceberg",short_form
+841,256,"variant_2_lettuce, iceberg, cooked",system_generated
+842,257,"tomatoes, raw",canonical
+843,257,tomatoes,short_form
+844,257,"variant_2_tomatoes, raw",system_generated
+845,258,"tomatoes, cooked",canonical
+846,258,tomatoes,short_form
+847,258,"variant_2_tomatoes, cooked",system_generated
+848,259,"bell peppers, green, raw",canonical
+849,259,"bell peppers, green",short_form
+850,259,"variant_2_bell peppers, green, raw",system_generated
+851,260,"bell peppers, green, cooked",canonical
+852,260,"bell peppers, green",short_form
+853,260,"variant_2_bell peppers, green, cooked",system_generated
+854,261,"bell peppers, red, raw",canonical
+855,261,"bell peppers, red",short_form
+856,261,"variant_2_bell peppers, red, raw",system_generated
+857,262,"bell peppers, red, cooked",canonical
+858,262,"bell peppers, red",short_form
+859,262,"variant_2_bell peppers, red, cooked",system_generated
+860,263,"onions, raw",canonical
+861,263,onions,short_form
+862,263,"variant_2_onions, raw",system_generated
+863,264,"onions, cooked",canonical
+864,264,onions,short_form
+865,264,"variant_2_onions, cooked",system_generated
+866,265,"garlic, raw",canonical
+867,265,garlic,short_form
+868,265,"variant_2_garlic, raw",system_generated
+869,266,"garlic, cooked",canonical
+870,266,garlic,short_form
+871,266,"variant_2_garlic, cooked",system_generated
+872,267,"mushrooms, raw",canonical
+873,267,mushrooms,short_form
+874,267,"variant_2_mushrooms, raw",system_generated
+875,268,"mushrooms, cooked",canonical
+876,268,mushrooms,short_form
+877,268,"variant_2_mushrooms, cooked",system_generated
+878,269,"zucchini, raw",canonical
+879,269,zucchini,short_form
+880,269,"variant_2_zucchini, raw",system_generated
+881,270,"zucchini, cooked",canonical
+882,270,zucchini,short_form
+883,270,"variant_2_zucchini, cooked",system_generated
+884,271,"asparagus, raw",canonical
+885,271,asparagus,short_form
+886,271,"variant_2_asparagus, raw",system_generated
+887,272,"asparagus, cooked",canonical
+888,272,asparagus,short_form
+889,272,"variant_2_asparagus, cooked",system_generated
+890,273,"green beans, raw",canonical
+891,273,green beans,short_form
+892,273,"variant_2_green beans, raw",system_generated
+893,274,"green beans, cooked",canonical
+894,274,green beans,short_form
+895,274,"variant_2_green beans, cooked",system_generated
+896,275,"peas, raw",canonical
+897,275,peas,short_form
+898,275,"variant_2_peas, raw",system_generated
+899,276,"peas, cooked",canonical
+900,276,peas,short_form
+901,276,"variant_2_peas, cooked",system_generated
+902,277,"corn, raw",canonical
+903,277,corn,short_form
+904,277,"variant_2_corn, raw",system_generated
+905,278,"corn, cooked",canonical
+906,278,corn,short_form
+907,278,"variant_2_corn, cooked",system_generated
+908,279,"potatoes, russet, raw",canonical
+909,279,"potatoes, russet",short_form
+910,279,"variant_2_potatoes, russet, raw",system_generated
+911,280,"potatoes, russet, cooked",canonical
+912,280,"potatoes, russet",short_form
+913,280,"variant_2_potatoes, russet, cooked",system_generated
+914,281,"sweet potatoes, raw",canonical
+915,281,sweet potatoes,short_form
+916,281,"variant_2_sweet potatoes, raw",system_generated
+917,282,"sweet potatoes, cooked",canonical
+918,282,sweet potatoes,short_form
+919,282,"variant_2_sweet potatoes, cooked",system_generated
+920,283,"beets, raw",canonical
+921,283,beets,short_form
+922,283,"variant_2_beets, raw",system_generated
+923,284,"beets, cooked",canonical
+924,284,beets,short_form
+925,284,"variant_2_beets, cooked",system_generated
+926,285,"cabbage, raw",canonical
+927,285,cabbage,short_form
+928,285,"variant_2_cabbage, raw",system_generated
+929,286,"cabbage, cooked",canonical
+930,286,cabbage,short_form
+931,286,"variant_2_cabbage, cooked",system_generated
+932,287,"apples, raw",canonical
+933,287,apples,short_form
+934,287,apple,singular
+935,287,apples,plural
+936,288,"bananas, raw",canonical
+937,288,bananas,short_form
+938,288,banana,singular
+939,288,bananas,plural
+940,289,"oranges, raw",canonical
+941,289,oranges,short_form
+942,289,"variant_2_oranges, raw",system_generated
+943,290,"grapes, raw",canonical
+944,290,grapes,short_form
+945,290,"variant_2_grapes, raw",system_generated
+946,291,"strawberries, raw",canonical
+947,291,strawberries,short_form
+948,291,"variant_2_strawberries, raw",system_generated
+949,292,"blueberries, raw",canonical
+950,292,blueberries,short_form
+951,292,"variant_2_blueberries, raw",system_generated
+952,293,"raspberries, raw",canonical
+953,293,raspberries,short_form
+954,293,"variant_2_raspberries, raw",system_generated
+955,294,"peaches, raw",canonical
+956,294,peaches,short_form
+957,294,"variant_2_peaches, raw",system_generated
+958,295,"pears, raw",canonical
+959,295,pears,short_form
+960,295,"variant_2_pears, raw",system_generated
+961,296,"watermelon, raw",canonical
+962,296,watermelon,short_form
+963,296,"variant_2_watermelon, raw",system_generated
+964,297,"cantaloupe, raw",canonical
+965,297,cantaloupe,short_form
+966,297,"variant_2_cantaloupe, raw",system_generated
+967,298,"pineapple, raw",canonical
+968,298,pineapple,short_form
+969,298,"variant_2_pineapple, raw",system_generated
+970,299,"mango, raw",canonical
+971,299,mango,short_form
+972,299,"variant_2_mango, raw",system_generated
+973,300,"kiwi, raw",canonical
+974,300,kiwi,short_form
+975,300,"variant_2_kiwi, raw",system_generated
+976,301,"cherries, raw",canonical
+977,301,cherries,short_form
+978,301,"variant_2_cherries, raw",system_generated
+979,302,"plums, raw",canonical
+980,302,plums,short_form
+981,302,"variant_2_plums, raw",system_generated
+982,303,"apricots, raw",canonical
+983,303,apricots,short_form
+984,303,"variant_2_apricots, raw",system_generated
+985,304,"grapefruit, raw",canonical
+986,304,grapefruit,short_form
+987,304,"variant_2_grapefruit, raw",system_generated
+988,305,"lemons, raw",canonical
+989,305,lemons,short_form
+990,305,"variant_2_lemons, raw",system_generated
+991,306,"limes, raw",canonical
+992,306,limes,short_form
+993,306,"variant_2_limes, raw",system_generated
+994,307,"rice, white, raw",canonical
+995,307,"rice, white",short_form
+996,307,"variant_2_rice, white, raw",system_generated
+997,308,"rice, white, cooked",canonical
+998,308,"rice, white",short_form
+999,308,"variant_2_rice, white, cooked",system_generated
+1000,309,"rice, brown, raw",canonical
+1001,309,"rice, brown",short_form
+1002,309,"variant_2_rice, brown, raw",system_generated
+1003,310,"rice, brown, cooked",canonical
+1004,310,"rice, brown",short_form
+1005,310,"variant_2_rice, brown, cooked",system_generated
+1006,311,"pasta, spaghetti, dry",canonical
+1007,311,"variant_1_pasta, spaghetti, dry",system_generated
+1008,311,"variant_2_pasta, spaghetti, dry",system_generated
+1009,312,"pasta, spaghetti, cooked",canonical
+1010,312,"pasta, spaghetti",short_form
+1011,312,"variant_2_pasta, spaghetti, cooked",system_generated
+1012,313,"pasta, penne, dry",canonical
+1013,313,"variant_1_pasta, penne, dry",system_generated
+1014,313,"variant_2_pasta, penne, dry",system_generated
+1015,314,"pasta, penne, cooked",canonical
+1016,314,"pasta, penne",short_form
+1017,314,"variant_2_pasta, penne, cooked",system_generated
+1018,315,"bread, white, baked",canonical
+1019,315,"bread, white",short_form
+1020,315,"variant_2_bread, white, baked",system_generated
+1021,316,"bread, whole wheat, baked",canonical
+1022,316,"bread, whole wheat",short_form
+1023,316,"variant_2_bread, whole wheat, baked",system_generated
+1024,317,"oatmeal, dry",canonical
+1025,317,"variant_1_oatmeal, dry",system_generated
+1026,317,"variant_2_oatmeal, dry",system_generated
+1027,318,"oatmeal, cooked",canonical
+1028,318,oatmeal,short_form
+1029,318,"variant_2_oatmeal, cooked",system_generated
+1030,319,"quinoa, raw",canonical
+1031,319,quinoa,short_form
+1032,319,"variant_2_quinoa, raw",system_generated
+1033,320,"quinoa, cooked",canonical
+1034,320,quinoa,short_form
+1035,320,"variant_2_quinoa, cooked",system_generated
+1036,321,"tortillas, flour, prepared",canonical
+1037,321,"variant_1_tortillas, flour, prepared",system_generated
+1038,321,"variant_2_tortillas, flour, prepared",system_generated
+1039,322,"tortillas, corn, prepared",canonical
+1040,322,"variant_1_tortillas, corn, prepared",system_generated
+1041,322,"variant_2_tortillas, corn, prepared",system_generated
+1042,323,"almonds, raw",canonical
+1043,323,almonds,short_form
+1044,323,"variant_2_almonds, raw",system_generated
+1045,324,"almonds, roasted, salted",canonical
+1046,324,"almonds, salted",short_form
+1047,324,"variant_2_almonds, roasted, salted",system_generated
+1048,325,"cashews, raw",canonical
+1049,325,cashews,short_form
+1050,325,"variant_2_cashews, raw",system_generated
+1051,326,"cashews, roasted, salted",canonical
+1052,326,"cashews, salted",short_form
+1053,326,"variant_2_cashews, roasted, salted",system_generated
+1054,327,"peanuts, raw",canonical
+1055,327,peanuts,short_form
+1056,327,"variant_2_peanuts, raw",system_generated
+1057,328,"peanuts, roasted, salted",canonical
+1058,328,"peanuts, salted",short_form
+1059,328,"variant_2_peanuts, roasted, salted",system_generated
+1060,329,"walnuts, raw",canonical
+1061,329,walnuts,short_form
+1062,329,"variant_2_walnuts, raw",system_generated
+1063,330,"walnuts, roasted, salted",canonical
+1064,330,"walnuts, salted",short_form
+1065,330,"variant_2_walnuts, roasted, salted",system_generated
+1066,331,"pecans, raw",canonical
+1067,331,pecans,short_form
+1068,331,"variant_2_pecans, raw",system_generated
+1069,332,"pecans, roasted, salted",canonical
+1070,332,"pecans, salted",short_form
+1071,332,"variant_2_pecans, roasted, salted",system_generated
+1072,333,"pizza, cheese",canonical
+1073,333,pizza,short_form
+1074,333,"variant_2_pizza, cheese",system_generated
+1075,334,"pizza, pepperoni",canonical
+1076,334,pizza,short_form
+1077,334,"variant_2_pizza, pepperoni",system_generated
+1078,335,"hamburger, plain",canonical
+1079,335,hamburger,short_form
+1080,335,burger,synonym
+1081,336,cheeseburger,canonical
+1082,336,cheeseburger,short_form
+1083,336,cheese burger,spacing_variant
+1084,337,"taco, beef",canonical
+1085,337,"variant_1_taco, beef",system_generated
+1086,337,"variant_2_taco, beef",system_generated
+1087,338,"burrito, bean and cheese",canonical
+1088,338,"variant_1_burrito, bean and cheese",system_generated
+1089,338,"variant_2_burrito, bean and cheese",system_generated
+1090,339,spaghetti with marinara,canonical
+1091,339,variant_1_spaghetti with marinara,system_generated
+1092,339,variant_2_spaghetti with marinara,system_generated
+1093,340,lasagna with meat,canonical
+1094,340,variant_1_lasagna with meat,system_generated
+1095,340,variant_2_lasagna with meat,system_generated
+1096,341,fried chicken,canonical
+1097,341,variant_1_fried chicken,system_generated
+1098,341,variant_2_fried chicken,system_generated
+1099,342,french fries,canonical
+1100,342,variant_1_french fries,system_generated
+1101,342,variant_2_french fries,system_generated
+1102,343,chicken nuggets,canonical
+1103,343,variant_1_chicken nuggets,system_generated
+1104,343,variant_2_chicken nuggets,system_generated
+1105,344,"sandwich, turkey",canonical
+1106,344,"variant_1_sandwich, turkey",system_generated
+1107,344,"variant_2_sandwich, turkey",system_generated
+1108,345,"sandwich, ham",canonical
+1109,345,"variant_1_sandwich, ham",system_generated
+1110,345,"variant_2_sandwich, ham",system_generated
+1111,346,"salad, caesar",canonical
+1112,346,"variant_1_salad, caesar",system_generated
+1113,346,"variant_2_salad, caesar",system_generated
+1114,347,"soup, chicken noodle",canonical
+1115,347,"variant_1_soup, chicken noodle",system_generated
+1116,347,"variant_2_soup, chicken noodle",system_generated
+1117,348,mixed dish variation 1,canonical
+1118,348,variant_1_mixed dish variation 1,system_generated
+1119,348,variant_2_mixed dish variation 1,system_generated
+1120,349,mixed dish variation 2,canonical
+1121,349,variant_1_mixed dish variation 2,system_generated
+1122,349,variant_2_mixed dish variation 2,system_generated
+1123,350,mixed dish variation 3,canonical
+1124,350,variant_1_mixed dish variation 3,system_generated
+1125,350,variant_2_mixed dish variation 3,system_generated
+1126,351,mixed dish variation 4,canonical
+1127,351,variant_1_mixed dish variation 4,system_generated
+1128,351,variant_2_mixed dish variation 4,system_generated
+1129,352,mixed dish variation 5,canonical
+1130,352,variant_1_mixed dish variation 5,system_generated
+1131,352,variant_2_mixed dish variation 5,system_generated
+1132,353,mixed dish variation 6,canonical
+1133,353,variant_1_mixed dish variation 6,system_generated
+1134,353,variant_2_mixed dish variation 6,system_generated
+1135,354,mixed dish variation 7,canonical
+1136,354,variant_1_mixed dish variation 7,system_generated
+1137,354,variant_2_mixed dish variation 7,system_generated
+1138,355,mixed dish variation 8,canonical
+1139,355,variant_1_mixed dish variation 8,system_generated
+1140,355,variant_2_mixed dish variation 8,system_generated
+1141,356,mixed dish variation 9,canonical
+1142,356,variant_1_mixed dish variation 9,system_generated
+1143,356,variant_2_mixed dish variation 9,system_generated
+1144,357,mixed dish variation 10,canonical
+1145,357,variant_1_mixed dish variation 10,system_generated
+1146,357,variant_2_mixed dish variation 10,system_generated
+1147,358,mixed dish variation 11,canonical
+1148,358,variant_1_mixed dish variation 11,system_generated
+1149,358,variant_2_mixed dish variation 11,system_generated
+1150,359,mixed dish variation 12,canonical
+1151,359,variant_1_mixed dish variation 12,system_generated
+1152,359,variant_2_mixed dish variation 12,system_generated
+1153,360,mixed dish variation 13,canonical
+1154,360,variant_1_mixed dish variation 13,system_generated
+1155,360,variant_2_mixed dish variation 13,system_generated
+1156,361,mixed dish variation 14,canonical
+1157,361,variant_1_mixed dish variation 14,system_generated
+1158,361,variant_2_mixed dish variation 14,system_generated
+1159,362,mixed dish variation 15,canonical
+1160,362,variant_1_mixed dish variation 15,system_generated
+1161,362,variant_2_mixed dish variation 15,system_generated
+1162,363,mixed dish variation 16,canonical
+1163,363,variant_1_mixed dish variation 16,system_generated
+1164,363,variant_2_mixed dish variation 16,system_generated
+1165,364,mixed dish variation 17,canonical
+1166,364,variant_1_mixed dish variation 17,system_generated
+1167,364,variant_2_mixed dish variation 17,system_generated
+1168,365,mixed dish variation 18,canonical
+1169,365,variant_1_mixed dish variation 18,system_generated
+1170,365,variant_2_mixed dish variation 18,system_generated
+1171,366,mixed dish variation 19,canonical
+1172,366,variant_1_mixed dish variation 19,system_generated
+1173,366,variant_2_mixed dish variation 19,system_generated
+1174,367,mixed dish variation 20,canonical
+1175,367,variant_1_mixed dish variation 20,system_generated
+1176,367,variant_2_mixed dish variation 20,system_generated
+1177,368,mixed dish variation 21,canonical
+1178,368,variant_1_mixed dish variation 21,system_generated
+1179,368,variant_2_mixed dish variation 21,system_generated
+1180,369,mixed dish variation 22,canonical
+1181,369,variant_1_mixed dish variation 22,system_generated
+1182,369,variant_2_mixed dish variation 22,system_generated
+1183,370,mixed dish variation 23,canonical
+1184,370,variant_1_mixed dish variation 23,system_generated
+1185,370,variant_2_mixed dish variation 23,system_generated
+1186,371,mixed dish variation 24,canonical
+1187,371,variant_1_mixed dish variation 24,system_generated
+1188,371,variant_2_mixed dish variation 24,system_generated
+1189,372,mixed dish variation 25,canonical
+1190,372,variant_1_mixed dish variation 25,system_generated
+1191,372,variant_2_mixed dish variation 25,system_generated
+1192,373,mixed dish variation 26,canonical
+1193,373,variant_1_mixed dish variation 26,system_generated
+1194,373,variant_2_mixed dish variation 26,system_generated
+1195,374,mixed dish variation 27,canonical
+1196,374,variant_1_mixed dish variation 27,system_generated
+1197,374,variant_2_mixed dish variation 27,system_generated
+1198,375,mixed dish variation 28,canonical
+1199,375,variant_1_mixed dish variation 28,system_generated
+1200,375,variant_2_mixed dish variation 28,system_generated
+1201,376,mixed dish variation 29,canonical
+1202,376,variant_1_mixed dish variation 29,system_generated
+1203,376,variant_2_mixed dish variation 29,system_generated
+1204,377,mixed dish variation 30,canonical
+1205,377,variant_1_mixed dish variation 30,system_generated
+1206,377,variant_2_mixed dish variation 30,system_generated
+1207,378,mixed dish variation 31,canonical
+1208,378,variant_1_mixed dish variation 31,system_generated
+1209,378,variant_2_mixed dish variation 31,system_generated
+1210,379,mixed dish variation 32,canonical
+1211,379,variant_1_mixed dish variation 32,system_generated
+1212,379,variant_2_mixed dish variation 32,system_generated
+1213,380,mixed dish variation 33,canonical
+1214,380,variant_1_mixed dish variation 33,system_generated
+1215,380,variant_2_mixed dish variation 33,system_generated
+1216,381,mixed dish variation 34,canonical
+1217,381,variant_1_mixed dish variation 34,system_generated
+1218,381,variant_2_mixed dish variation 34,system_generated
+1219,382,mixed dish variation 35,canonical
+1220,382,variant_1_mixed dish variation 35,system_generated
+1221,382,variant_2_mixed dish variation 35,system_generated
+1222,383,mixed dish variation 36,canonical
+1223,383,variant_1_mixed dish variation 36,system_generated
+1224,383,variant_2_mixed dish variation 36,system_generated
+1225,384,mixed dish variation 37,canonical
+1226,384,variant_1_mixed dish variation 37,system_generated
+1227,384,variant_2_mixed dish variation 37,system_generated
+1228,385,mixed dish variation 38,canonical
+1229,385,variant_1_mixed dish variation 38,system_generated
+1230,385,variant_2_mixed dish variation 38,system_generated
+1231,386,mixed dish variation 39,canonical
+1232,386,variant_1_mixed dish variation 39,system_generated
+1233,386,variant_2_mixed dish variation 39,system_generated
+1234,387,mixed dish variation 40,canonical
+1235,387,variant_1_mixed dish variation 40,system_generated
+1236,387,variant_2_mixed dish variation 40,system_generated
+1237,388,mixed dish variation 41,canonical
+1238,388,variant_1_mixed dish variation 41,system_generated
+1239,388,variant_2_mixed dish variation 41,system_generated
+1240,389,mixed dish variation 42,canonical
+1241,389,variant_1_mixed dish variation 42,system_generated
+1242,389,variant_2_mixed dish variation 42,system_generated
+1243,390,mixed dish variation 43,canonical
+1244,390,variant_1_mixed dish variation 43,system_generated
+1245,390,variant_2_mixed dish variation 43,system_generated
+1246,391,mixed dish variation 44,canonical
+1247,391,variant_1_mixed dish variation 44,system_generated
+1248,391,variant_2_mixed dish variation 44,system_generated
+1249,392,mixed dish variation 45,canonical
+1250,392,variant_1_mixed dish variation 45,system_generated
+1251,392,variant_2_mixed dish variation 45,system_generated
+1252,393,mixed dish variation 46,canonical
+1253,393,variant_1_mixed dish variation 46,system_generated
+1254,393,variant_2_mixed dish variation 46,system_generated
+1255,394,mixed dish variation 47,canonical
+1256,394,variant_1_mixed dish variation 47,system_generated
+1257,394,variant_2_mixed dish variation 47,system_generated
+1258,395,mixed dish variation 48,canonical
+1259,395,variant_1_mixed dish variation 48,system_generated
+1260,395,variant_2_mixed dish variation 48,system_generated
+1261,396,mixed dish variation 49,canonical
+1262,396,variant_1_mixed dish variation 49,system_generated
+1263,396,variant_2_mixed dish variation 49,system_generated
+1264,397,mixed dish variation 50,canonical
+1265,397,variant_1_mixed dish variation 50,system_generated
+1266,397,variant_2_mixed dish variation 50,system_generated
+1267,398,mixed dish variation 51,canonical
+1268,398,variant_1_mixed dish variation 51,system_generated
+1269,398,variant_2_mixed dish variation 51,system_generated
+1270,399,mixed dish variation 52,canonical
+1271,399,variant_1_mixed dish variation 52,system_generated
+1272,399,variant_2_mixed dish variation 52,system_generated
+1273,400,mixed dish variation 53,canonical
+1274,400,variant_1_mixed dish variation 53,system_generated
+1275,400,variant_2_mixed dish variation 53,system_generated
+1276,401,mixed dish variation 54,canonical
+1277,401,variant_1_mixed dish variation 54,system_generated
+1278,401,variant_2_mixed dish variation 54,system_generated
+1279,402,mixed dish variation 55,canonical
+1280,402,variant_1_mixed dish variation 55,system_generated
+1281,402,variant_2_mixed dish variation 55,system_generated
+1282,403,mixed dish variation 56,canonical
+1283,403,variant_1_mixed dish variation 56,system_generated
+1284,403,variant_2_mixed dish variation 56,system_generated
+1285,404,mixed dish variation 57,canonical
+1286,404,variant_1_mixed dish variation 57,system_generated
+1287,404,variant_2_mixed dish variation 57,system_generated
+1288,405,mixed dish variation 58,canonical
+1289,405,variant_1_mixed dish variation 58,system_generated
+1290,405,variant_2_mixed dish variation 58,system_generated
+1291,406,mixed dish variation 59,canonical
+1292,406,variant_1_mixed dish variation 59,system_generated
+1293,406,variant_2_mixed dish variation 59,system_generated
+1294,407,mixed dish variation 60,canonical
+1295,407,variant_1_mixed dish variation 60,system_generated
+1296,407,variant_2_mixed dish variation 60,system_generated
+1297,408,mixed dish variation 61,canonical
+1298,408,variant_1_mixed dish variation 61,system_generated
+1299,408,variant_2_mixed dish variation 61,system_generated
+1300,409,mixed dish variation 62,canonical
+1301,409,variant_1_mixed dish variation 62,system_generated
+1302,409,variant_2_mixed dish variation 62,system_generated
+1303,410,mixed dish variation 63,canonical
+1304,410,variant_1_mixed dish variation 63,system_generated
+1305,410,variant_2_mixed dish variation 63,system_generated
+1306,411,mixed dish variation 64,canonical
+1307,411,variant_1_mixed dish variation 64,system_generated
+1308,411,variant_2_mixed dish variation 64,system_generated
+1309,412,mixed dish variation 65,canonical
+1310,412,variant_1_mixed dish variation 65,system_generated
+1311,412,variant_2_mixed dish variation 65,system_generated
+1312,413,mixed dish variation 66,canonical
+1313,413,variant_1_mixed dish variation 66,system_generated
+1314,413,variant_2_mixed dish variation 66,system_generated
+1315,414,mixed dish variation 67,canonical
+1316,414,variant_1_mixed dish variation 67,system_generated
+1317,414,variant_2_mixed dish variation 67,system_generated
+1318,415,mixed dish variation 68,canonical
+1319,415,variant_1_mixed dish variation 68,system_generated
+1320,415,variant_2_mixed dish variation 68,system_generated
+1321,416,mixed dish variation 69,canonical
+1322,416,variant_1_mixed dish variation 69,system_generated
+1323,416,variant_2_mixed dish variation 69,system_generated
+1324,417,mixed dish variation 70,canonical
+1325,417,variant_1_mixed dish variation 70,system_generated
+1326,417,variant_2_mixed dish variation 70,system_generated
+1327,418,mixed dish variation 71,canonical
+1328,418,variant_1_mixed dish variation 71,system_generated
+1329,418,variant_2_mixed dish variation 71,system_generated
+1330,419,mixed dish variation 72,canonical
+1331,419,variant_1_mixed dish variation 72,system_generated
+1332,419,variant_2_mixed dish variation 72,system_generated
+1333,420,mixed dish variation 73,canonical
+1334,420,variant_1_mixed dish variation 73,system_generated
+1335,420,variant_2_mixed dish variation 73,system_generated
+1336,421,mixed dish variation 74,canonical
+1337,421,variant_1_mixed dish variation 74,system_generated
+1338,421,variant_2_mixed dish variation 74,system_generated
+1339,422,mixed dish variation 75,canonical
+1340,422,variant_1_mixed dish variation 75,system_generated
+1341,422,variant_2_mixed dish variation 75,system_generated
+1342,423,mixed dish variation 76,canonical
+1343,423,variant_1_mixed dish variation 76,system_generated
+1344,423,variant_2_mixed dish variation 76,system_generated
+1345,424,mixed dish variation 77,canonical
+1346,424,variant_1_mixed dish variation 77,system_generated
+1347,424,variant_2_mixed dish variation 77,system_generated
+1348,425,mixed dish variation 78,canonical
+1349,425,variant_1_mixed dish variation 78,system_generated
+1350,425,variant_2_mixed dish variation 78,system_generated
+1351,426,mixed dish variation 79,canonical
+1352,426,variant_1_mixed dish variation 79,system_generated
+1353,426,variant_2_mixed dish variation 79,system_generated
+1354,427,mixed dish variation 80,canonical
+1355,427,variant_1_mixed dish variation 80,system_generated
+1356,427,variant_2_mixed dish variation 80,system_generated
+1357,428,mixed dish variation 81,canonical
+1358,428,variant_1_mixed dish variation 81,system_generated
+1359,428,variant_2_mixed dish variation 81,system_generated
+1360,429,mixed dish variation 82,canonical
+1361,429,variant_1_mixed dish variation 82,system_generated
+1362,429,variant_2_mixed dish variation 82,system_generated
+1363,430,mixed dish variation 83,canonical
+1364,430,variant_1_mixed dish variation 83,system_generated
+1365,430,variant_2_mixed dish variation 83,system_generated
+1366,431,mixed dish variation 84,canonical
+1367,431,variant_1_mixed dish variation 84,system_generated
+1368,431,variant_2_mixed dish variation 84,system_generated
+1369,432,mixed dish variation 85,canonical
+1370,432,variant_1_mixed dish variation 85,system_generated
+1371,432,variant_2_mixed dish variation 85,system_generated
+1372,433,mixed dish variation 86,canonical
+1373,433,variant_1_mixed dish variation 86,system_generated
+1374,433,variant_2_mixed dish variation 86,system_generated
+1375,434,mixed dish variation 87,canonical
+1376,434,variant_1_mixed dish variation 87,system_generated
+1377,434,variant_2_mixed dish variation 87,system_generated
+1378,435,mixed dish variation 88,canonical
+1379,435,variant_1_mixed dish variation 88,system_generated
+1380,435,variant_2_mixed dish variation 88,system_generated
+1381,436,mixed dish variation 89,canonical
+1382,436,variant_1_mixed dish variation 89,system_generated
+1383,436,variant_2_mixed dish variation 89,system_generated
+1384,437,mixed dish variation 90,canonical
+1385,437,variant_1_mixed dish variation 90,system_generated
+1386,437,variant_2_mixed dish variation 90,system_generated
+1387,438,mixed dish variation 91,canonical
+1388,438,variant_1_mixed dish variation 91,system_generated
+1389,438,variant_2_mixed dish variation 91,system_generated
+1390,439,mixed dish variation 92,canonical
+1391,439,variant_1_mixed dish variation 92,system_generated
+1392,439,variant_2_mixed dish variation 92,system_generated
+1393,440,mixed dish variation 93,canonical
+1394,440,variant_1_mixed dish variation 93,system_generated
+1395,440,variant_2_mixed dish variation 93,system_generated
+1396,441,mixed dish variation 94,canonical
+1397,441,variant_1_mixed dish variation 94,system_generated
+1398,441,variant_2_mixed dish variation 94,system_generated
+1399,442,mixed dish variation 95,canonical
+1400,442,variant_1_mixed dish variation 95,system_generated
+1401,442,variant_2_mixed dish variation 95,system_generated
+1402,443,mixed dish variation 96,canonical
+1403,443,variant_1_mixed dish variation 96,system_generated
+1404,443,variant_2_mixed dish variation 96,system_generated
+1405,444,mixed dish variation 97,canonical
+1406,444,variant_1_mixed dish variation 97,system_generated
+1407,444,variant_2_mixed dish variation 97,system_generated
+1408,445,mixed dish variation 98,canonical
+1409,445,variant_1_mixed dish variation 98,system_generated
+1410,445,variant_2_mixed dish variation 98,system_generated
+1411,446,mixed dish variation 99,canonical
+1412,446,variant_1_mixed dish variation 99,system_generated
+1413,446,variant_2_mixed dish variation 99,system_generated
+1414,447,mixed dish variation 100,canonical
+1415,447,variant_1_mixed dish variation 100,system_generated
+1416,447,variant_2_mixed dish variation 100,system_generated
+1417,448,mixed dish variation 101,canonical
+1418,448,variant_1_mixed dish variation 101,system_generated
+1419,448,variant_2_mixed dish variation 101,system_generated
+1420,449,mixed dish variation 102,canonical
+1421,449,variant_1_mixed dish variation 102,system_generated
+1422,449,variant_2_mixed dish variation 102,system_generated
+1423,450,mixed dish variation 103,canonical
+1424,450,variant_1_mixed dish variation 103,system_generated
+1425,450,variant_2_mixed dish variation 103,system_generated
+1426,451,mixed dish variation 104,canonical
+1427,451,variant_1_mixed dish variation 104,system_generated
+1428,451,variant_2_mixed dish variation 104,system_generated
+1429,452,mixed dish variation 105,canonical
+1430,452,variant_1_mixed dish variation 105,system_generated
+1431,452,variant_2_mixed dish variation 105,system_generated
+1432,453,mixed dish variation 106,canonical
+1433,453,variant_1_mixed dish variation 106,system_generated
+1434,453,variant_2_mixed dish variation 106,system_generated
+1435,454,mixed dish variation 107,canonical
+1436,454,variant_1_mixed dish variation 107,system_generated
+1437,454,variant_2_mixed dish variation 107,system_generated
+1438,455,mixed dish variation 108,canonical
+1439,455,variant_1_mixed dish variation 108,system_generated
+1440,455,variant_2_mixed dish variation 108,system_generated
+1441,456,mixed dish variation 109,canonical
+1442,456,variant_1_mixed dish variation 109,system_generated
+1443,456,variant_2_mixed dish variation 109,system_generated
+1444,457,mixed dish variation 110,canonical
+1445,457,variant_1_mixed dish variation 110,system_generated
+1446,457,variant_2_mixed dish variation 110,system_generated
+1447,458,mixed dish variation 111,canonical
+1448,458,variant_1_mixed dish variation 111,system_generated
+1449,458,variant_2_mixed dish variation 111,system_generated
+1450,459,mixed dish variation 112,canonical
+1451,459,variant_1_mixed dish variation 112,system_generated
+1452,459,variant_2_mixed dish variation 112,system_generated
+1453,460,mixed dish variation 113,canonical
+1454,460,variant_1_mixed dish variation 113,system_generated
+1455,460,variant_2_mixed dish variation 113,system_generated
+1456,461,mixed dish variation 114,canonical
+1457,461,variant_1_mixed dish variation 114,system_generated
+1458,461,variant_2_mixed dish variation 114,system_generated
+1459,462,mixed dish variation 115,canonical
+1460,462,variant_1_mixed dish variation 115,system_generated
+1461,462,variant_2_mixed dish variation 115,system_generated
+1462,463,mixed dish variation 116,canonical
+1463,463,variant_1_mixed dish variation 116,system_generated
+1464,463,variant_2_mixed dish variation 116,system_generated
+1465,464,mixed dish variation 117,canonical
+1466,464,variant_1_mixed dish variation 117,system_generated
+1467,464,variant_2_mixed dish variation 117,system_generated
+1468,465,mixed dish variation 118,canonical
+1469,465,variant_1_mixed dish variation 118,system_generated
+1470,465,variant_2_mixed dish variation 118,system_generated
+1471,466,mixed dish variation 119,canonical
+1472,466,variant_1_mixed dish variation 119,system_generated
+1473,466,variant_2_mixed dish variation 119,system_generated
+1474,467,mixed dish variation 120,canonical
+1475,467,variant_1_mixed dish variation 120,system_generated
+1476,467,variant_2_mixed dish variation 120,system_generated
+1477,468,mixed dish variation 121,canonical
+1478,468,variant_1_mixed dish variation 121,system_generated
+1479,468,variant_2_mixed dish variation 121,system_generated
+1480,469,mixed dish variation 122,canonical
+1481,469,variant_1_mixed dish variation 122,system_generated
+1482,469,variant_2_mixed dish variation 122,system_generated
+1483,470,mixed dish variation 123,canonical
+1484,470,variant_1_mixed dish variation 123,system_generated
+1485,470,variant_2_mixed dish variation 123,system_generated
+1486,471,mixed dish variation 124,canonical
+1487,471,variant_1_mixed dish variation 124,system_generated
+1488,471,variant_2_mixed dish variation 124,system_generated
+1489,472,mixed dish variation 125,canonical
+1490,472,variant_1_mixed dish variation 125,system_generated
+1491,472,variant_2_mixed dish variation 125,system_generated
+1492,473,mixed dish variation 126,canonical
+1493,473,variant_1_mixed dish variation 126,system_generated
+1494,473,variant_2_mixed dish variation 126,system_generated
+1495,474,mixed dish variation 127,canonical
+1496,474,variant_1_mixed dish variation 127,system_generated
+1497,474,variant_2_mixed dish variation 127,system_generated
+1498,475,mixed dish variation 128,canonical
+1499,475,variant_1_mixed dish variation 128,system_generated
+1500,475,variant_2_mixed dish variation 128,system_generated
+1501,476,mixed dish variation 129,canonical
+1502,476,variant_1_mixed dish variation 129,system_generated
+1503,476,variant_2_mixed dish variation 129,system_generated
+1504,477,mixed dish variation 130,canonical
+1505,477,variant_1_mixed dish variation 130,system_generated
+1506,477,variant_2_mixed dish variation 130,system_generated
+1507,478,mixed dish variation 131,canonical
+1508,478,variant_1_mixed dish variation 131,system_generated
+1509,478,variant_2_mixed dish variation 131,system_generated
+1510,479,mixed dish variation 132,canonical
+1511,479,variant_1_mixed dish variation 132,system_generated
+1512,479,variant_2_mixed dish variation 132,system_generated
+1513,480,mixed dish variation 133,canonical
+1514,480,variant_1_mixed dish variation 133,system_generated
+1515,480,variant_2_mixed dish variation 133,system_generated
+1516,481,mixed dish variation 134,canonical
+1517,481,variant_1_mixed dish variation 134,system_generated
+1518,481,variant_2_mixed dish variation 134,system_generated
+1519,482,mixed dish variation 135,canonical
+1520,482,variant_1_mixed dish variation 135,system_generated
+1521,482,variant_2_mixed dish variation 135,system_generated
+1522,483,mixed dish variation 136,canonical
+1523,483,variant_1_mixed dish variation 136,system_generated
+1524,483,variant_2_mixed dish variation 136,system_generated
+1525,484,mixed dish variation 137,canonical
+1526,484,variant_1_mixed dish variation 137,system_generated
+1527,484,variant_2_mixed dish variation 137,system_generated
+1528,485,mixed dish variation 138,canonical
+1529,485,variant_1_mixed dish variation 138,system_generated
+1530,485,variant_2_mixed dish variation 138,system_generated
+1531,486,mixed dish variation 139,canonical
+1532,486,variant_1_mixed dish variation 139,system_generated
+1533,486,variant_2_mixed dish variation 139,system_generated
+1534,487,mixed dish variation 140,canonical
+1535,487,variant_1_mixed dish variation 140,system_generated
+1536,487,variant_2_mixed dish variation 140,system_generated
+1537,488,mixed dish variation 141,canonical
+1538,488,variant_1_mixed dish variation 141,system_generated
+1539,488,variant_2_mixed dish variation 141,system_generated
+1540,489,mixed dish variation 142,canonical
+1541,489,variant_1_mixed dish variation 142,system_generated
+1542,489,variant_2_mixed dish variation 142,system_generated
+1543,490,mixed dish variation 143,canonical
+1544,490,variant_1_mixed dish variation 143,system_generated
+1545,490,variant_2_mixed dish variation 143,system_generated
+1546,491,mixed dish variation 144,canonical
+1547,491,variant_1_mixed dish variation 144,system_generated
+1548,491,variant_2_mixed dish variation 144,system_generated
+1549,492,mixed dish variation 145,canonical
+1550,492,variant_1_mixed dish variation 145,system_generated
+1551,492,variant_2_mixed dish variation 145,system_generated
+1552,493,mixed dish variation 146,canonical
+1553,493,variant_1_mixed dish variation 146,system_generated
+1554,493,variant_2_mixed dish variation 146,system_generated
+1555,494,mixed dish variation 147,canonical
+1556,494,variant_1_mixed dish variation 147,system_generated
+1557,494,variant_2_mixed dish variation 147,system_generated
+1558,495,mixed dish variation 148,canonical
+1559,495,variant_1_mixed dish variation 148,system_generated
+1560,495,variant_2_mixed dish variation 148,system_generated
+1561,496,mixed dish variation 149,canonical
+1562,496,variant_1_mixed dish variation 149,system_generated
+1563,496,variant_2_mixed dish variation 149,system_generated
+1564,497,mixed dish variation 150,canonical
+1565,497,variant_1_mixed dish variation 150,system_generated
+1566,497,variant_2_mixed dish variation 150,system_generated
+1567,498,mixed dish variation 151,canonical
+1568,498,variant_1_mixed dish variation 151,system_generated
+1569,498,variant_2_mixed dish variation 151,system_generated
+1570,499,mixed dish variation 152,canonical
+1571,499,variant_1_mixed dish variation 152,system_generated
+1572,499,variant_2_mixed dish variation 152,system_generated
+1573,500,mixed dish variation 153,canonical
+1574,500,variant_1_mixed dish variation 153,system_generated
+1575,500,variant_2_mixed dish variation 153,system_generated
+1576,501,mixed dish variation 154,canonical
+1577,501,variant_1_mixed dish variation 154,system_generated
+1578,501,variant_2_mixed dish variation 154,system_generated
+1579,502,mixed dish variation 155,canonical
+1580,502,variant_1_mixed dish variation 155,system_generated
+1581,502,variant_2_mixed dish variation 155,system_generated
+1582,503,mixed dish variation 156,canonical
+1583,503,variant_1_mixed dish variation 156,system_generated
+1584,503,variant_2_mixed dish variation 156,system_generated
+1585,504,mixed dish variation 157,canonical
+1586,504,variant_1_mixed dish variation 157,system_generated
+1587,504,variant_2_mixed dish variation 157,system_generated
+1588,505,mixed dish variation 158,canonical
+1589,505,variant_1_mixed dish variation 158,system_generated
+1590,505,variant_2_mixed dish variation 158,system_generated
+1591,506,mixed dish variation 159,canonical
+1592,506,variant_1_mixed dish variation 159,system_generated
+1593,506,variant_2_mixed dish variation 159,system_generated
+1594,507,mixed dish variation 160,canonical
+1595,507,variant_1_mixed dish variation 160,system_generated
+1596,507,variant_2_mixed dish variation 160,system_generated
+1597,508,mixed dish variation 161,canonical
+1598,508,variant_1_mixed dish variation 161,system_generated
+1599,508,variant_2_mixed dish variation 161,system_generated
+1600,509,mixed dish variation 162,canonical
+1601,509,variant_1_mixed dish variation 162,system_generated
+1602,509,variant_2_mixed dish variation 162,system_generated
+1603,510,mixed dish variation 163,canonical
+1604,510,variant_1_mixed dish variation 163,system_generated
+1605,510,variant_2_mixed dish variation 163,system_generated
+1606,511,mixed dish variation 164,canonical
+1607,511,variant_1_mixed dish variation 164,system_generated
+1608,511,variant_2_mixed dish variation 164,system_generated
+1609,512,mixed dish variation 165,canonical
+1610,512,variant_1_mixed dish variation 165,system_generated
+1611,512,variant_2_mixed dish variation 165,system_generated
+1612,513,mixed dish variation 166,canonical
+1613,513,variant_1_mixed dish variation 166,system_generated
+1614,513,variant_2_mixed dish variation 166,system_generated
+1615,514,mixed dish variation 167,canonical
+1616,514,variant_1_mixed dish variation 167,system_generated
+1617,514,variant_2_mixed dish variation 167,system_generated
+1618,515,mixed dish variation 168,canonical
+1619,515,variant_1_mixed dish variation 168,system_generated
+1620,515,variant_2_mixed dish variation 168,system_generated
+1621,516,mixed dish variation 169,canonical
+1622,516,variant_1_mixed dish variation 169,system_generated
+1623,516,variant_2_mixed dish variation 169,system_generated
+1624,517,mixed dish variation 170,canonical
+1625,517,variant_1_mixed dish variation 170,system_generated
+1626,517,variant_2_mixed dish variation 170,system_generated
+1627,518,mixed dish variation 171,canonical
+1628,518,variant_1_mixed dish variation 171,system_generated
+1629,518,variant_2_mixed dish variation 171,system_generated
+1630,519,mixed dish variation 172,canonical
+1631,519,variant_1_mixed dish variation 172,system_generated
+1632,519,variant_2_mixed dish variation 172,system_generated
+1633,520,mixed dish variation 173,canonical
+1634,520,variant_1_mixed dish variation 173,system_generated
+1635,520,variant_2_mixed dish variation 173,system_generated
+1636,521,mixed dish variation 174,canonical
+1637,521,variant_1_mixed dish variation 174,system_generated
+1638,521,variant_2_mixed dish variation 174,system_generated
+1639,522,mixed dish variation 175,canonical
+1640,522,variant_1_mixed dish variation 175,system_generated
+1641,522,variant_2_mixed dish variation 175,system_generated
+1642,523,mixed dish variation 176,canonical
+1643,523,variant_1_mixed dish variation 176,system_generated
+1644,523,variant_2_mixed dish variation 176,system_generated
+1645,524,mixed dish variation 177,canonical
+1646,524,variant_1_mixed dish variation 177,system_generated
+1647,524,variant_2_mixed dish variation 177,system_generated
+1648,525,mixed dish variation 178,canonical
+1649,525,variant_1_mixed dish variation 178,system_generated
+1650,525,variant_2_mixed dish variation 178,system_generated
+1651,526,mixed dish variation 179,canonical
+1652,526,variant_1_mixed dish variation 179,system_generated
+1653,526,variant_2_mixed dish variation 179,system_generated
+1654,527,mixed dish variation 180,canonical
+1655,527,variant_1_mixed dish variation 180,system_generated
+1656,527,variant_2_mixed dish variation 180,system_generated
+1657,528,mixed dish variation 181,canonical
+1658,528,variant_1_mixed dish variation 181,system_generated
+1659,528,variant_2_mixed dish variation 181,system_generated
+1660,529,mixed dish variation 182,canonical
+1661,529,variant_1_mixed dish variation 182,system_generated
+1662,529,variant_2_mixed dish variation 182,system_generated
+1663,530,mixed dish variation 183,canonical
+1664,530,variant_1_mixed dish variation 183,system_generated
+1665,530,variant_2_mixed dish variation 183,system_generated
+1666,531,mixed dish variation 184,canonical
+1667,531,variant_1_mixed dish variation 184,system_generated
+1668,531,variant_2_mixed dish variation 184,system_generated
+1669,532,mixed dish variation 185,canonical
+1670,532,variant_1_mixed dish variation 185,system_generated
+1671,532,variant_2_mixed dish variation 185,system_generated
+1672,533,mixed dish variation 186,canonical
+1673,533,variant_1_mixed dish variation 186,system_generated
+1674,533,variant_2_mixed dish variation 186,system_generated
+1675,534,mixed dish variation 187,canonical
+1676,534,variant_1_mixed dish variation 187,system_generated
+1677,534,variant_2_mixed dish variation 187,system_generated
+1678,535,mixed dish variation 188,canonical
+1679,535,variant_1_mixed dish variation 188,system_generated
+1680,535,variant_2_mixed dish variation 188,system_generated
+1681,536,mixed dish variation 189,canonical
+1682,536,variant_1_mixed dish variation 189,system_generated
+1683,536,variant_2_mixed dish variation 189,system_generated
+1684,537,mixed dish variation 190,canonical
+1685,537,variant_1_mixed dish variation 190,system_generated
+1686,537,variant_2_mixed dish variation 190,system_generated
+1687,538,mixed dish variation 191,canonical
+1688,538,variant_1_mixed dish variation 191,system_generated
+1689,538,variant_2_mixed dish variation 191,system_generated
+1690,539,mixed dish variation 192,canonical
+1691,539,variant_1_mixed dish variation 192,system_generated
+1692,539,variant_2_mixed dish variation 192,system_generated
+1693,540,mixed dish variation 193,canonical
+1694,540,variant_1_mixed dish variation 193,system_generated
+1695,540,variant_2_mixed dish variation 193,system_generated
+1696,541,mixed dish variation 194,canonical
+1697,541,variant_1_mixed dish variation 194,system_generated
+1698,541,variant_2_mixed dish variation 194,system_generated
+1699,542,mixed dish variation 195,canonical
+1700,542,variant_1_mixed dish variation 195,system_generated
+1701,542,variant_2_mixed dish variation 195,system_generated
+1702,543,mixed dish variation 196,canonical
+1703,543,variant_1_mixed dish variation 196,system_generated
+1704,543,variant_2_mixed dish variation 196,system_generated
+1705,544,mixed dish variation 197,canonical
+1706,544,variant_1_mixed dish variation 197,system_generated
+1707,544,variant_2_mixed dish variation 197,system_generated
+1708,545,mixed dish variation 198,canonical
+1709,545,variant_1_mixed dish variation 198,system_generated
+1710,545,variant_2_mixed dish variation 198,system_generated
+1711,546,mixed dish variation 199,canonical
+1712,546,variant_1_mixed dish variation 199,system_generated
+1713,546,variant_2_mixed dish variation 199,system_generated
+1714,547,mixed dish variation 200,canonical
+1715,547,variant_1_mixed dish variation 200,system_generated
+1716,547,variant_2_mixed dish variation 200,system_generated
+1717,548,mixed dish variation 201,canonical
+1718,548,variant_1_mixed dish variation 201,system_generated
+1719,548,variant_2_mixed dish variation 201,system_generated
+1720,549,mixed dish variation 202,canonical
+1721,549,variant_1_mixed dish variation 202,system_generated
+1722,549,variant_2_mixed dish variation 202,system_generated
+1723,550,mixed dish variation 203,canonical
+1724,550,variant_1_mixed dish variation 203,system_generated
+1725,550,variant_2_mixed dish variation 203,system_generated
+1726,551,mixed dish variation 204,canonical
+1727,551,variant_1_mixed dish variation 204,system_generated
+1728,551,variant_2_mixed dish variation 204,system_generated
+1729,552,mixed dish variation 205,canonical
+1730,552,variant_1_mixed dish variation 205,system_generated
+1731,552,variant_2_mixed dish variation 205,system_generated
+1732,553,mixed dish variation 206,canonical
+1733,553,variant_1_mixed dish variation 206,system_generated
+1734,553,variant_2_mixed dish variation 206,system_generated
+1735,554,mixed dish variation 207,canonical
+1736,554,variant_1_mixed dish variation 207,system_generated
+1737,554,variant_2_mixed dish variation 207,system_generated
+1738,555,mixed dish variation 208,canonical
+1739,555,variant_1_mixed dish variation 208,system_generated
+1740,555,variant_2_mixed dish variation 208,system_generated
+1741,556,mixed dish variation 209,canonical
+1742,556,variant_1_mixed dish variation 209,system_generated
+1743,556,variant_2_mixed dish variation 209,system_generated
+1744,557,mixed dish variation 210,canonical
+1745,557,variant_1_mixed dish variation 210,system_generated
+1746,557,variant_2_mixed dish variation 210,system_generated
+1747,558,mixed dish variation 211,canonical
+1748,558,variant_1_mixed dish variation 211,system_generated
+1749,558,variant_2_mixed dish variation 211,system_generated
+1750,559,mixed dish variation 212,canonical
+1751,559,variant_1_mixed dish variation 212,system_generated
+1752,559,variant_2_mixed dish variation 212,system_generated
+1753,560,mixed dish variation 213,canonical
+1754,560,variant_1_mixed dish variation 213,system_generated
+1755,560,variant_2_mixed dish variation 213,system_generated
+1756,561,mixed dish variation 214,canonical
+1757,561,variant_1_mixed dish variation 214,system_generated
+1758,561,variant_2_mixed dish variation 214,system_generated
+1759,562,mixed dish variation 215,canonical
+1760,562,variant_1_mixed dish variation 215,system_generated
+1761,562,variant_2_mixed dish variation 215,system_generated
+1762,563,mixed dish variation 216,canonical
+1763,563,variant_1_mixed dish variation 216,system_generated
+1764,563,variant_2_mixed dish variation 216,system_generated
+1765,564,mixed dish variation 217,canonical
+1766,564,variant_1_mixed dish variation 217,system_generated
+1767,564,variant_2_mixed dish variation 217,system_generated
+1768,565,mixed dish variation 218,canonical
+1769,565,variant_1_mixed dish variation 218,system_generated
+1770,565,variant_2_mixed dish variation 218,system_generated
+1771,566,mixed dish variation 219,canonical
+1772,566,variant_1_mixed dish variation 219,system_generated
+1773,566,variant_2_mixed dish variation 219,system_generated
+1774,567,mixed dish variation 220,canonical
+1775,567,variant_1_mixed dish variation 220,system_generated
+1776,567,variant_2_mixed dish variation 220,system_generated
+1777,568,mixed dish variation 221,canonical
+1778,568,variant_1_mixed dish variation 221,system_generated
+1779,568,variant_2_mixed dish variation 221,system_generated
+1780,569,mixed dish variation 222,canonical
+1781,569,variant_1_mixed dish variation 222,system_generated
+1782,569,variant_2_mixed dish variation 222,system_generated
+1783,570,mixed dish variation 223,canonical
+1784,570,variant_1_mixed dish variation 223,system_generated
+1785,570,variant_2_mixed dish variation 223,system_generated
+1786,571,mixed dish variation 224,canonical
+1787,571,variant_1_mixed dish variation 224,system_generated
+1788,571,variant_2_mixed dish variation 224,system_generated
+1789,572,mixed dish variation 225,canonical
+1790,572,variant_1_mixed dish variation 225,system_generated
+1791,572,variant_2_mixed dish variation 225,system_generated
+1792,573,mixed dish variation 226,canonical
+1793,573,variant_1_mixed dish variation 226,system_generated
+1794,573,variant_2_mixed dish variation 226,system_generated
+1795,574,mixed dish variation 227,canonical
+1796,574,variant_1_mixed dish variation 227,system_generated
+1797,574,variant_2_mixed dish variation 227,system_generated
+1798,575,mixed dish variation 228,canonical
+1799,575,variant_1_mixed dish variation 228,system_generated
+1800,575,variant_2_mixed dish variation 228,system_generated
+1801,576,mixed dish variation 229,canonical
+1802,576,variant_1_mixed dish variation 229,system_generated
+1803,576,variant_2_mixed dish variation 229,system_generated
+1804,577,mixed dish variation 230,canonical
+1805,577,variant_1_mixed dish variation 230,system_generated
+1806,577,variant_2_mixed dish variation 230,system_generated
+1807,578,mixed dish variation 231,canonical
+1808,578,variant_1_mixed dish variation 231,system_generated
+1809,578,variant_2_mixed dish variation 231,system_generated
+1810,579,mixed dish variation 232,canonical
+1811,579,variant_1_mixed dish variation 232,system_generated
+1812,579,variant_2_mixed dish variation 232,system_generated
+1813,580,mixed dish variation 233,canonical
+1814,580,variant_1_mixed dish variation 233,system_generated
+1815,580,variant_2_mixed dish variation 233,system_generated
+1816,581,mixed dish variation 234,canonical
+1817,581,variant_1_mixed dish variation 234,system_generated
+1818,581,variant_2_mixed dish variation 234,system_generated
+1819,582,mixed dish variation 235,canonical
+1820,582,variant_1_mixed dish variation 235,system_generated
+1821,582,variant_2_mixed dish variation 235,system_generated
+1822,583,mixed dish variation 236,canonical
+1823,583,variant_1_mixed dish variation 236,system_generated
+1824,583,variant_2_mixed dish variation 236,system_generated
+1825,584,mixed dish variation 237,canonical
+1826,584,variant_1_mixed dish variation 237,system_generated
+1827,584,variant_2_mixed dish variation 237,system_generated
+1828,585,mixed dish variation 238,canonical
+1829,585,variant_1_mixed dish variation 238,system_generated
+1830,585,variant_2_mixed dish variation 238,system_generated
+1831,586,mixed dish variation 239,canonical
+1832,586,variant_1_mixed dish variation 239,system_generated
+1833,586,variant_2_mixed dish variation 239,system_generated
+1834,587,mixed dish variation 240,canonical
+1835,587,variant_1_mixed dish variation 240,system_generated
+1836,587,variant_2_mixed dish variation 240,system_generated
+1837,588,mixed dish variation 241,canonical
+1838,588,variant_1_mixed dish variation 241,system_generated
+1839,588,variant_2_mixed dish variation 241,system_generated
+1840,589,mixed dish variation 242,canonical
+1841,589,variant_1_mixed dish variation 242,system_generated
+1842,589,variant_2_mixed dish variation 242,system_generated
+1843,590,mixed dish variation 243,canonical
+1844,590,variant_1_mixed dish variation 243,system_generated
+1845,590,variant_2_mixed dish variation 243,system_generated
+1846,591,mixed dish variation 244,canonical
+1847,591,variant_1_mixed dish variation 244,system_generated
+1848,591,variant_2_mixed dish variation 244,system_generated
+1849,592,mixed dish variation 245,canonical
+1850,592,variant_1_mixed dish variation 245,system_generated
+1851,592,variant_2_mixed dish variation 245,system_generated
+1852,593,mixed dish variation 246,canonical
+1853,593,variant_1_mixed dish variation 246,system_generated
+1854,593,variant_2_mixed dish variation 246,system_generated
+1855,594,mixed dish variation 247,canonical
+1856,594,variant_1_mixed dish variation 247,system_generated
+1857,594,variant_2_mixed dish variation 247,system_generated
+1858,595,mixed dish variation 248,canonical
+1859,595,variant_1_mixed dish variation 248,system_generated
+1860,595,variant_2_mixed dish variation 248,system_generated
+1861,596,mixed dish variation 249,canonical
+1862,596,variant_1_mixed dish variation 249,system_generated
+1863,596,variant_2_mixed dish variation 249,system_generated
+1864,597,mixed dish variation 250,canonical
+1865,597,variant_1_mixed dish variation 250,system_generated
+1866,597,variant_2_mixed dish variation 250,system_generated
+1867,598,mixed dish variation 251,canonical
+1868,598,variant_1_mixed dish variation 251,system_generated
+1869,598,variant_2_mixed dish variation 251,system_generated
+1870,599,mixed dish variation 252,canonical
+1871,599,variant_1_mixed dish variation 252,system_generated
+1872,599,variant_2_mixed dish variation 252,system_generated
+1873,600,mixed dish variation 253,canonical
+1874,600,variant_1_mixed dish variation 253,system_generated
+1875,600,variant_2_mixed dish variation 253,system_generated
+1876,601,mixed dish variation 254,canonical
+1877,601,variant_1_mixed dish variation 254,system_generated
+1878,601,variant_2_mixed dish variation 254,system_generated
+1879,602,mixed dish variation 255,canonical
+1880,602,variant_1_mixed dish variation 255,system_generated
+1881,602,variant_2_mixed dish variation 255,system_generated
+1882,603,mixed dish variation 256,canonical
+1883,603,variant_1_mixed dish variation 256,system_generated
+1884,603,variant_2_mixed dish variation 256,system_generated
+1885,604,mixed dish variation 257,canonical
+1886,604,variant_1_mixed dish variation 257,system_generated
+1887,604,variant_2_mixed dish variation 257,system_generated
+1888,605,mixed dish variation 258,canonical
+1889,605,variant_1_mixed dish variation 258,system_generated
+1890,605,variant_2_mixed dish variation 258,system_generated
+1891,606,mixed dish variation 259,canonical
+1892,606,variant_1_mixed dish variation 259,system_generated
+1893,606,variant_2_mixed dish variation 259,system_generated
+1894,607,mixed dish variation 260,canonical
+1895,607,variant_1_mixed dish variation 260,system_generated
+1896,607,variant_2_mixed dish variation 260,system_generated
+1897,608,mixed dish variation 261,canonical
+1898,608,variant_1_mixed dish variation 261,system_generated
+1899,608,variant_2_mixed dish variation 261,system_generated
+1900,609,mixed dish variation 262,canonical
+1901,609,variant_1_mixed dish variation 262,system_generated
+1902,609,variant_2_mixed dish variation 262,system_generated
+1903,610,mixed dish variation 263,canonical
+1904,610,variant_1_mixed dish variation 263,system_generated
+1905,610,variant_2_mixed dish variation 263,system_generated
+1906,611,mixed dish variation 264,canonical
+1907,611,variant_1_mixed dish variation 264,system_generated
+1908,611,variant_2_mixed dish variation 264,system_generated
+1909,612,mixed dish variation 265,canonical
+1910,612,variant_1_mixed dish variation 265,system_generated
+1911,612,variant_2_mixed dish variation 265,system_generated
+1912,613,mixed dish variation 266,canonical
+1913,613,variant_1_mixed dish variation 266,system_generated
+1914,613,variant_2_mixed dish variation 266,system_generated
+1915,614,mixed dish variation 267,canonical
+1916,614,variant_1_mixed dish variation 267,system_generated
+1917,614,variant_2_mixed dish variation 267,system_generated
+1918,615,mixed dish variation 268,canonical
+1919,615,variant_1_mixed dish variation 268,system_generated
+1920,615,variant_2_mixed dish variation 268,system_generated
+1921,616,mixed dish variation 269,canonical
+1922,616,variant_1_mixed dish variation 269,system_generated
+1923,616,variant_2_mixed dish variation 269,system_generated
+1924,617,mixed dish variation 270,canonical
+1925,617,variant_1_mixed dish variation 270,system_generated
+1926,617,variant_2_mixed dish variation 270,system_generated
+1927,618,mixed dish variation 271,canonical
+1928,618,variant_1_mixed dish variation 271,system_generated
+1929,618,variant_2_mixed dish variation 271,system_generated
+1930,619,mixed dish variation 272,canonical
+1931,619,variant_1_mixed dish variation 272,system_generated
+1932,619,variant_2_mixed dish variation 272,system_generated
+1933,620,mixed dish variation 273,canonical
+1934,620,variant_1_mixed dish variation 273,system_generated
+1935,620,variant_2_mixed dish variation 273,system_generated
+1936,621,mixed dish variation 274,canonical
+1937,621,variant_1_mixed dish variation 274,system_generated
+1938,621,variant_2_mixed dish variation 274,system_generated
+1939,622,mixed dish variation 275,canonical
+1940,622,variant_1_mixed dish variation 275,system_generated
+1941,622,variant_2_mixed dish variation 275,system_generated
+1942,623,mixed dish variation 276,canonical
+1943,623,variant_1_mixed dish variation 276,system_generated
+1944,623,variant_2_mixed dish variation 276,system_generated
+1945,624,mixed dish variation 277,canonical
+1946,624,variant_1_mixed dish variation 277,system_generated
+1947,624,variant_2_mixed dish variation 277,system_generated
+1948,625,mixed dish variation 278,canonical
+1949,625,variant_1_mixed dish variation 278,system_generated
+1950,625,variant_2_mixed dish variation 278,system_generated
+1951,626,mixed dish variation 279,canonical
+1952,626,variant_1_mixed dish variation 279,system_generated
+1953,626,variant_2_mixed dish variation 279,system_generated
+1954,627,mixed dish variation 280,canonical
+1955,627,variant_1_mixed dish variation 280,system_generated
+1956,627,variant_2_mixed dish variation 280,system_generated
+1957,628,mixed dish variation 281,canonical
+1958,628,variant_1_mixed dish variation 281,system_generated
+1959,628,variant_2_mixed dish variation 281,system_generated
+1960,629,mixed dish variation 282,canonical
+1961,629,variant_1_mixed dish variation 282,system_generated
+1962,629,variant_2_mixed dish variation 282,system_generated
+1963,630,mixed dish variation 283,canonical
+1964,630,variant_1_mixed dish variation 283,system_generated
+1965,630,variant_2_mixed dish variation 283,system_generated
+1966,631,mixed dish variation 284,canonical
+1967,631,variant_1_mixed dish variation 284,system_generated
+1968,631,variant_2_mixed dish variation 284,system_generated
+1969,632,mixed dish variation 285,canonical
+1970,632,variant_1_mixed dish variation 285,system_generated
+1971,632,variant_2_mixed dish variation 285,system_generated
+1972,633,"coffee, brewed, black",canonical
+1973,633,"variant_1_coffee, brewed, black",system_generated
+1974,633,"variant_2_coffee, brewed, black",system_generated
+1975,634,"coffee, brewed with whole milk",canonical
+1976,634,whole milk,synonym
+1977,634,milk,short_form
+1978,635,"coffee, brewed with 2% milk",canonical
+1979,635,"variant_1_coffee, brewed with 2% milk",system_generated
+1980,635,"variant_2_coffee, brewed with 2% milk",system_generated
+1981,636,"coffee, brewed with cream",canonical
+1982,636,"variant_1_coffee, brewed with cream",system_generated
+1983,636,"variant_2_coffee, brewed with cream",system_generated
+1984,637,"coffee, instant, black",canonical
+1985,637,"variant_1_coffee, instant, black",system_generated
+1986,637,"variant_2_coffee, instant, black",system_generated
+1987,638,"espresso, single shot",canonical
+1988,638,"variant_1_espresso, single shot",system_generated
+1989,638,"variant_2_espresso, single shot",system_generated
+1990,639,"espresso, double shot",canonical
+1991,639,"variant_1_espresso, double shot",system_generated
+1992,639,"variant_2_espresso, double shot",system_generated
+1993,640,"latte, whole milk, 12 oz",canonical
+1994,640,whole milk,synonym
+1995,640,milk,short_form
+1996,641,"latte, 2% milk, 12 oz",canonical
+1997,641,"variant_1_latte, 2% milk, 12 oz",system_generated
+1998,641,"variant_2_latte, 2% milk, 12 oz",system_generated
+1999,642,"latte, nonfat milk, 12 oz",canonical
+2000,642,"variant_1_latte, nonfat milk, 12 oz",system_generated
+2001,642,"variant_2_latte, nonfat milk, 12 oz",system_generated
+2002,643,"cappuccino, whole milk",canonical
+2003,643,whole milk,synonym
+2004,643,milk,short_form
+2005,644,americano,canonical
+2006,644,variant_1_americano,system_generated
+2007,644,variant_2_americano,system_generated
+2008,645,cold brew coffee,canonical
+2009,645,variant_1_cold brew coffee,system_generated
+2010,645,variant_2_cold brew coffee,system_generated
+2011,646,"iced latte, whole milk",canonical
+2012,646,whole milk,synonym
+2013,646,milk,short_form
+2014,647,"tea, black, brewed",canonical
+2015,647,"variant_1_tea, black, brewed",system_generated
+2016,647,"variant_2_tea, black, brewed",system_generated
+2017,648,"tea, green, brewed",canonical
+2018,648,"variant_1_tea, green, brewed",system_generated
+2019,648,"variant_2_tea, green, brewed",system_generated
+2020,649,"tea, white, brewed",canonical
+2021,649,"variant_1_tea, white, brewed",system_generated
+2022,649,"variant_2_tea, white, brewed",system_generated
+2023,650,"tea, oolong, brewed",canonical
+2024,650,"variant_1_tea, oolong, brewed",system_generated
+2025,650,"variant_2_tea, oolong, brewed",system_generated
+2026,651,"tea, herbal, chamomile",canonical
+2027,651,"variant_1_tea, herbal, chamomile",system_generated
+2028,651,"variant_2_tea, herbal, chamomile",system_generated
+2029,652,"tea, herbal, peppermint",canonical
+2030,652,"variant_1_tea, herbal, peppermint",system_generated
+2031,652,"variant_2_tea, herbal, peppermint",system_generated
+2032,653,"iced tea, unsweetened",canonical
+2033,653,"variant_1_iced tea, unsweetened",system_generated
+2034,653,"variant_2_iced tea, unsweetened",system_generated
+2035,654,"iced tea, sweetened",canonical
+2036,654,"variant_1_iced tea, sweetened",system_generated
+2037,654,"variant_2_iced tea, sweetened",system_generated
+2038,655,chai tea latte,canonical
+2039,655,variant_1_chai tea latte,system_generated
+2040,655,variant_2_chai tea latte,system_generated
+2041,656,matcha tea,canonical
+2042,656,variant_1_matcha tea,system_generated
+2043,656,variant_2_matcha tea,system_generated
+2044,657,"cola, regular",canonical
+2045,657,"variant_1_cola, regular",system_generated
+2046,657,"variant_2_cola, regular",system_generated
+2047,658,"cola, diet",canonical
+2048,658,"variant_1_cola, diet",system_generated
+2049,658,"variant_2_cola, diet",system_generated
+2050,659,"cola, zero sugar",canonical
+2051,659,"variant_1_cola, zero sugar",system_generated
+2052,659,"variant_2_cola, zero sugar",system_generated
+2053,660,lemon-lime soda,canonical
+2054,660,variant_1_lemon-lime soda,system_generated
+2055,660,variant_2_lemon-lime soda,system_generated
+2056,661,orange soda,canonical
+2057,661,variant_1_orange soda,system_generated
+2058,661,variant_2_orange soda,system_generated
+2059,662,grape soda,canonical
+2060,662,variant_1_grape soda,system_generated
+2061,662,variant_2_grape soda,system_generated
+2062,663,root beer,canonical
+2063,663,variant_1_root beer,system_generated
+2064,663,variant_2_root beer,system_generated
+2065,664,ginger ale,canonical
+2066,664,variant_1_ginger ale,system_generated
+2067,664,variant_2_ginger ale,system_generated
+2068,665,cream soda,canonical
+2069,665,variant_1_cream soda,system_generated
+2070,665,variant_2_cream soda,system_generated
+2071,666,mountain dew,canonical
+2072,666,variant_1_mountain dew,system_generated
+2073,666,variant_2_mountain dew,system_generated
+2074,667,dr pepper,canonical
+2075,667,variant_1_dr pepper,system_generated
+2076,667,variant_2_dr pepper,system_generated
+2077,668,sprite,canonical
+2078,668,variant_1_sprite,system_generated
+2079,668,variant_2_sprite,system_generated
+2080,669,7-up,canonical
+2081,669,variant_1_7-up,system_generated
+2082,669,variant_2_7-up,system_generated
+2083,670,fanta orange,canonical
+2084,670,variant_1_fanta orange,system_generated
+2085,670,variant_2_fanta orange,system_generated
+2086,671,club soda,canonical
+2087,671,variant_1_club soda,system_generated
+2088,671,variant_2_club soda,system_generated
+2089,672,tonic water,canonical
+2090,672,variant_1_tonic water,system_generated
+2091,672,variant_2_tonic water,system_generated
+2092,673,"sparkling water, plain",canonical
+2093,673,"variant_1_sparkling water, plain",system_generated
+2094,673,"variant_2_sparkling water, plain",system_generated
+2095,674,"sparkling water, lemon",canonical
+2096,674,"variant_1_sparkling water, lemon",system_generated
+2097,674,"variant_2_sparkling water, lemon",system_generated
+2098,675,"sparkling water, lime",canonical
+2099,675,"variant_1_sparkling water, lime",system_generated
+2100,675,"variant_2_sparkling water, lime",system_generated
+2101,676,"orange juice, 100%, fresh squeezed",canonical
+2102,676,"variant_1_orange juice, 100%, fresh squeezed",system_generated
+2103,676,"variant_2_orange juice, 100%, fresh squeezed",system_generated
+2104,677,"orange juice, 100%, from concentrate",canonical
+2105,677,"variant_1_orange juice, 100%, from concentrate",system_generated
+2106,677,"variant_2_orange juice, 100%, from concentrate",system_generated
+2107,678,"apple juice, 100%",canonical
+2108,678,"variant_1_apple juice, 100%",system_generated
+2109,678,"variant_2_apple juice, 100%",system_generated
+2110,679,"grape juice, 100%, white",canonical
+2111,679,"variant_1_grape juice, 100%, white",system_generated
+2112,679,"variant_2_grape juice, 100%, white",system_generated
+2113,680,"grape juice, 100%, purple",canonical
+2114,680,"variant_1_grape juice, 100%, purple",system_generated
+2115,680,"variant_2_grape juice, 100%, purple",system_generated
+2116,681,"cranberry juice, 100%",canonical
+2117,681,"variant_1_cranberry juice, 100%",system_generated
+2118,681,"variant_2_cranberry juice, 100%",system_generated
+2119,682,cranberry juice cocktail,canonical
+2120,682,variant_1_cranberry juice cocktail,system_generated
+2121,682,variant_2_cranberry juice cocktail,system_generated
+2122,683,"grapefruit juice, 100%",canonical
+2123,683,"variant_1_grapefruit juice, 100%",system_generated
+2124,683,"variant_2_grapefruit juice, 100%",system_generated
+2125,684,"pineapple juice, 100%",canonical
+2126,684,"variant_1_pineapple juice, 100%",system_generated
+2127,684,"variant_2_pineapple juice, 100%",system_generated
+2128,685,tomato juice,canonical
+2129,685,variant_1_tomato juice,system_generated
+2130,685,variant_2_tomato juice,system_generated
+2131,686,v8 vegetable juice,canonical
+2132,686,variant_1_v8 vegetable juice,system_generated
+2133,686,variant_2_v8 vegetable juice,system_generated
+2134,687,"pomegranate juice, 100%",canonical
+2135,687,"variant_1_pomegranate juice, 100%",system_generated
+2136,687,"variant_2_pomegranate juice, 100%",system_generated
+2137,688,"cherry juice, tart",canonical
+2138,688,"variant_1_cherry juice, tart",system_generated
+2139,688,"variant_2_cherry juice, tart",system_generated
+2140,689,prune juice,canonical
+2141,689,variant_1_prune juice,system_generated
+2142,689,variant_2_prune juice,system_generated
+2143,690,carrot juice,canonical
+2144,690,variant_1_carrot juice,system_generated
+2145,690,variant_2_carrot juice,system_generated
+2146,691,"energy drink, regular",canonical
+2147,691,"variant_1_energy drink, regular",system_generated
+2148,691,"variant_2_energy drink, regular",system_generated
+2149,692,"energy drink, sugar-free",canonical
+2150,692,"variant_1_energy drink, sugar-free",system_generated
+2151,692,"variant_2_energy drink, sugar-free",system_generated
+2152,693,"sports drink, lemon-lime",canonical
+2153,693,"variant_1_sports drink, lemon-lime",system_generated
+2154,693,"variant_2_sports drink, lemon-lime",system_generated
+2155,694,"sports drink, orange",canonical
+2156,694,"variant_1_sports drink, orange",system_generated
+2157,694,"variant_2_sports drink, orange",system_generated
+2158,695,"red bull, regular",canonical
+2159,695,"variant_1_red bull, regular",system_generated
+2160,695,"variant_2_red bull, regular",system_generated
+2161,696,"red bull, sugar-free",canonical
+2162,696,"variant_1_red bull, sugar-free",system_generated
+2163,696,"variant_2_red bull, sugar-free",system_generated
+2164,697,monster energy drink,canonical
+2165,697,variant_1_monster energy drink,system_generated
+2166,697,variant_2_monster energy drink,system_generated
+2167,698,"beer, lager",canonical
+2168,698,"variant_1_beer, lager",system_generated
+2169,698,"variant_2_beer, lager",system_generated
+2170,699,"beer, ipa",canonical
+2171,699,"variant_1_beer, ipa",system_generated
+2172,699,"variant_2_beer, ipa",system_generated
+2173,700,"beer, light",canonical
+2174,700,"variant_1_beer, light",system_generated
+2175,700,"variant_2_beer, light",system_generated
+2176,701,"beer, wheat",canonical
+2177,701,"variant_1_beer, wheat",system_generated
+2178,701,"variant_2_beer, wheat",system_generated
+2179,702,"beer, stout",canonical
+2180,702,"variant_1_beer, stout",system_generated
+2181,702,"variant_2_beer, stout",system_generated
+2182,703,"wine, red, cabernet",canonical
+2183,703,"variant_1_wine, red, cabernet",system_generated
+2184,703,"variant_2_wine, red, cabernet",system_generated
+2185,704,"wine, red, pinot noir",canonical
+2186,704,"variant_1_wine, red, pinot noir",system_generated
+2187,704,"variant_2_wine, red, pinot noir",system_generated
+2188,705,"wine, white, chardonnay",canonical
+2189,705,"variant_1_wine, white, chardonnay",system_generated
+2190,705,"variant_2_wine, white, chardonnay",system_generated
+2191,706,"wine, white, sauvignon blanc",canonical
+2192,706,"variant_1_wine, white, sauvignon blanc",system_generated
+2193,706,"variant_2_wine, white, sauvignon blanc",system_generated
+2194,707,"wine, rosé",canonical
+2195,707,"variant_1_wine, rosé",system_generated
+2196,707,"variant_2_wine, rosé",system_generated
+2197,708,champagne,canonical
+2198,708,variant_1_champagne,system_generated
+2199,708,variant_2_champagne,system_generated
+2200,709,"vodka, 80 proof",canonical
+2201,709,"variant_1_vodka, 80 proof",system_generated
+2202,709,"variant_2_vodka, 80 proof",system_generated
+2203,710,"whiskey, bourbon",canonical
+2204,710,"variant_1_whiskey, bourbon",system_generated
+2205,710,"variant_2_whiskey, bourbon",system_generated
+2206,711,"rum, light",canonical
+2207,711,"variant_1_rum, light",system_generated
+2208,711,"variant_2_rum, light",system_generated
+2209,712,"tequila, silver",canonical
+2210,712,"variant_1_tequila, silver",system_generated
+2211,712,"variant_2_tequila, silver",system_generated
+2212,713,gin,canonical
+2213,713,variant_1_gin,system_generated
+2214,713,variant_2_gin,system_generated
+2215,714,scotch whisky,canonical
+2216,714,variant_1_scotch whisky,system_generated
+2217,714,variant_2_scotch whisky,system_generated
+2218,715,"potato chips, plain, salted",canonical
+2219,715,"variant_1_potato chips, plain, salted",system_generated
+2220,715,"variant_2_potato chips, plain, salted",system_generated
+2221,716,"potato chips, plain, unsalted",canonical
+2222,716,"variant_1_potato chips, plain, unsalted",system_generated
+2223,716,"variant_2_potato chips, plain, unsalted",system_generated
+2224,717,"potato chips, bbq",canonical
+2225,717,"variant_1_potato chips, bbq",system_generated
+2226,717,"variant_2_potato chips, bbq",system_generated
+2227,718,"potato chips, sour cream & onion",canonical
+2228,718,"variant_1_potato chips, sour cream & onion",system_generated
+2229,718,"variant_2_potato chips, sour cream & onion",system_generated
+2230,719,"potato chips, salt & vinegar",canonical
+2231,719,"variant_1_potato chips, salt & vinegar",system_generated
+2232,719,"variant_2_potato chips, salt & vinegar",system_generated
+2233,720,"potato chips, jalapeño",canonical
+2234,720,"variant_1_potato chips, jalapeño",system_generated
+2235,720,"variant_2_potato chips, jalapeño",system_generated
+2236,721,"kettle chips, sea salt",canonical
+2237,721,"variant_1_kettle chips, sea salt",system_generated
+2238,721,"variant_2_kettle chips, sea salt",system_generated
+2239,722,"kettle chips, bbq",canonical
+2240,722,"variant_1_kettle chips, bbq",system_generated
+2241,722,"variant_2_kettle chips, bbq",system_generated
+2242,723,"tortilla chips, plain",canonical
+2243,723,"variant_1_tortilla chips, plain",system_generated
+2244,723,"variant_2_tortilla chips, plain",system_generated
+2245,724,"tortilla chips, nacho cheese",canonical
+2246,724,"variant_1_tortilla chips, nacho cheese",system_generated
+2247,724,"variant_2_tortilla chips, nacho cheese",system_generated
+2248,725,"tortilla chips, lime",canonical
+2249,725,"variant_1_tortilla chips, lime",system_generated
+2250,725,"variant_2_tortilla chips, lime",system_generated
+2251,726,"doritos, nacho cheese",canonical
+2252,726,"variant_1_doritos, nacho cheese",system_generated
+2253,726,"variant_2_doritos, nacho cheese",system_generated
+2254,727,"doritos, cool ranch",canonical
+2255,727,"variant_1_doritos, cool ranch",system_generated
+2256,727,"variant_2_doritos, cool ranch",system_generated
+2257,728,"corn chips, fritos",canonical
+2258,728,"variant_1_corn chips, fritos",system_generated
+2259,728,"variant_2_corn chips, fritos",system_generated
+2260,729,"pringles, original",canonical
+2261,729,"variant_1_pringles, original",system_generated
+2262,729,"variant_2_pringles, original",system_generated
+2263,730,"pringles, sour cream",canonical
+2264,730,"variant_1_pringles, sour cream",system_generated
+2265,730,"variant_2_pringles, sour cream",system_generated
+2266,731,"cheetos, crunchy",canonical
+2267,731,"variant_1_cheetos, crunchy",system_generated
+2268,731,"variant_2_cheetos, crunchy",system_generated
+2269,732,"cheetos, puffs",canonical
+2270,732,"variant_1_cheetos, puffs",system_generated
+2271,732,"variant_2_cheetos, puffs",system_generated
+2272,733,"sun chips, original",canonical
+2273,733,"variant_1_sun chips, original",system_generated
+2274,733,"variant_2_sun chips, original",system_generated
+2275,734,veggie straws,canonical
+2276,734,variant_1_veggie straws,system_generated
+2277,734,variant_2_veggie straws,system_generated
+2278,735,saltine crackers,canonical
+2279,735,variant_1_saltine crackers,system_generated
+2280,735,variant_2_saltine crackers,system_generated
+2281,736,ritz crackers,canonical
+2282,736,variant_1_ritz crackers,system_generated
+2283,736,variant_2_ritz crackers,system_generated
+2284,737,wheat thins,canonical
+2285,737,variant_1_wheat thins,system_generated
+2286,737,variant_2_wheat thins,system_generated
+2287,738,"triscuits, original",canonical
+2288,738,"variant_1_triscuits, original",system_generated
+2289,738,"variant_2_triscuits, original",system_generated
+2290,739,cheez-its,canonical
+2291,739,variant_1_cheez-its,system_generated
+2292,739,variant_2_cheez-its,system_generated
+2293,740,goldfish crackers,canonical
+2294,740,variant_1_goldfish crackers,system_generated
+2295,740,variant_2_goldfish crackers,system_generated
+2296,741,"graham crackers, honey",canonical
+2297,741,"variant_1_graham crackers, honey",system_generated
+2298,741,"variant_2_graham crackers, honey",system_generated
+2299,742,"graham crackers, cinnamon",canonical
+2300,742,"variant_1_graham crackers, cinnamon",system_generated
+2301,742,"variant_2_graham crackers, cinnamon",system_generated
+2302,743,"rice cakes, plain",canonical
+2303,743,"variant_1_rice cakes, plain",system_generated
+2304,743,"variant_2_rice cakes, plain",system_generated
+2305,744,"rice cakes, caramel",canonical
+2306,744,"variant_1_rice cakes, caramel",system_generated
+2307,744,"variant_2_rice cakes, caramel",system_generated
+2308,745,"chocolate chip cookies, homemade",canonical
+2309,745,"variant_1_chocolate chip cookies, homemade",system_generated
+2310,745,"variant_2_chocolate chip cookies, homemade",system_generated
+2311,746,"chocolate chip cookies, chips ahoy",canonical
+2312,746,"variant_1_chocolate chip cookies, chips ahoy",system_generated
+2313,746,"variant_2_chocolate chip cookies, chips ahoy",system_generated
+2314,747,"oreos, regular",canonical
+2315,747,"variant_1_oreos, regular",system_generated
+2316,747,"variant_2_oreos, regular",system_generated
+2317,748,"oreos, double stuf",canonical
+2318,748,"variant_1_oreos, double stuf",system_generated
+2319,748,"variant_2_oreos, double stuf",system_generated
+2320,749,"oreos, golden",canonical
+2321,749,"variant_1_oreos, golden",system_generated
+2322,749,"variant_2_oreos, golden",system_generated
+2323,750,oatmeal raisin cookies,canonical
+2324,750,variant_1_oatmeal raisin cookies,system_generated
+2325,750,variant_2_oatmeal raisin cookies,system_generated
+2326,751,peanut butter cookies,canonical
+2327,751,variant_1_peanut butter cookies,system_generated
+2328,751,variant_2_peanut butter cookies,system_generated
+2329,752,"sugar cookies, plain",canonical
+2330,752,"variant_1_sugar cookies, plain",system_generated
+2331,752,"variant_2_sugar cookies, plain",system_generated
+2332,753,"sugar cookies, frosted",canonical
+2333,753,"variant_1_sugar cookies, frosted",system_generated
+2334,753,"variant_2_sugar cookies, frosted",system_generated
+2335,754,snickerdoodles,canonical
+2336,754,variant_1_snickerdoodles,system_generated
+2337,754,variant_2_snickerdoodles,system_generated
+2338,755,shortbread cookies,canonical
+2339,755,variant_1_shortbread cookies,system_generated
+2340,755,variant_2_shortbread cookies,system_generated
+2341,756,ginger snaps,canonical
+2342,756,variant_1_ginger snaps,system_generated
+2343,756,variant_2_ginger snaps,system_generated
+2344,757,animal crackers,canonical
+2345,757,variant_1_animal crackers,system_generated
+2346,757,variant_2_animal crackers,system_generated
+2347,758,fig newtons,canonical
+2348,758,variant_1_fig newtons,system_generated
+2349,758,variant_2_fig newtons,system_generated
+2350,759,nutter butters,canonical
+2351,759,butter,short_form
+2352,759,variant_2_nutter butters,system_generated
+2353,760,vienna fingers,canonical
+2354,760,variant_1_vienna fingers,system_generated
+2355,760,variant_2_vienna fingers,system_generated
+2356,761,snickers bar,canonical
+2357,761,variant_1_snickers bar,system_generated
+2358,761,variant_2_snickers bar,system_generated
+2359,762,milky way bar,canonical
+2360,762,variant_1_milky way bar,system_generated
+2361,762,variant_2_milky way bar,system_generated
+2362,763,3 musketeers bar,canonical
+2363,763,variant_1_3 musketeers bar,system_generated
+2364,763,variant_2_3 musketeers bar,system_generated
+2365,764,twix bar,canonical
+2366,764,variant_1_twix bar,system_generated
+2367,764,variant_2_twix bar,system_generated
+2368,765,kit kat bar,canonical
+2369,765,variant_1_kit kat bar,system_generated
+2370,765,variant_2_kit kat bar,system_generated
+2371,766,reese's peanut butter cups,canonical
+2372,766,variant_1_reese's peanut butter cups,system_generated
+2373,766,variant_2_reese's peanut butter cups,system_generated
+2374,767,hershey's milk chocolate bar,canonical
+2375,767,variant_1_hershey's milk chocolate bar,system_generated
+2376,767,variant_2_hershey's milk chocolate bar,system_generated
+2377,768,hershey's dark chocolate bar,canonical
+2378,768,variant_1_hershey's dark chocolate bar,system_generated
+2379,768,variant_2_hershey's dark chocolate bar,system_generated
+2380,769,"m&ms, milk chocolate",canonical
+2381,769,"variant_1_m&ms, milk chocolate",system_generated
+2382,769,"variant_2_m&ms, milk chocolate",system_generated
+2383,770,"m&ms, peanut",canonical
+2384,770,"variant_1_m&ms, peanut",system_generated
+2385,770,"variant_2_m&ms, peanut",system_generated
+2386,771,"m&ms, peanut butter",canonical
+2387,771,"variant_1_m&ms, peanut butter",system_generated
+2388,771,"variant_2_m&ms, peanut butter",system_generated
+2389,772,butterfinger bar,canonical
+2390,772,butter,short_form
+2391,772,variant_2_butterfinger bar,system_generated
+2392,773,baby ruth bar,canonical
+2393,773,variant_1_baby ruth bar,system_generated
+2394,773,variant_2_baby ruth bar,system_generated
+2395,774,almond joy bar,canonical
+2396,774,variant_1_almond joy bar,system_generated
+2397,774,variant_2_almond joy bar,system_generated
+2398,775,mounds bar,canonical
+2399,775,variant_1_mounds bar,system_generated
+2400,775,variant_2_mounds bar,system_generated
+2401,776,payday bar,canonical
+2402,776,variant_1_payday bar,system_generated
+2403,776,variant_2_payday bar,system_generated
+2404,777,100 grand bar,canonical
+2405,777,variant_1_100 grand bar,system_generated
+2406,777,variant_2_100 grand bar,system_generated
+2407,778,"ice cream, vanilla, regular",canonical
+2408,778,"variant_1_ice cream, vanilla, regular",system_generated
+2409,778,"variant_2_ice cream, vanilla, regular",system_generated
+2410,779,"ice cream, vanilla, premium",canonical
+2411,779,"variant_1_ice cream, vanilla, premium",system_generated
+2412,779,"variant_2_ice cream, vanilla, premium",system_generated
+2413,780,"ice cream, chocolate, regular",canonical
+2414,780,"variant_1_ice cream, chocolate, regular",system_generated
+2415,780,"variant_2_ice cream, chocolate, regular",system_generated
+2416,781,"ice cream, strawberry",canonical
+2417,781,"variant_1_ice cream, strawberry",system_generated
+2418,781,"variant_2_ice cream, strawberry",system_generated
+2419,782,"ice cream, cookies and cream",canonical
+2420,782,"variant_1_ice cream, cookies and cream",system_generated
+2421,782,"variant_2_ice cream, cookies and cream",system_generated
+2422,783,"ice cream, mint chocolate chip",canonical
+2423,783,"variant_1_ice cream, mint chocolate chip",system_generated
+2424,783,"variant_2_ice cream, mint chocolate chip",system_generated
+2425,784,"ice cream, rocky road",canonical
+2426,784,"variant_1_ice cream, rocky road",system_generated
+2427,784,"variant_2_ice cream, rocky road",system_generated
+2428,785,"ice cream, butter pecan",canonical
+2429,785,butter,short_form
+2430,785,"variant_2_ice cream, butter pecan",system_generated
+2431,786,"ice cream, cookie dough",canonical
+2432,786,"variant_1_ice cream, cookie dough",system_generated
+2433,786,"variant_2_ice cream, cookie dough",system_generated
+2434,787,"ice cream, coffee",canonical
+2435,787,"variant_1_ice cream, coffee",system_generated
+2436,787,"variant_2_ice cream, coffee",system_generated
+2437,788,"frozen yogurt, vanilla",canonical
+2438,788,"variant_1_frozen yogurt, vanilla",system_generated
+2439,788,"variant_2_frozen yogurt, vanilla",system_generated
+2440,789,"frozen yogurt, chocolate",canonical
+2441,789,"variant_1_frozen yogurt, chocolate",system_generated
+2442,789,"variant_2_frozen yogurt, chocolate",system_generated
+2443,790,"gelato, vanilla",canonical
+2444,790,"variant_1_gelato, vanilla",system_generated
+2445,790,"variant_2_gelato, vanilla",system_generated
+2446,791,"sherbet, orange",canonical
+2447,791,"variant_1_sherbet, orange",system_generated
+2448,791,"variant_2_sherbet, orange",system_generated
+2449,792,"sorbet, lemon",canonical
+2450,792,"variant_1_sorbet, lemon",system_generated
+2451,792,"variant_2_sorbet, lemon",system_generated
+2452,793,egg mcmuffin,canonical
+2453,793,variant_1_egg mcmuffin,system_generated
+2454,793,variant_2_egg mcmuffin,system_generated
+2455,794,sausage egg mcmuffin,canonical
+2456,794,variant_1_sausage egg mcmuffin,system_generated
+2457,794,variant_2_sausage egg mcmuffin,system_generated
+2458,795,"pancakes, buttermilk, stack of 3",canonical
+2459,795,butter,short_form
+2460,795,"variant_2_pancakes, buttermilk, stack of 3",system_generated
+2461,796,"waffles, belgian, with syrup",canonical
+2462,796,"variant_1_waffles, belgian, with syrup",system_generated
+2463,796,"variant_2_waffles, belgian, with syrup",system_generated
+2464,797,"french toast, 2 slices",canonical
+2465,797,"variant_1_french toast, 2 slices",system_generated
+2466,797,"variant_2_french toast, 2 slices",system_generated
+2467,798,"breakfast burrito, egg and sausage",canonical
+2468,798,"variant_1_breakfast burrito, egg and sausage",system_generated
+2469,798,"variant_2_breakfast burrito, egg and sausage",system_generated
+2470,799,bagel with cream cheese,canonical
+2471,799,variant_1_bagel with cream cheese,system_generated
+2472,799,variant_2_bagel with cream cheese,system_generated
+2473,800,"croissant, plain",canonical
+2474,800,"variant_1_croissant, plain",system_generated
+2475,800,"variant_2_croissant, plain",system_generated
+2476,801,"croissant, chocolate",canonical
+2477,801,"variant_1_croissant, chocolate",system_generated
+2478,801,"variant_2_croissant, chocolate",system_generated
+2479,802,"muffin, blueberry, large",canonical
+2480,802,"variant_1_muffin, blueberry, large",system_generated
+2481,802,"variant_2_muffin, blueberry, large",system_generated
+2482,803,"muffin, banana nut",canonical
+2483,803,"variant_1_muffin, banana nut",system_generated
+2484,803,"variant_2_muffin, banana nut",system_generated
+2485,804,"cinnamon roll, iced",canonical
+2486,804,"variant_1_cinnamon roll, iced",system_generated
+2487,804,"variant_2_cinnamon roll, iced",system_generated
+2488,805,"donut, glazed",canonical
+2489,805,"variant_1_donut, glazed",system_generated
+2490,805,"variant_2_donut, glazed",system_generated
+2491,806,"donut, chocolate frosted",canonical
+2492,806,"variant_1_donut, chocolate frosted",system_generated
+2493,806,"variant_2_donut, chocolate frosted",system_generated
+2494,807,"donut, jelly filled",canonical
+2495,807,"variant_1_donut, jelly filled",system_generated
+2496,807,"variant_2_donut, jelly filled",system_generated
+2497,808,big mac,canonical
+2498,808,variant_1_big mac,system_generated
+2499,808,variant_2_big mac,system_generated
+2500,809,quarter pounder with cheese,canonical
+2501,809,variant_1_quarter pounder with cheese,system_generated
+2502,809,variant_2_quarter pounder with cheese,system_generated
+2503,810,whopper,canonical
+2504,810,variant_1_whopper,system_generated
+2505,810,variant_2_whopper,system_generated
+2506,811,whopper with cheese,canonical
+2507,811,variant_1_whopper with cheese,system_generated
+2508,811,variant_2_whopper with cheese,system_generated
+2509,812,"double cheeseburger, fast food",canonical
+2510,812,cheeseburger,short_form
+2511,812,cheese burger,spacing_variant
+2512,813,baconator,canonical
+2513,813,variant_1_baconator,system_generated
+2514,813,variant_2_baconator,system_generated
+2515,814,impossible burger,canonical
+2516,814,variant_1_impossible burger,system_generated
+2517,814,variant_2_impossible burger,system_generated
+2518,815,"chicken nuggets, 6 piece, fast food",canonical
+2519,815,"variant_1_chicken nuggets, 6 piece, fast food",system_generated
+2520,815,"variant_2_chicken nuggets, 6 piece, fast food",system_generated
+2521,816,"chicken nuggets, 10 piece, fast food",canonical
+2522,816,"variant_1_chicken nuggets, 10 piece, fast food",system_generated
+2523,816,"variant_2_chicken nuggets, 10 piece, fast food",system_generated
+2524,817,"chicken tenders, 3 piece",canonical
+2525,817,"variant_1_chicken tenders, 3 piece",system_generated
+2526,817,"variant_2_chicken tenders, 3 piece",system_generated
+2527,818,"fried chicken, breast, fast food",canonical
+2528,818,chicken breast,synonym
+2529,818,chicken breasts,plural
+2530,819,"fried chicken, drumstick, fast food",canonical
+2531,819,"variant_1_fried chicken, drumstick, fast food",system_generated
+2532,819,"variant_2_fried chicken, drumstick, fast food",system_generated
+2533,820,popcorn chicken,canonical
+2534,820,variant_1_popcorn chicken,system_generated
+2535,820,variant_2_popcorn chicken,system_generated
+2536,821,"chicken sandwich, fried",canonical
+2537,821,chicken sandwich,short_form
+2538,821,"variant_2_chicken sandwich, fried",system_generated
+2539,822,"chicken sandwich, grilled",canonical
+2540,822,chicken sandwich,short_form
+2541,822,"variant_2_chicken sandwich, grilled",system_generated
+2542,823,"french fries, small, fast food",canonical
+2543,823,"variant_1_french fries, small, fast food",system_generated
+2544,823,"variant_2_french fries, small, fast food",system_generated
+2545,824,"french fries, medium, fast food",canonical
+2546,824,"variant_1_french fries, medium, fast food",system_generated
+2547,824,"variant_2_french fries, medium, fast food",system_generated
+2548,825,"french fries, large, fast food",canonical
+2549,825,"variant_1_french fries, large, fast food",system_generated
+2550,825,"variant_2_french fries, large, fast food",system_generated
+2551,826,"onion rings, fast food",canonical
+2552,826,"variant_1_onion rings, fast food",system_generated
+2553,826,"variant_2_onion rings, fast food",system_generated
+2554,827,"mozzarella sticks, 6 piece",canonical
+2555,827,"variant_1_mozzarella sticks, 6 piece",system_generated
+2556,827,"variant_2_mozzarella sticks, 6 piece",system_generated
+2557,828,tater tots,canonical
+2558,828,variant_1_tater tots,system_generated
+2559,828,variant_2_tater tots,system_generated
+2560,829,"hash browns, fast food",canonical
+2561,829,"variant_1_hash browns, fast food",system_generated
+2562,829,"variant_2_hash browns, fast food",system_generated
+2563,830,"coleslaw, fast food",canonical
+2564,830,"variant_1_coleslaw, fast food",system_generated
+2565,830,"variant_2_coleslaw, fast food",system_generated
+2566,831,"mac and cheese, side",canonical
+2567,831,"variant_1_mac and cheese, side",system_generated
+2568,831,"variant_2_mac and cheese, side",system_generated
+2569,832,"pho, beef",canonical
+2570,832,"variant_1_pho, beef",system_generated
+2571,832,"variant_2_pho, beef",system_generated
+2572,833,"pad thai, chicken",canonical
+2573,833,"variant_1_pad thai, chicken",system_generated
+2574,833,"variant_2_pad thai, chicken",system_generated
+2575,834,pad see ew,canonical
+2576,834,variant_1_pad see ew,system_generated
+2577,834,variant_2_pad see ew,system_generated
+2578,835,"green curry, chicken",canonical
+2579,835,"variant_1_green curry, chicken",system_generated
+2580,835,"variant_2_green curry, chicken",system_generated
+2581,836,"red curry, chicken",canonical
+2582,836,"variant_1_red curry, chicken",system_generated
+2583,836,"variant_2_red curry, chicken",system_generated
+2584,837,tom yum soup,canonical
+2585,837,variant_1_tom yum soup,system_generated
+2586,837,variant_2_tom yum soup,system_generated
+2587,838,"ramen, tonkotsu",canonical
+2588,838,"variant_1_ramen, tonkotsu",system_generated
+2589,838,"variant_2_ramen, tonkotsu",system_generated
+2590,839,"ramen, miso",canonical
+2591,839,"variant_1_ramen, miso",system_generated
+2592,839,"variant_2_ramen, miso",system_generated
+2593,840,"ramen, shoyu",canonical
+2594,840,"variant_1_ramen, shoyu",system_generated
+2595,840,"variant_2_ramen, shoyu",system_generated
+2596,841,teriyaki chicken,canonical
+2597,841,variant_1_teriyaki chicken,system_generated
+2598,841,variant_2_teriyaki chicken,system_generated
+2599,842,"tempura, shrimp",canonical
+2600,842,"variant_1_tempura, shrimp",system_generated
+2601,842,"variant_2_tempura, shrimp",system_generated
+2602,843,"tempura, vegetable",canonical
+2603,843,"variant_1_tempura, vegetable",system_generated
+2604,843,"variant_2_tempura, vegetable",system_generated
+2605,844,"sushi, salmon roll",canonical
+2606,844,salmon,short_form
+2607,844,salmon fillet,synonym
+2608,845,"sushi, tuna roll",canonical
+2609,845,tuna,short_form
+2610,845,"variant_2_sushi, tuna roll",system_generated
+2611,846,"sushi, california roll",canonical
+2612,846,"variant_1_sushi, california roll",system_generated
+2613,846,"variant_2_sushi, california roll",system_generated
+2614,847,"sushi, spicy tuna roll",canonical
+2615,847,tuna,short_form
+2616,847,"variant_2_sushi, spicy tuna roll",system_generated
+2617,848,bibimbap,canonical
+2618,848,variant_1_bibimbap,system_generated
+2619,848,variant_2_bibimbap,system_generated
+2620,849,"korean bbq, bulgogi",canonical
+2621,849,"variant_1_korean bbq, bulgogi",system_generated
+2622,849,"variant_2_korean bbq, bulgogi",system_generated
+2623,850,kimchi fried rice,canonical
+2624,850,variant_1_kimchi fried rice,system_generated
+2625,850,variant_2_kimchi fried rice,system_generated
+2626,851,tacos al pastor,canonical
+2627,851,variant_1_tacos al pastor,system_generated
+2628,851,variant_2_tacos al pastor,system_generated
+2629,852,"tacos, carne asada",canonical
+2630,852,"variant_1_tacos, carne asada",system_generated
+2631,852,"variant_2_tacos, carne asada",system_generated
+2632,853,"tacos, fish, battered",canonical
+2633,853,"variant_1_tacos, fish, battered",system_generated
+2634,853,"variant_2_tacos, fish, battered",system_generated
+2635,854,"burrito, carne asada",canonical
+2636,854,"variant_1_burrito, carne asada",system_generated
+2637,854,"variant_2_burrito, carne asada",system_generated
+2638,855,"burrito bowl, chicken",canonical
+2639,855,"variant_1_burrito bowl, chicken",system_generated
+2640,855,"variant_2_burrito bowl, chicken",system_generated
+2641,856,"quesadilla, cheese, large",canonical
+2642,856,"variant_1_quesadilla, cheese, large",system_generated
+2643,856,"variant_2_quesadilla, cheese, large",system_generated
+2644,857,"quesadilla, chicken, large",canonical
+2645,857,"variant_1_quesadilla, chicken, large",system_generated
+2646,857,"variant_2_quesadilla, chicken, large",system_generated
+2647,858,"enchiladas, chicken, red sauce",canonical
+2648,858,"variant_1_enchiladas, chicken, red sauce",system_generated
+2649,858,"variant_2_enchiladas, chicken, red sauce",system_generated
+2650,859,"tamales, pork",canonical
+2651,859,"variant_1_tamales, pork",system_generated
+2652,859,"variant_2_tamales, pork",system_generated
+2653,860,elote (mexican street corn),canonical
+2654,860,variant_1_elote (mexican street corn),system_generated
+2655,860,variant_2_elote (mexican street corn),system_generated
+2656,861,chicken tikka masala,canonical
+2657,861,variant_1_chicken tikka masala,system_generated
+2658,861,variant_2_chicken tikka masala,system_generated
+2659,862,butter chicken,canonical
+2660,862,butter,short_form
+2661,862,variant_2_butter chicken,system_generated
+2662,863,chicken curry,canonical
+2663,863,variant_1_chicken curry,system_generated
+2664,863,variant_2_chicken curry,system_generated
+2665,864,lamb curry,canonical
+2666,864,variant_1_lamb curry,system_generated
+2667,864,variant_2_lamb curry,system_generated
+2668,865,saag paneer,canonical
+2669,865,variant_1_saag paneer,system_generated
+2670,865,variant_2_saag paneer,system_generated
+2671,866,chana masala,canonical
+2672,866,variant_1_chana masala,system_generated
+2673,866,variant_2_chana masala,system_generated
+2674,867,"dal, lentil",canonical
+2675,867,"variant_1_dal, lentil",system_generated
+2676,867,"variant_2_dal, lentil",system_generated
+2677,868,"naan bread, plain",canonical
+2678,868,"variant_1_naan bread, plain",system_generated
+2679,868,"variant_2_naan bread, plain",system_generated
+2680,869,"naan bread, garlic",canonical
+2681,869,"variant_1_naan bread, garlic",system_generated
+2682,869,"variant_2_naan bread, garlic",system_generated
+2683,870,"samosas, vegetable",canonical
+2684,870,"variant_1_samosas, vegetable",system_generated
+2685,870,"variant_2_samosas, vegetable",system_generated
+2686,871,"biryani, chicken",canonical
+2687,871,"variant_1_biryani, chicken",system_generated
+2688,871,"variant_2_biryani, chicken",system_generated

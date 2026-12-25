@@ -1,0 +1,12 @@
+{
+  "pass": 10,
+  "status": "active",
+  "claims": [
+    "Universal/current/future ChatGPT compatibility beyond the supplied old dump.",
+    "Provider binary image/audio/video recovery and richer multimedia dump behavior.",
+    "Cloud/network/removable connector behavior and authentication/sync.",
+    "Canonical asset-byte ownership portability.",
+    "Compiled/bundled Tauri/Rust native desktop application, compiled/executed Rust call_engine supervisor, real native dialogs/drop/opener behavior, frozen sidecar and platform installers.",
+    "Product-wide privacy/security/offline/no-AI guarantees and release readiness."
+  ]
+}

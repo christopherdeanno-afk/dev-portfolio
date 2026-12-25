@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.valdoth.generated_dungeon_demo.v1",
+  "status": "verified_local_demo_bundle",
+  "source_sheet": {
+    "path": "assets/source/sprites/generated/valdoth_dungeon_demo_sheet_v1.png",
+    "sha256": "fd54a14ab306ab0e3928f8e1dddb1f9352c1df25ce74ad6764bf479d3a29b7a6"
+  },
+  "derived_from": {
+    "original_imagegen_output": "assets/source/sprites/generated/valdoth_dungeon_demo_source_v1.png",
+    "sha256": "14d680d79e7f290425f899ad15c3fc9f8e5fe1c353b329e52401d8d198ed73f3"
+  },
+  "format": "bmp_sdl_native",
+  "frames": [
+    {"name":"bones","path":"assets/processed/sprite_atlases/valdoth_generated_bones_v1.bmp","sha256":"5ee22de3f51b605eb97aab664b8f7c0435f6680a3acb542b713553958b26c1de"},
+    {"name":"chest","path":"assets/processed/sprite_atlases/valdoth_generated_chest_v1.bmp","sha256":"41bd3cfae586b65a92a8f7ca5902c3f691fce5ee21eb39ce83932af37632f1c1"},
+    {"name":"cracked","path":"assets/processed/sprite_atlases/valdoth_generated_cracked_v1.bmp","sha256":"84ae970208d055f74776502b8bd895f3b37532091d47b95a70bc657fe329ed74"},
+    {"name":"descent","path":"assets/processed/sprite_atlases/valdoth_generated_descent_v1.bmp","sha256":"f6ce542a41e388b3d87230900dbbc6d7884a4efe587b61f55b43c45eca17186d"},
+    {"name":"door","path":"assets/processed/sprite_atlases/valdoth_generated_door_v1.bmp","sha256":"52a9335b46cd069ba1d3c4d48f9b1101424c421d05a8b7ac7d6c6ca636a30c69"},
+    {"name":"enemy","path":"assets/processed/sprite_atlases/valdoth_generated_enemy_v1.bmp","sha256":"8f218219cc97b365cbfd41e91f956063a9c8c1db247ed40ef1e227faccd5297e"},
+    {"name":"floor_moss","path":"assets/processed/sprite_atlases/valdoth_generated_floor_moss_v1.bmp","sha256":"f63867fee15477d0e69b4e16533f57684148a8fc29bcc82e7b0b9ad49fe74562"},
+    {"name":"floor","path":"assets/processed/sprite_atlases/valdoth_generated_floor_v1.bmp","sha256":"3d1dfe8104c88cc78bef302a2c17813026732b8d6dbe945760d74d68ea1e6e12"},
+    {"name":"pillar","path":"assets/processed/sprite_atlases/valdoth_generated_pillar_v1.bmp","sha256":"8d9d4c640cfc6807f39df7a9d2ef5d4796855e370de9ac5e30e53d53e1627450"},
+    {"name":"player","path":"assets/processed/sprite_atlases/valdoth_generated_player_v1.bmp","sha256":"791b56349415ff5c2cb64ecf984553b7764bec1e1582de0f08535d34887a0ec3"},
+    {"name":"torch","path":"assets/processed/sprite_atlases/valdoth_generated_torch_v1.bmp","sha256":"a075145b39a7e1ce771cf4d85ebc5446583e9b25dbc2fc2dba64ead910906af2"},
+    {"name":"wall_torch","path":"assets/processed/sprite_atlases/valdoth_generated_wall_torch_v1.bmp","sha256":"16fe99b93bb52eac06b8f12c923a6ededea1b96b513eb846ec2b2a7d01fbe5b9"},
+    {"name":"wall","path":"assets/processed/sprite_atlases/valdoth_generated_wall_v1.bmp","sha256":"93f35cdf004706fe3ef7936f3b2586bd44b51b5e9357b678d99f1aaa6d1d9971"}
+  ]
+}

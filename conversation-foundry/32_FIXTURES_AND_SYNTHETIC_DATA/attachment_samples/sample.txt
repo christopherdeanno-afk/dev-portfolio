@@ -1,0 +1,2 @@
+Conversation Foundry plain text fixture.
+The searchable phrase is copper highway notebook.

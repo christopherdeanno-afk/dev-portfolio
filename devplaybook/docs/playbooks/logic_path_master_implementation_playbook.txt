@@ -1,0 +1,2899 @@
+LOGIC_PATH.PY
+
+MASTER IMPLEMENTATION PLAYBOOK
+
+Version: 1.0
+Purpose: Permanent, standalone, first-hop application architecture inspection and dependency-path subsystem.
+
+======================================================================
+0. THE FUNDAMENTAL IDEA
+
+logic_path.py exists so the application can explain its own architecture.
+
+A developer should never have to open fifty files manually and reconstruct:
+
+“What starts first?”
+
+“What calls this?”
+
+“What does this depend on?”
+
+“What happens after this?”
+
+“Why does changing this break that?”
+
+“Which GUI is actually active?”
+
+“Which implementation replaced the old one?”
+
+“Is this module currently being ignored by the strainer?”
+
+“Where is this expansion module connected?”
+
+“What is the complete path from startup to this subsystem?”
+
+“What would be affected if I removed this?”
+
+The answer should be available from the CLI.
+
+The default command:
+
+python logic_path.py
+
+must produce a complete, trustworthy, human-readable architectural map of the actual application.
+
+The module must also support targeted inspection:
+
+python logic_path.py database
+python logic_path.py gui
+python logic_path.py expansion
+python logic_path.py --reverse database
+python logic_path.py --forward account_service
+
+The application therefore contains two related but distinct forms of introspection:
+
+DEBUGGER
+Explains what happened during a specific execution.
+
+LOGIC_PATH
+Explains how the application is structurally connected.
+
+The debugger is the runtime autopsy.
+
+logic_path.py is the architectural anatomy book.
+
+======================================================================
+
+1. NON-NEGOTIABLE ARCHITECTURAL POSITION
+    ======================================================================
+
+logic_path.py is a standalone module.
+
+It is not buried inside:
+
+* core
+* debugger
+* config
+* expansion
+* strainer
+* GUI
+* services
+* database
+* API code
+* business logic
+
+It is its own subsystem.
+
+The normal application path begins:
+
+operating system / Python
+          |
+          v
+       main.py
+          |
+          v
+    logic_path.py
+          |
+          v
+    normal startup
+          |
+          v
+    application
+
+The first meaningful application-level transition after the executable entry point must pass through the logic-path subsystem.
+
+Conceptually:
+
+main.py
+  |
+  v
+logic_path.bootstrap()
+  |
+  v
+startup.start_application()
+
+This establishes a permanent root for the architectural graph.
+
+======================================================================
+2. WHY LOGIC_PATH COMES FIRST
+
+If logic_path.py is supposed to describe the entire application, it should not be initialized halfway through the application.
+
+It should exist before:
+
+* service startup
+* GUI initialization
+* database initialization
+* expansion activation
+* business logic
+* API initialization
+* worker creation
+* normal runtime execution
+
+This means the application begins from a known root:
+
+APPLICATION
+    |
+    v
+LOGIC_PATH
+    |
+    v
+EVERYTHING ELSE
+
+That gives the architecture map a stable origin.
+
+However, being first does NOT mean logic_path.py becomes responsible for running everything.
+
+It establishes architectural visibility and then hands control onward.
+
+======================================================================
+3. STRICT RESPONSIBILITY BOUNDARY
+
+logic_path.py may:
+
+* load architecture metadata
+* validate architecture metadata
+* construct dependency graphs
+* construct control-flow graphs
+* inspect configured routing
+* inspect declared module states
+* inspect expansion assignments
+* inspect GUI selections
+* inspect strainer declarations
+* calculate forward dependency paths
+* calculate reverse dependency paths
+* display architecture
+* export architecture
+* identify architectural inconsistencies
+* fail when the architecture definition is invalid
+
+It must NOT perform normal application business operations.
+
+It must not:
+
+* execute database queries merely to draw the map
+* render the GUI
+* perform API requests
+* process user business data
+* start application workers
+* execute ordinary business workflows
+* mutate databases
+* modify production state
+* silently repair architecture
+* silently activate replacement components
+* automatically rewrite configuration
+
+Its job is:
+
+OBSERVE
+VALIDATE
+MAP
+REPORT
+HAND OFF
+
+======================================================================
+4. TWO EXECUTION MODES
+
+logic_path.py has two primary modes.
+
+⸻
+
+4.1 NORMAL APPLICATION MODE
+
+Normal invocation:
+
+python main.py
+
+Conceptual sequence:
+
+main.py
+  |
+  v
+logic_path.bootstrap()
+  |
+  +--> initialize architecture registry
+  |
+  +--> validate root architecture
+  |
+  +--> make architecture inspection available
+  |
+  v
+startup.start_application()
+  |
+  v
+normal program
+
+logic_path.py initializes but does not dump giant architecture reports unless configured to do so.
+
+Its normal mode should impose minimal runtime interference.
+
+⸻
+
+4.2 DIRECT INSPECTION MODE
+
+Manual invocation:
+
+python logic_path.py
+
+Conceptual sequence:
+
+logic_path.py
+  |
+  +--> load architecture metadata
+  |
+  +--> load inspection-safe configuration
+  |
+  +--> determine declared routing state
+  |
+  +--> validate architecture
+  |
+  +--> construct graph
+  |
+  +--> print graph
+  |
+  v
+exit
+
+The normal application itself does not need to fully start.
+
+======================================================================
+5. CRITICAL RULE: INSPECTION MUST BE SIDE-EFFECT SAFE
+
+This is one of the most important implementation rules.
+
+logic_path.py must be able to inspect architecture without accidentally starting the entire application.
+
+Therefore:
+
+IMPORTING A MODULE FOR ARCHITECTURE INSPECTION MUST NOT AUTOMATICALLY:
+
+* connect to a database
+* start a server
+* spawn workers
+* open GUI windows
+* bind network ports
+* perform external API calls
+* delete files
+* migrate databases
+* start schedulers
+* send messages
+* mutate user data
+
+Application modules must therefore respect a clean import rule:
+
+IMPORTING DEFINES.
+
+EXPLICIT ENTRY POINTS EXECUTE.
+
+Bad:
+
+database.py
+connection = connect_to_database()
+
+Merely importing database.py now causes a database connection.
+
+Preferred:
+
+database.py
+def connect():
+    ...
+
+Now inspection can safely import the module without triggering runtime behavior.
+
+This is necessary for reliable logic-path inspection.
+
+======================================================================
+6. THE THREE DIFFERENT GRAPHS
+
+One graph is not sufficient.
+
+logic_path.py should distinguish at least three concepts.
+
+⸻
+
+6.1 STRUCTURAL DEPENDENCY GRAPH
+
+Answers:
+
+“What does this component require?”
+
+Example:
+
+account_service
+    |
+    +--> config
+    +--> database_service
+    +--> logger
+
+This describes dependencies.
+
+⸻
+
+6.2 CONTROL / EXECUTION GRAPH
+
+Answers:
+
+“What calls what during the intended application path?”
+
+Example:
+
+main
+  |
+  v
+startup
+  |
+  v
+service_manager
+  |
+  v
+account_service
+
+This describes execution relationships.
+
+⸻
+
+6.3 ROUTING / IMPLEMENTATION GRAPH
+
+Answers:
+
+“Which implementation is currently selected?”
+
+Example:
+
+GUI_INTERFACE
+    |
+    +--> gui_primary       [DISABLED]
+    +--> gui_reserve_a     [ACTIVE]
+    +--> gui_reserve_b     [RESERVE]
+    +--> gui_reserve_c     [RESERVE]
+
+These concepts must not be incorrectly merged.
+
+A module can depend on another module without calling it directly.
+
+A module can import something without that import representing runtime execution.
+
+A configuration route can select one of several implementations.
+
+logic_path.py should understand the distinction.
+
+======================================================================
+7. AUTHORITATIVE ARCHITECTURE METADATA
+
+logic_path.py must not attempt to understand the whole application purely by scanning imports.
+
+Import scanning can assist validation.
+
+It must not be the sole source of truth.
+
+Why?
+
+Because:
+
+import x
+
+does not necessarily mean:
+
+call x
+
+And:
+
+function_registry["database"] = replacement
+
+may create a runtime relationship that ordinary import scanning cannot correctly infer.
+
+Therefore each major application component should expose explicit architecture metadata.
+
+======================================================================
+8. STANDARD COMPONENT METADATA CONTRACT
+
+Every significant module should be able to declare information equivalent to:
+
+module_id
+module_name
+role
+status
+entry_points
+depends_on
+called_by
+calls
+replaces
+replaced_by
+config_keys
+validation_entry_point
+optional
+strained
+expansion_slot
+gui_route
+notes
+
+A conceptual metadata object:
+
+{
+    "module_id": "database_service",
+    "role": "database",
+    "status": "ACTIVE",
+    "entry_points": ["connect", "query", "shutdown"],
+    "depends_on": [
+        "config.database",
+        "logger"
+    ],
+    "called_by": [
+        "service_manager"
+    ],
+    "calls": [
+        "connection_pool",
+        "query_layer"
+    ],
+    "replaces": null,
+    "validation_entry_point": "validate",
+    "optional": false
+}
+
+Exact implementation details may differ.
+
+The contract is what matters.
+
+======================================================================
+9. MODULE IDENTIFIERS
+
+Every registered component must have a stable identifier.
+
+Example:
+
+config
+debugger
+strainer
+expansion
+database_service
+gui_primary
+gui_reserve_a
+account_service
+
+Identifiers should be:
+
+* unique
+* deterministic
+* human readable
+* stable across normal refactoring when possible
+
+Do not rely solely on file paths as permanent identities.
+
+Files can move.
+
+Architectural identities should remain understandable.
+
+======================================================================
+10. STATUS VOCABULARY
+
+logic_path.py should use a standardized status vocabulary.
+
+Required statuses:
+
+ACTIVE
+
+Currently selected and participating in normal execution.
+
+AVAILABLE
+
+Valid and usable but not currently selected.
+
+RESERVE
+
+Pre-wired implementation intentionally held for possible future use.
+
+UNASSIGNED
+
+Structurally valid slot with no business function assigned.
+
+DISABLED
+
+Explicitly turned off through configuration or architecture.
+
+STRAINED
+
+Explicitly quarantined by the strainer and prohibited from execution.
+
+REPLACED
+
+Historical/current module that has been superseded by another implementation.
+
+FAILED_VALIDATION
+
+Declared component exists but does not satisfy its required contract.
+
+MISSING
+
+Architecture declares the component but the implementation cannot be found.
+
+UNKNOWN
+
+Should normally be treated as an architecture problem rather than quietly accepted.
+
+======================================================================
+11. STARTUP GRAPH
+
+The tool must understand the declared startup sequence.
+
+Example:
+
+main.py
+  |
+  v
+logic_path.bootstrap()
+  |
+  v
+config.load()
+  |
+  v
+debugger.initialize()
+  |
+  v
+strainer.initialize()
+  |
+  v
+startup_validation.run()
+  |
+  v
+expansion.initialize()
+  |
+  v
+service_manager.initialize()
+  |
+  v
+gui_router.initialize()
+  |
+  v
+application.run()
+
+Running:
+
+python logic_path.py startup
+
+should print this path.
+
+======================================================================
+12. SHUTDOWN GRAPH
+
+The shutdown path matters too.
+
+Running:
+
+python logic_path.py shutdown
+
+should be able to show something equivalent to:
+
+application.stop()
+  |
+  v
+gui.shutdown()
+  |
+  v
+workers.stop()
+  |
+  v
+services.shutdown()
+  |
+  v
+database.disconnect()
+  |
+  v
+logger.flush()
+  |
+  v
+process exit
+
+This is particularly important for applications with:
+
+* databases
+* background workers
+* threads
+* sockets
+* GUI event loops
+* temporary resources
+* file handles
+
+======================================================================
+13. DEFAULT FULL-MAP MODE
+
+Command:
+
+python logic_path.py
+
+Expected output:
+
+APPLICATION LOGIC PATH
+======================
+ROOT
+└── main.py
+    └── logic_path.bootstrap
+        └── startup
+            ├── config
+            ├── debugger
+            ├── strainer
+            ├── validation
+            ├── expansion
+            │   ├── expansion_a [UNASSIGNED]
+            │   ├── expansion_b [ACTIVE]
+            │   └── expansion_c [UNASSIGNED]
+            ├── services
+            │   ├── database
+            │   ├── API
+            │   └── storage
+            └── gui_router
+                ├── gui_primary [DISABLED]
+                ├── gui_reserve_a [ACTIVE]
+                ├── gui_reserve_b [RESERVE]
+                └── gui_reserve_c [RESERVE]
+
+This must describe actual current configuration.
+
+======================================================================
+14. TARGETED MODULE INSPECTION
+
+Command:
+
+python logic_path.py database_service
+
+Expected conceptual output:
+
+COMPONENT
+=========
+ID:
+database_service
+ROLE:
+database
+STATUS:
+ACTIVE
+FILE:
+services/database_service.py
+ENTRY POINTS:
+connect()
+query()
+shutdown()
+DEPENDS ON:
+config.database
+logger
+credentials
+CALLED BY:
+service_manager
+account_service
+CALLS:
+connection_pool
+query_layer
+CONFIGURATION:
+DATABASE_URL
+DATABASE_POOL_SIZE
+REPLACEMENT:
+none
+STRAINER:
+not strained
+VALIDATION:
+PASS
+
+======================================================================
+15. FORWARD DEPENDENCY INSPECTION
+
+Command:
+
+python logic_path.py --forward account_service
+
+Answers:
+
+“If execution/dependency continues outward from this component, where can it go?”
+
+Example:
+
+account_service
+  |
+  +--> database_service
+  |     |
+  |     +--> connection_pool
+  |           |
+  |           +--> database_driver
+  |
+  +--> logger
+  |
+  +--> validation_service
+
+======================================================================
+16. REVERSE DEPENDENCY INSPECTION
+
+Command:
+
+python logic_path.py --reverse database_service
+
+Answers:
+
+“What depends on this component?”
+
+Example:
+
+database_service
+  |
+  +-- used by --> account_service
+  |
+  +-- used by --> report_service
+  |
+  +-- used by --> history_service
+  |
+  +-- initialized by --> service_manager
+
+This mode is especially valuable before deleting or substantially modifying code.
+
+======================================================================
+17. PATH-BETWEEN MODE
+
+Add a mode capable of answering:
+
+“How does A reach B?”
+
+Command concept:
+
+python logic_path.py --path main database_service
+
+Output:
+
+main
+  |
+  v
+logic_path
+  |
+  v
+startup
+  |
+  v
+service_manager
+  |
+  v
+database_service
+
+Another example:
+
+python logic_path.py --path gui_primary database_service
+
+If no valid path exists:
+
+NO DECLARED PATH FOUND
+
+Do not fabricate one.
+
+======================================================================
+18. IMPACT MODE
+
+Command:
+
+python logic_path.py --impact database_service
+
+Purpose:
+
+“What could be affected if I change this?”
+
+Output should combine reverse dependency information with routing information.
+
+Example:
+
+CHANGE IMPACT: database_service
+===============================
+DIRECT DEPENDENTS:
+- account_service
+- report_service
+- history_service
+INDIRECT DEPENDENTS:
+- gui_dashboard
+- API_accounts
+- export_service
+STARTUP IMPACT:
+YES
+GUI IMPACT:
+INDIRECT
+DATABASE IMPACT:
+DIRECT
+REPLACEMENT AVAILABLE:
+expansion_b_database
+CURRENT STATUS:
+ACTIVE
+
+This becomes an extremely useful pre-edit tool.
+
+======================================================================
+19. GUI INSPECTION
+
+Command:
+
+python logic_path.py gui
+
+Expected output:
+
+GUI ROUTING
+===========
+GUI CONTRACT:
+gui_interface
+gui_primary
+    STATUS: DISABLED
+gui_reserve_a
+    STATUS: ACTIVE
+gui_reserve_b
+    STATUS: RESERVE
+gui_reserve_c
+    STATUS: RESERVE
+ACTIVE ROUTE:
+gui_reserve_a
+SELECTED BY:
+config.gui.active
+
+======================================================================
+20. EXPANSION INSPECTION
+
+Command:
+
+python logic_path.py expansion
+
+Expected output:
+
+EXPANSION SUBSYSTEM
+===================
+expansion_a
+    STATUS: UNASSIGNED
+    VALIDATION: PASS
+expansion_b_database
+    STATUS: ACTIVE
+    ROLE: replacement_database
+    REPLACES: legacy_database
+    VALIDATION: PASS
+expansion_c
+    STATUS: UNASSIGNED
+    VALIDATION: PASS
+
+Unused expansion modules are real structural components.
+
+They are not fake functionality.
+
+Their status must make this distinction explicit.
+
+======================================================================
+21. STRAINER INSPECTION
+
+Command:
+
+python logic_path.py strainer
+
+Expected output:
+
+STRAINER
+========
+legacy_database
+    STATUS: STRAINED
+    EXECUTION: BLOCKED
+    REPLACED BY: expansion_b_database
+old_gui_adapter
+    STATUS: STRAINED
+    EXECUTION: BLOCKED
+    REPLACEMENT: none
+
+A strained module remains visible in the architecture map.
+
+It is not silently erased.
+
+The map must explain:
+
+“It exists, but execution is prohibited.”
+
+======================================================================
+22. REPLACEMENT RELATIONSHIPS
+
+Replacement chains must be explicitly visible.
+
+Example:
+
+legacy_database
+    |
+    X  STRAINED
+    |
+    +--> replaced by
+            |
+            v
+    expansion_b_database
+            |
+            v
+          ACTIVE
+
+If a replacement itself is later replaced:
+
+legacy_database
+    |
+    v
+replacement_v1
+    |
+    v
+replacement_v2 [ACTIVE]
+
+The tool should detect pathological replacement loops.
+
+======================================================================
+23. CONFIGURATION INSPECTION
+
+Command:
+
+python logic_path.py config
+
+Output should display architectural configuration, not secrets.
+
+Example:
+
+ARCHITECTURAL CONFIGURATION
+===========================
+ACTIVE_GUI:
+gui_reserve_a
+STRAINED_MODULES:
+legacy_database
+old_gui_adapter
+ACTIVE_EXPANSIONS:
+expansion_b_database
+DATABASE_IMPLEMENTATION:
+expansion_b_database
+
+Never dump credentials merely because they exist in configuration.
+
+Logic-path inspection concerns architecture.
+
+For example:
+
+DATABASE_URL: CONFIGURED
+
+not:
+
+DATABASE_URL: postgres://username:password@...
+
+======================================================================
+24. SECRET-SAFE OUTPUT
+
+Architecture inspection must never accidentally become credential dumping.
+
+Values classified as secret should display states such as:
+
+CONFIGURED
+MISSING
+INVALID
+REDACTED
+
+Never print:
+
+* passwords
+* API keys
+* authentication tokens
+* private keys
+* session cookies
+* raw credentials
+
+This is not a silent fallback.
+
+The architecture tool can verify that a required secret exists without displaying the secret itself.
+
+======================================================================
+25. ARCHITECTURE REGISTRY
+
+logic_path.py needs a reliable source of architectural declarations.
+
+This can be implemented through:
+
+* a dedicated registry object
+* component metadata objects
+* registration functions
+* declarative architecture files
+* module metadata functions
+
+The exact implementation may evolve.
+
+The fundamental requirement is:
+
+THERE MUST BE ONE AUTHORITATIVE ARCHITECTURAL VIEW.
+
+Avoid having separate contradictory maps maintained by hand.
+
+======================================================================
+26. RECOMMENDED REGISTRATION CONTRACT
+
+A clean conceptual model is:
+
+register_component(
+    id="database_service",
+    role="database",
+    entry_points=[...],
+    depends_on=[...],
+    calls=[...],
+    status=...,
+    validation=...
+)
+
+or:
+
+def get_logic_metadata():
+    return {...}
+
+The important characteristic is consistency.
+
+Every major component must be inspectable in the same general manner.
+
+======================================================================
+27. REGISTRATION MUST NOT DEPEND ON EXECUTION ORDER
+
+A dangerous design would require every module to actually run before the architecture becomes visible.
+
+Avoid that.
+
+Architectural declarations should be available independently from normal business execution.
+
+Otherwise:
+
+python logic_path.py
+
+would have to start the application merely to discover how the application works.
+
+That defeats the purpose.
+
+======================================================================
+28. VALIDATION LAYERS
+
+Logic-path validation should occur in layers.
+
+⸻
+
+28.1 METADATA VALIDATION
+
+Check:
+
+* required fields exist
+* IDs are valid
+* statuses are valid
+* entry points are well formed
+* dependency declarations are well formed
+
+⸻
+
+28.2 EXISTENCE VALIDATION
+
+Check:
+
+* declared modules exist
+* declared packages exist
+* declared files exist where appropriate
+
+⸻
+
+28.3 IMPORT VALIDATION
+
+Check:
+
+* modules can be safely imported
+* imports do not fail
+
+⸻
+
+28.4 CONTRACT VALIDATION
+
+Check:
+
+* declared entry points exist
+* declared functions are callable
+* GUI implementations satisfy GUI requirements
+* expansion modules satisfy expansion requirements
+
+⸻
+
+28.5 GRAPH VALIDATION
+
+Check:
+
+* dependencies reference registered components
+* call relationships reference registered components
+* replacement targets exist
+* duplicate IDs do not exist
+* impossible self-dependencies do not exist unless explicitly allowed
+* prohibited cycles do not exist
+
+⸻
+
+28.6 ROUTING VALIDATION
+
+Check:
+
+* exactly one GUI is active where required
+* strained modules are not active
+* disabled implementations are not selected
+* replacement routes point to valid implementations
+* required implementation categories have active providers
+
+======================================================================
+29. FAIL-FAST REQUIREMENT
+
+Architecture corruption is fatal.
+
+Examples:
+
+Declared component does not exist?
+
+FAIL.
+
+Declared entry point missing?
+
+FAIL.
+
+Active GUI does not satisfy GUI contract?
+
+FAIL.
+
+Strained module also marked ACTIVE?
+
+FAIL.
+
+Two mutually exclusive GUIs both ACTIVE?
+
+FAIL.
+
+Replacement references nonexistent component?
+
+FAIL.
+
+Required dependency missing?
+
+FAIL.
+
+Expansion assignment cannot import?
+
+FAIL.
+
+Graph contains prohibited cycle?
+
+FAIL.
+
+Logic metadata invalid?
+
+FAIL.
+
+======================================================================
+30. FAILURE OUTPUT
+
+logic_path.py follows the full-traceback philosophy.
+
+Example:
+
+LOGIC PATH FATAL EXCEPTION
+==========================
+ArchitectureValidationError:
+Active component "gui_reserve_a" does not expose required
+entry point "start".
+Component:
+gui_reserve_a
+File:
+gui/gui_reserve_a.py
+Required contract:
+gui_interface
+Missing entry point:
+start()
+Traceback:
+File ...
+File ...
+File ...
+LOGIC PATH VALIDATION FAILED.
+PROCESS TERMINATED.
+
+No silent omission.
+
+No:
+
+"GUI unavailable, continuing."
+
+No pretending the map is trustworthy when it is not.
+
+======================================================================
+31. CYCLE DETECTION
+
+The dependency graph must detect cycles.
+
+Example:
+
+module_a
+  -> module_b
+  -> module_c
+  -> module_a
+
+The tool should report:
+
+DEPENDENCY CYCLE DETECTED
+module_a
+  ->
+module_b
+  ->
+module_c
+  ->
+module_a
+
+Not all cycles are necessarily forbidden in every application, but they must never be invisible.
+
+The architecture can define:
+
+ALLOWED_CYCLE
+
+only deliberately.
+
+Unknown cycles should fail validation by default.
+
+======================================================================
+32. ORPHAN DETECTION
+
+Detect registered modules that are unreachable from the application architecture.
+
+Example:
+
+orphan_service
+
+exists and validates but nothing references it.
+
+Output:
+
+ORPHAN COMPONENT DETECTED
+orphan_service
+No inbound architectural path found.
+
+An orphan may be intentional, but the developer should have to declare that intentionally.
+
+For example:
+
+STATUS: RESERVE
+
+would explain why it is unreachable.
+
+======================================================================
+33. DEAD ROUTE DETECTION
+
+Detect configured routes that cannot ever be reached.
+
+Example:
+
+GUI config selects gui_reserve_a
+
+but router does not contain that route.
+
+FAIL.
+
+Another example:
+
+service replacement exists
+
+but no routing path points to it.
+
+Report it.
+
+======================================================================
+34. DUPLICATE RESPONSIBILITY DETECTION
+
+Where architectural rules require a single provider, detect accidental duplicates.
+
+Example:
+
+ACTIVE_DATABASE_PROVIDER:
+    database_service
+    expansion_b_database
+
+If only one may be active:
+
+FAIL.
+
+This prevents accidental Frankenstein routing.
+
+======================================================================
+35. ENTRY-POINT CONTRACTS
+
+Every replaceable subsystem should define a stable interface contract.
+
+Example GUI contract:
+
+validate()
+initialize()
+start()
+shutdown()
+
+Example database contract:
+
+validate()
+connect()
+execute()
+disconnect()
+
+Example expansion contract:
+
+validate()
+
+Logic-path validation checks the declarations against these contracts.
+
+======================================================================
+36. STATIC VERSUS DYNAMIC INFORMATION
+
+The tool should distinguish:
+
+STATIC ARCHITECTURE
+
+versus:
+
+CURRENT CONFIGURED STATE
+
+Static:
+
+gui_primary exists
+gui_reserve_a exists
+expansion_a exists
+
+Current:
+
+gui_reserve_a ACTIVE
+gui_primary DISABLED
+expansion_a UNASSIGNED
+
+Do not confuse availability with activation.
+
+======================================================================
+37. FULL APPLICATION VIEW
+
+The complete output should be capable of displaying layers.
+
+Example:
+
+APPLICATION
+===========
+main
+|
++-- logic_path
+    |
+    +-- startup
+        |
+        +-- config
+        |
+        +-- debugger
+        |
+        +-- strainer
+        |
+        +-- validation
+        |
+        +-- expansion
+        |   |
+        |   +-- expansion_a [UNASSIGNED]
+        |   +-- expansion_b_database [ACTIVE]
+        |
+        +-- services
+        |   |
+        |   +-- database interface
+        |   |   |
+        |   |   +-- legacy_database [STRAINED]
+        |   |   +-- expansion_b_database [ACTIVE]
+        |   |
+        |   +-- API service
+        |
+        +-- GUI router
+            |
+            +-- gui_primary [DISABLED]
+            +-- gui_reserve_a [ACTIVE]
+            +-- gui_reserve_b [RESERVE]
+            +-- gui_reserve_c [RESERVE]
+
+======================================================================
+38. DISPLAY MODES
+
+Recommended CLI forms:
+
+python logic_path.py
+
+Complete architecture.
+
+python logic_path.py startup
+
+Startup sequence.
+
+python logic_path.py shutdown
+
+Shutdown sequence.
+
+python logic_path.py gui
+
+GUI architecture.
+
+python logic_path.py expansion
+
+Expansion architecture.
+
+python logic_path.py strainer
+
+Quarantined modules.
+
+python logic_path.py config
+
+Architectural configuration.
+
+python logic_path.py MODULE
+
+Detailed component view.
+
+python logic_path.py --forward MODULE
+
+Forward graph.
+
+python logic_path.py --reverse MODULE
+
+Reverse graph.
+
+python logic_path.py --impact MODULE
+
+Change-impact graph.
+
+python logic_path.py --path A B
+
+Find declared architecture path between A and B.
+
+python logic_path.py --validate
+
+Perform architecture validation only.
+
+======================================================================
+39. VERBOSE MODE
+
+Optional:
+
+python logic_path.py --verbose
+
+Adds:
+
+* source file
+* line/registration location
+* entry points
+* contract name
+* config keys
+* direct dependencies
+* indirect dependencies
+* current route
+* replacement history
+* validation state
+
+======================================================================
+40. COMPACT MODE
+
+Optional:
+
+python logic_path.py --compact
+
+Produces only major layers.
+
+Useful when the full system becomes enormous.
+
+======================================================================
+41. EXPORT MODES
+
+The CLI text format remains primary.
+
+Optional exports:
+
+python logic_path.py --json
+
+Produces machine-readable graph data.
+
+python logic_path.py --markdown
+
+Produces documentation-friendly architecture text.
+
+python logic_path.py --dot
+
+Produces Graphviz DOT representation.
+
+Example use:
+
+python logic_path.py --dot > architecture.dot
+
+Then external graph tools can render a visual architecture diagram.
+
+======================================================================
+42. EXPORTS MUST REPRESENT THE SAME GRAPH
+
+Do not maintain separate logic for CLI, JSON, Markdown, and DOT.
+
+One architecture graph should be constructed.
+
+Renderers transform that same graph into:
+
+* text
+* JSON
+* Markdown
+* DOT
+
+This prevents documentation formats from disagreeing.
+
+======================================================================
+43. EXIT CODES
+
+Use meaningful process exit codes.
+
+Conceptually:
+
+0 = success
+1 = generic logic-path failure
+2 = architecture validation failure
+3 = missing component
+4 = invalid routing
+5 = dependency cycle
+6 = contract violation
+
+Exact numbers can be standardized later.
+
+The important principle:
+
+CLI automation should be able to distinguish success from architecture failure.
+
+======================================================================
+44. INTEGRATION WITH DEBUGGER
+
+The debugger and logic-path system should share stable component IDs.
+
+Suppose runtime crashes:
+
+FATAL EXCEPTION
+component=database_service
+file=services/database_service.py
+line=487
+
+The developer can immediately run:
+
+python logic_path.py database_service
+
+or:
+
+python logic_path.py --impact database_service
+
+This creates a direct bridge from runtime failure to architectural context.
+
+======================================================================
+45. INTEGRATION WITH STRAINER
+
+logic_path.py must understand the strainer.
+
+The strainer declaration is authoritative regarding execution exclusion.
+
+If:
+
+legacy_database
+
+is strained:
+
+Logic path should display:
+
+legacy_database
+    STATUS: STRAINED
+    EXECUTION: PROHIBITED
+
+If something still routes execution to it:
+
+FAIL ARCHITECTURE VALIDATION.
+
+That is a contradiction.
+
+======================================================================
+46. INTEGRATION WITH EXPANSION
+
+All expansion slots are registered from day one.
+
+Unused:
+
+expansion_a
+STATUS: UNASSIGNED
+
+Used:
+
+expansion_b_database
+STATUS: ACTIVE
+ROLE: database
+REPLACES: legacy_database
+
+Logic-path inspection must make the transition visible.
+
+======================================================================
+47. INTEGRATION WITH GUI RESERVES
+
+All GUI implementations must be registered.
+
+Example:
+
+GUI_INTERFACE
+|
++-- gui_primary
+|       STATUS: DISABLED
+|
++-- gui_reserve_a
+|       STATUS: ACTIVE
+|
++-- gui_reserve_b
+|       STATUS: RESERVE
+|
++-- gui_reserve_c
+        STATUS: RESERVE
+
+If the active GUI changes in configuration, logic_path.py reflects the change automatically.
+
+======================================================================
+48. NEW MODULE INTEGRATION RULE
+
+A new major module is not considered fully integrated merely because its code works.
+
+It is integrated only when:
+
+[ ] module exists
+
+[ ] module imports safely
+
+[ ] required contract is implemented
+
+[ ] module validation passes
+
+[ ] dependencies are declared
+
+[ ] callers are declared or discoverable
+
+[ ] routing is declared where relevant
+
+[ ] status is known
+
+[ ] logic-path metadata exists
+
+[ ] logic_path.py can display it
+
+[ ] –forward works
+
+[ ] –reverse works
+
+[ ] –impact works where applicable
+
+======================================================================
+49. CHANGE PROCEDURE
+
+Before changing an important module:
+
+Run:
+
+python logic_path.py MODULE
+
+Then:
+
+python logic_path.py --reverse MODULE
+
+Then:
+
+python logic_path.py --impact MODULE
+
+This gives the developer:
+
+* architectural role
+* dependencies
+* dependents
+* routing impact
+* GUI impact
+* database impact
+* startup impact
+* replacement availability
+
+Then make the change.
+
+======================================================================
+50. MODULE REMOVAL PROCEDURE
+
+Before deleting anything:
+
+python logic_path.py --reverse MODULE
+
+If dependents exist, deletion should not proceed blindly.
+
+Possible outcomes:
+
+A. Repair module.
+
+B. Strain module.
+
+C. Replace module through expansion.
+
+D. Change routing.
+
+E. Remove dependents.
+
+F. Deliberately restructure architecture.
+
+The logic-path tool makes the consequences visible first.
+
+======================================================================
+51. GUI REBUILD PROCEDURE
+
+Suppose:
+
+gui_primary
+
+becomes unusable.
+
+Before switching:
+
+python logic_path.py gui
+
+Then configuration changes:
+
+gui_primary -> DISABLED
+gui_reserve_a -> ACTIVE
+
+Then:
+
+python logic_path.py gui
+
+must confirm:
+
+gui_primary [DISABLED]
+gui_reserve_a [ACTIVE]
+
+The system should reject configurations where no required GUI is active or multiple mutually exclusive GUIs are active.
+
+======================================================================
+52. STRAIN-AND-REPLACE PROCEDURE
+
+Suppose:
+
+database_old
+
+is hopeless.
+
+Step 1:
+
+Add it to strainer.
+
+Step 2:
+
+python logic_path.py strainer
+
+Confirm:
+
+database_old [STRAINED]
+
+Step 3:
+
+Assign expansion module:
+
+expansion_b_database
+
+Step 4:
+
+Implement required database contract.
+
+Step 5:
+
+Run:
+
+python logic_path.py expansion
+
+Step 6:
+
+Run:
+
+python logic_path.py --validate
+
+Step 7:
+
+Change routing.
+
+Step 8:
+
+Run:
+
+python logic_path.py database
+
+Expected:
+
+database_old [STRAINED]
+       |
+       X
+expansion_b_database [ACTIVE]
+
+======================================================================
+53. SELF-DOCUMENTING ARCHITECTURE
+
+Traditional architecture documentation becomes stale because somebody has to remember to update a separate document.
+
+logic_path.py should reduce that problem by generating architectural documentation from the same metadata used by validation.
+
+The code and architecture declaration remain linked.
+
+This does not eliminate ordinary human documentation.
+
+It makes structural documentation executable.
+
+======================================================================
+54. ARCHITECTURE SNAPSHOTS
+
+Optional future capability:
+
+python logic_path.py --snapshot
+
+Produces an architecture snapshot.
+
+Later:
+
+python logic_path.py --compare snapshot.json
+
+could display:
+
+ADDED:
+expansion_b_database
+REMOVED:
+old_database_router
+ROUTING CHANGED:
+GUI:
+    gui_primary
+    ->
+    gui_reserve_a
+
+This would be useful during major refactors.
+
+======================================================================
+55. ARCHITECTURE DIFF
+
+Optional future command:
+
+python logic_path.py --diff previous.json
+
+Could report:
+
+ARCHITECTURAL DIFFERENCES
+=========================
++ Added component: search_service
+- Removed component: legacy_search
+~ Changed dependency:
+  account_service
+  old: legacy_search
+  new: search_service
+~ Changed GUI route:
+  old: gui_primary
+  new: gui_reserve_a
+
+======================================================================
+56. SEARCH MODE
+
+Optional:
+
+python logic_path.py --search database
+
+Returns architecture components containing or related to database functionality.
+
+Useful in very large projects.
+
+======================================================================
+57. WHY NO AUTOMATIC REPAIR
+
+Logic-path validation must never say:
+
+“That route was invalid, so I changed it for you.”
+
+That violates the overall architecture philosophy.
+
+The correct behavior is:
+
+INVALID ROUTE
+FAIL
+EXPLAIN
+TERMINATE
+
+The developer makes the decision.
+
+======================================================================
+58. WHY NO SILENT OMISSION
+
+Suppose metadata declares:
+
+report_service
+
+but the module is missing.
+
+Bad behavior:
+
+Simply omit report_service from output.
+
+Then the architecture map looks healthy while being false.
+
+Correct behavior:
+
+REPORT_SERVICE DECLARED BUT MISSING
+ARCHITECTURE INVALID
+PROCESS TERMINATED
+
+======================================================================
+59. LOGIC-PATH BOOTSTRAP FAILURE
+
+Because logic-path is first-hop infrastructure, its own failure must be extremely obvious.
+
+Example:
+
+============================================================
+LOGIC_PATH BOOTSTRAP FAILURE
+============================================================
+The application architecture could not be initialized.
+No normal application startup will occur.
+Full traceback follows:
+...
+
+This prevents the system from running when its architectural definition is known to be invalid.
+
+======================================================================
+60. PERFORMANCE RULE
+
+Logic-path startup should be lightweight.
+
+Do not build enormous recursive graphs repeatedly during ordinary application execution unless requested.
+
+Recommended behavior:
+
+NORMAL MODE:
+
+* initialize registry
+* validate essential root structure
+* make graph data available
+* continue
+
+MANUAL CLI MODE:
+
+* perform full graph construction
+* full validation
+* detailed rendering
+
+This preserves architectural introspection without unnecessarily slowing normal operation.
+
+======================================================================
+61. CACHE RULE
+
+If graph construction eventually becomes expensive, caching may be used.
+
+However:
+
+CACHE MAY IMPROVE SPEED.
+
+CACHE MUST NEVER CONCEAL STALE ARCHITECTURE.
+
+Any cached graph must be invalidated when relevant architecture/configuration changes.
+
+If uncertain:
+
+rebuild.
+
+======================================================================
+62. TESTING REQUIREMENTS
+
+logic_path.py requires its own serious tests.
+
+Test:
+
+valid architecture.
+
+Expected:
+
+PASS.
+
+Test:
+
+missing module.
+
+Expected:
+
+FAIL.
+
+Test:
+
+missing entry point.
+
+Expected:
+
+FAIL.
+
+Test:
+
+unknown dependency.
+
+Expected:
+
+FAIL.
+
+Test:
+
+cycle.
+
+Expected:
+
+FAIL unless explicitly allowed.
+
+Test:
+
+strained module selected as active.
+
+Expected:
+
+FAIL.
+
+Test:
+
+two active mutually exclusive GUIs.
+
+Expected:
+
+FAIL.
+
+Test:
+
+no active required GUI.
+
+Expected:
+
+FAIL.
+
+Test:
+
+valid expansion replacement.
+
+Expected:
+
+PASS.
+
+Test:
+
+replacement target missing.
+
+Expected:
+
+FAIL.
+
+Test:
+
+reverse dependency traversal.
+
+Expected:
+
+correct tree.
+
+Test:
+
+forward dependency traversal.
+
+Expected:
+
+correct tree.
+
+Test:
+
+path between modules.
+
+Expected:
+
+correct path.
+
+Test:
+
+no path.
+
+Expected:
+
+explicit no-path response.
+
+Test:
+
+direct CLI mode does not start database.
+
+Expected:
+
+PASS.
+
+Test:
+
+direct CLI mode does not start GUI.
+
+Expected:
+
+PASS.
+
+Test:
+
+secret configuration values.
+
+Expected:
+
+redacted/not displayed.
+
+======================================================================
+63. ACCEPTANCE TEST: FIRST-HOP GUARANTEE
+
+There should be an explicit test proving that normal startup enters logic-path before normal application initialization.
+
+Expected order:
+
+main
+logic_path
+config
+debugger
+strainer
+validation
+services
+GUI
+
+If services initialize before logic-path bootstrap:
+
+FAIL.
+
+======================================================================
+64. ACCEPTANCE TEST: SIDE-EFFECT-FREE INSPECTION
+
+Running:
+
+python logic_path.py
+
+must not:
+
+* launch GUI
+* connect to production database
+* start API server
+* spawn ordinary workers
+* start normal scheduler
+* send messages
+
+This is mandatory.
+
+======================================================================
+65. ACCEPTANCE TEST: SELF-CONSISTENCY
+
+The architecture must be internally consistent.
+
+If:
+
+A says it calls B
+
+and architectural rules require reciprocal declaration:
+
+B should acknowledge A as a caller.
+
+If these disagree:
+
+FAIL or produce a clearly defined consistency error.
+
+The exact reciprocal rule can be configured, but contradictions must not be silently accepted.
+
+======================================================================
+66. HUMAN READABILITY
+
+Output is primarily for a human developer.
+
+Therefore prioritize:
+
+* indentation
+* tree structures
+* explicit statuses
+* clear headings
+* stable names
+* obvious failure markers
+* minimal ambiguity
+
+Do not produce giant unreadable raw dictionaries by default.
+
+======================================================================
+67. TERMINAL EMPHASIS
+
+The implementation may use terminal formatting for readability:
+
+ACTIVE
+FAILED
+STRAINED
+RESERVE
+
+can receive visual emphasis.
+
+However, the information must remain understandable when:
+
+* ANSI color is unavailable
+* output is redirected to a file
+* terminal formatting is disabled
+
+Meaning must not depend solely on color.
+
+======================================================================
+68. MACHINE READABILITY
+
+When using:
+
+--json
+
+the output should contain stable fields suitable for:
+
+* tooling
+* future GUI visualization
+* documentation generation
+* architecture diffing
+* testing
+* CI validation
+
+======================================================================
+69. CI / AUTOMATED VALIDATION
+
+Eventually, project validation should be able to run:
+
+python logic_path.py --validate
+
+during automated checks.
+
+If architecture is invalid:
+
+nonzero exit.
+
+This prevents broken architectural wiring from being merged unnoticed.
+
+======================================================================
+70. DEVELOPMENT RULE
+
+Whenever architecture changes:
+
+UPDATE THE ARCHITECTURE DECLARATION AT THE SAME TIME.
+
+Do not postpone logic-path integration until later.
+
+A feature is not architecturally complete until the map understands it.
+
+======================================================================
+71. THE LOGIC PATH IN THE MASTER APPLICATION SKELETON
+
+Conceptually:
+
+project/
+|
+|-- main.py
+|
+|-- logic_path.py
+|
+|-- config/
+|
+|-- debugger/
+|
+|-- strainer/
+|
+|-- expansion/
+|
+|-- core/
+|
+|-- services/
+|
+|-- gui/
+|
+`-- tests/
+
+logic_path.py remains clearly visible as first-class infrastructure.
+
+======================================================================
+72. NORMAL MAIN.PY RESPONSIBILITY
+
+main.py should remain tiny.
+
+Conceptually:
+
+import logic_path
+def main():
+    logic_path.bootstrap()
+    start_application()
+if __name__ == "__main__":
+    main()
+
+Exact implementation may differ.
+
+The principle is:
+
+MAIN IS THE DOOR.
+
+LOGIC_PATH IS THE FIRST ROOM.
+
+======================================================================
+73. LOGIC_PATH’S OWN INTERNAL STRUCTURE
+
+Even if exposed as one standalone module, internally it may contain clearly separated responsibilities.
+
+Conceptually:
+
+LogicPathRegistry
+LogicPathValidator
+LogicPathGraph
+LogicPathRenderer
+LogicPathCLI
+
+Do not write one 5,000-line function.
+
+Standalone does not mean monolithic.
+
+======================================================================
+74. GRAPH ENGINE RESPONSIBILITIES
+
+The graph portion should support:
+
+* node creation
+* edge creation
+* dependency edges
+* control-flow edges
+* replacement edges
+* routing edges
+* forward traversal
+* reverse traversal
+* path search
+* cycle detection
+* orphan detection
+* impact traversal
+
+======================================================================
+75. NODE MODEL
+
+A graph node should conceptually contain:
+
+id
+display_name
+module_path
+role
+status
+contract
+entry_points
+config_keys
+strained
+replacement
+expansion_slot
+metadata
+
+======================================================================
+76. EDGE MODEL
+
+Edges should have types.
+
+Examples:
+
+DEPENDS_ON
+CALLS
+INITIALIZES
+ROUTES_TO
+REPLACES
+CONFIGURES
+VALIDATES
+SHUTS_DOWN
+BLOCKS
+
+That allows the graph to answer better questions than a generic “connected to.”
+
+======================================================================
+77. EXAMPLE RICH GRAPH
+
+main
+  |
+  | INITIALIZES
+  v
+logic_path
+  |
+  | INITIALIZES
+  v
+startup
+  |
+  | INITIALIZES
+  v
+service_manager
+  |
+  | ROUTES_TO
+  v
+database_interface
+  |
+  | ROUTES_TO
+  +--------------------------+
+  |                          |
+  v                          v
+legacy_database         expansion_b_database
+[STRAINED]              [ACTIVE]
+  ^                          |
+  |                          |
+  +------- REPLACES ---------+
+
+======================================================================
+78. ARCHITECTURAL QUERIES
+
+The internal design should eventually make queries such as these straightforward:
+
+get_component("database_service")
+get_dependencies("database_service")
+get_dependents("database_service")
+get_path("main", "database_service")
+get_replacements("legacy_database")
+get_active_gui()
+get_strained_modules()
+get_expansion_assignments()
+get_startup_path()
+get_shutdown_path()
+calculate_impact("database_service")
+
+======================================================================
+79. ERROR CLASSES
+
+Define clear error categories.
+
+Conceptually:
+
+LogicPathError
+ArchitectureValidationError
+MissingComponentError
+ContractViolationError
+DependencyCycleError
+RoutingConflictError
+ReplacementError
+StrainerConflictError
+MetadataError
+
+Specific errors improve tracebacks and debugging.
+
+======================================================================
+80. LOGGING
+
+logic_path.py may integrate with the application’s logging infrastructure after it becomes available.
+
+However, because logic-path is first-hop infrastructure, it must not depend entirely on the normal logger being operational.
+
+If logger initialization itself is broken, logic-path errors still need to appear in the terminal.
+
+Therefore logic-path should always retain a direct terminal failure path.
+
+======================================================================
+81. BOOTSTRAP PARADOX RULE
+
+Because logic_path.py runs before much of the application, avoid making it depend heavily on components that themselves depend on logic-path.
+
+Bad cycle:
+
+logic_path
+  ->
+debugger
+  ->
+config
+  ->
+logic_path
+
+The bootstrap dependency set should remain very small.
+
+Ideally logic-path’s earliest startup requirements are mostly:
+
+* Python standard library
+* architecture metadata
+* inspection-safe configuration reader
+
+Everything else comes later.
+
+======================================================================
+82. MINIMUM BOOTSTRAP DEPENDENCIES
+
+Preferred:
+
+pathlib
+importlib
+dataclasses
+enum
+collections
+argparse
+json
+traceback
+typing
+
+plus small project-specific architecture metadata components.
+
+Keep the bootstrap surface simple.
+
+======================================================================
+83. CONFIGURATION SEPARATION
+
+If full application configuration cannot safely load before certain systems initialize, maintain a distinction between:
+
+ARCHITECTURAL CONFIGURATION
+
+and:
+
+RUNTIME CONFIGURATION
+
+Logic-path needs only enough configuration to understand architecture.
+
+Example:
+
+Architectural config:
+
+active_gui
+strained_modules
+active_database_provider
+expansion_assignments
+
+Runtime config:
+
+API timeout
+UI dimensions
+user preferences
+database pool parameters
+
+Do not force logic-path to initialize unrelated runtime behavior merely to determine architecture.
+
+======================================================================
+84. ARCHITECTURE MUST NOT LIE
+
+The most important philosophical rule:
+
+THE MAP MUST DESCRIBE REALITY.
+
+If reality and declaration differ:
+
+THE DECLARATION DOES NOT WIN.
+
+THE PROGRAM FAILS.
+
+For example:
+
+Metadata:
+
+gui_reserve_a exposes start()
+
+Reality:
+
+start() does not exist
+
+Result:
+
+FAIL.
+
+Never print a comforting but fictional diagram.
+
+======================================================================
+85. LOGIC-PATH IS NOT A FALLBACK SYSTEM
+
+It does not:
+
+* route around errors
+* activate reserves
+* unstrain modules
+* choose replacements
+* patch imports
+* rewrite configuration
+
+Those are explicit developer decisions.
+
+Logic-path reports the state.
+
+It does not secretly change the state.
+
+======================================================================
+86. LOGIC-PATH IS NOT THE DEBUGGER
+
+Debugger:
+
+"database_service raised ConnectionError at line 487."
+
+Logic-path:
+
+"database_service is initialized by service_manager, used by account_service,
+ report_service and history_service, and has expansion_b_database available
+ as a replacement implementation."
+
+Used together they dramatically reduce debugging time.
+
+======================================================================
+87. LOGIC-PATH IS NOT DOCUMENTATION-ONLY
+
+A README architecture diagram can become wrong.
+
+Logic-path validation must be executable.
+
+It is documentation backed by enforceable structure.
+
+======================================================================
+88. LOGIC-PATH IS NOT IMPORT MAGIC
+
+Do not create a system where everything depends on hidden metaprogramming nobody understands.
+
+The output should be sophisticated.
+
+The implementation should remain understandable.
+
+Prefer explicit registration and simple graph logic over clever magic.
+
+======================================================================
+89. FIRST IMPLEMENTATION SCOPE
+
+Version 1 should implement:
+
+[ ] standalone logic_path.py
+
+[ ] first-hop bootstrap
+
+[ ] architecture registry
+
+[ ] component metadata
+
+[ ] dependency graph
+
+[ ] control graph
+
+[ ] routing graph
+
+[ ] complete CLI tree
+
+[ ] targeted module lookup
+
+[ ] forward dependencies
+
+[ ] reverse dependencies
+
+[ ] path-between query
+
+[ ] impact query
+
+[ ] GUI status
+
+[ ] expansion status
+
+[ ] strainer status
+
+[ ] architecture validation
+
+[ ] cycle detection
+
+[ ] orphan detection
+
+[ ] full traceback on fatal error
+
+[ ] JSON export
+
+Everything else can be added afterward without changing the core model.
+
+======================================================================
+90. SECONDARY IMPLEMENTATION SCOPE
+
+Version 2 may add:
+
+[ ] Markdown export
+
+[ ] DOT export
+
+[ ] architecture snapshots
+
+[ ] architecture diffs
+
+[ ] search
+
+[ ] richer impact analysis
+
+[ ] historical replacement chains
+
+[ ] CI integration helpers
+
+[ ] interactive terminal navigation
+
+======================================================================
+91. DEFINITION OF DONE
+
+logic_path.py is considered successfully implemented when all of the following are true:
+
+1. It is entered before normal application startup.
+2. It remains standalone.
+3. Running it directly does not start normal business execution.
+4. It can print the complete application architecture.
+5. It can identify any major registered module.
+6. It can show what that module depends on.
+7. It can show what depends on that module.
+8. It can find paths between components.
+9. It knows GUI routing.
+10. It knows expansion assignments.
+11. It knows strainer state.
+12. It understands replacement relationships.
+13. It detects contradictory architecture.
+14. It detects missing components.
+15. It validates required contracts.
+16. It detects dependency cycles.
+17. It detects unexplained orphan components.
+18. It never silently omits architecture failures.
+19. It never silently repairs architecture.
+20. Fatal validation failures produce complete tracebacks.
+21. It does not expose secrets.
+22. It can export machine-readable graph data.
+23. A developer can use it before modifying a module to understand the likely blast radius.
+24. The application can effectively explain how it is built.
+
+======================================================================
+92. THE REQUIRED MENTAL MODEL
+
+Think of the program as a machine.
+
+Every major component is a part.
+
+Every dependency is a connection.
+
+Every call path is a route.
+
+Every configuration selection is a switch.
+
+Every expansion slot is an empty but wired socket.
+
+Every GUI reserve is a second pre-wired control panel.
+
+Every strained module is a disconnected component intentionally isolated from the machine.
+
+Every replacement relationship explains what occupies the old component’s function.
+
+logic_path.py is the wiring diagram.
+
+======================================================================
+93. THE WHOLE SYSTEM IN ONE DIAGRAM
+
+                     PYTHON
+                       |
+                       v
+                     MAIN
+                       |
+                       v
+                +--------------+
+                |  LOGIC PATH  |
+                +--------------+
+                       |
+         +-------------+-------------+
+         |                           |
+         v                           v
+   MANUAL CLI MODE             NORMAL BOOT MODE
+         |                           |
+         v                           v
+  BUILD / VALIDATE MAP             CONFIG
+         |                           |
+         v                           v
+     PRINT MAP                   DEBUGGER
+         |                           |
+         v                           v
+        EXIT                      STRAINER
+                                     |
+                                     v
+                                 VALIDATION
+                                     |
+                                     v
+                                 EXPANSION
+                                     |
+                                     v
+                                  SERVICES
+                                     |
+                                     v
+                                 GUI ROUTER
+                                     |
+                  +------------------+------------------+
+                  |                  |                  |
+                  v                  v                  v
+             GUI PRIMARY       GUI RESERVE A      GUI RESERVE B
+              DISABLED             ACTIVE             RESERVE
+                                     |
+                                     v
+                                APPLICATION
+
+======================================================================
+94. SHORT OPERATIONAL RULES
+
+RULE 1:
+The application enters logic-path first.
+
+RULE 2:
+Logic-path observes architecture; it does not perform business work.
+
+RULE 3:
+Architecture metadata is explicit.
+
+RULE 4:
+Imports alone are not treated as the complete architecture.
+
+RULE 5:
+Inspection must be side-effect safe.
+
+RULE 6:
+Every major component has a stable ID.
+
+RULE 7:
+Every major component declares what it needs and where it fits.
+
+RULE 8:
+Routing state must be visible.
+
+RULE 9:
+Strained modules remain visible but blocked.
+
+RULE 10:
+Expansion assignments remain visible.
+
+RULE 11:
+GUI reserves remain visible.
+
+RULE 12:
+Replacement relationships remain visible.
+
+RULE 13:
+Contradictory architecture fails.
+
+RULE 14:
+Missing architecture fails.
+
+RULE 15:
+No silent omissions.
+
+RULE 16:
+No silent repair.
+
+RULE 17:
+Full traceback on fatal architecture failure.
+
+RULE 18:
+Direct CLI inspection must not launch the normal application.
+
+RULE 19:
+The graph must represent actual reality.
+
+RULE 20:
+Every architectural change updates logic-path at the same time.
+
+======================================================================
+95. THE ONE-SENTENCE REQUIREMENT
+
+At any point in the lifetime of the project, a developer should be able to enter:
+
+python logic_path.py
+
+and have the application accurately explain how the entire goddamn machine is connected.
+
+======================================================================
+96. FINAL PHILOSOPHY
+
+Software becomes difficult to maintain when its actual architecture exists only implicitly inside thousands of lines of code.
+
+logic_path.py makes architecture explicit.
+
+The program knows:
+
+what exists,
+what starts,
+what depends on what,
+what calls what,
+what is active,
+what is disabled,
+what is strained,
+what is reserve,
+what replaced what,
+what expansion slots remain,
+and what changing a component is likely to affect.
+
+The debugger exposes execution failure.
+
+The strainer provides quarantine.
+
+Expansion provides room for unforeseen functionality.
+
+GUI reserves provide clean replacement paths.
+
+Fail-fast prevents corrupted execution from limping forward.
+
+logic_path.py ties the architectural understanding together by giving the developer a continuously valid wiring diagram of the actual application.
+
+THE SOFTWARE SHOULD NEVER BE A BLACK BOX TO THE PERSON WHO BUILT IT.
+
+THE APPLICATION SHOULD BE ABLE TO EXPLAIN ITSELF.

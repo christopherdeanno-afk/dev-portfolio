@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block body %}<h1>Update Packet Intake</h1><form method="post"><textarea name="packet" rows="25" placeholder="# UPDATE PACKET
+
+Project:
+Date/time:
+Worker/tool:
+
+## What Changed
+
+## Files/Folders Touched
+
+## Next Safe Action
+"></textarea><button>Process Update Packet</button></form>{% if result %}<h2>Result: {{result.status}}</h2><pre>{{result.model_dump_json(indent=2)}}</pre>{% endif %}{% endblock %}

@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import AdPlaceholder from '../components/AdPlaceholder.astro';
+import GooglePlayButton from '../components/GooglePlayButton.astro';
+import ContactBlock from '../components/ContactBlock.astro';
+import BlogPreview from '../components/BlogPreview.astro';
+import HelpInfoBlock from '../components/HelpInfoBlock.astro';
+import LaunchReadiness from '../components/LaunchReadiness.astro';
+import StubStatusPanel from '../components/StubStatusPanel.astro';
+import { loadSiteConfig } from '../lib/config';
+
+const config = loadSiteConfig();
+---
+<BaseLayout title="Home" description={config.site.description}>
+  <AdPlaceholder label={config.ads.topBlockOneLabel} position="top-1" />
+  <AdPlaceholder label={config.ads.topBlockTwoLabel} position="top-2" />
+
+  <Hero config={config} />
+
+  <section class="card" id="app">
+    <h2>{config.app.title}</h2>
+    <p>{config.app.body}</p>
+    <ul>
+      {config.app.bullets.map((item: string) => <li>{item}</li>)}
+    </ul>
+    <div id="google-play">
+      <GooglePlayButton url={config.links.googlePlay} />
+    </div>
+  </section>
+
+  <section class="card" id="about">
+    <h2>{config.about.title}</h2>
+    <p>{config.about.body}</p>
+  </section>
+
+  <LaunchReadiness config={config} />
+
+  <AdPlaceholder label={config.ads.midPageLabel} position="midpage" />
+
+  <HelpInfoBlock config={config} />
+  <BlogPreview />
+  <StubStatusPanel />
+  <ContactBlock config={config} />
+</BaseLayout>

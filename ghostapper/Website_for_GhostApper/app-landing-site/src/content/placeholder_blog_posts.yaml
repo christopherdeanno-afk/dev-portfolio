@@ -1,0 +1,9 @@
+posts:
+  - slug: "launch-prep"
+    title: "Launch Prep Placeholder"
+    status: "STUB_ONLY"
+    excerpt: "This sample content proves the project has a future blog/news content path, but public publishing is not enabled yet."
+  - slug: "support-links"
+    title: "Support Links Placeholder"
+    status: "STUB_ONLY"
+    excerpt: "Privacy, terms, support, and contact routes are live so the Android app has public support pages ready for review."

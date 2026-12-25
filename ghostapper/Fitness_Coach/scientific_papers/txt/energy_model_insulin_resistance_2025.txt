@@ -1,0 +1,14 @@
+SOURCE_KEY: energy_model_insulin_resistance_2025
+            STRATEGY: doi_frontiers
+            DOI: 10.3389/fnut.2025.1532961
+            TITLE: The energy model of insulin resistance: A unifying theory linking seed oils to metabolic disease and cancer
+            JOURNAL: Frontiers in Nutrition
+
+            TITLE: Frontiers | The energy model of insulin resistance: A unifying theory linking seed oils to metabolic disease and cancer
+Published in
+Frontiers in Nutrition
+Nutrition and Metabolism
+5.1
+impact factor
+7.9
+citescore

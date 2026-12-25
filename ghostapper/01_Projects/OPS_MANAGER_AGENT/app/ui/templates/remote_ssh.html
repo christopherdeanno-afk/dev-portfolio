@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block body %}
+<h2>Remote SSH Read-Only Command</h2>
+<p>Target must be recorded in memory/REMOTE_ACCESS_INDEX.md. All output gets a transcript. State-changing commands require exact approval.</p>
+<form method="post">
+<label>Target, for example user@host or ssh alias</label><input name="target" required>
+<label>Command</label><input name="command" value="pwd" required>
+<label>Approval ID, only needed for non-read-only commands</label><input name="approval_id">
+<button>Run remote command</button>
+</form>
+{% if result %}<h3>Result</h3><pre>{{ result.model_dump_json(indent=2) }}</pre>{% endif %}
+{% endblock %}

@@ -1,0 +1,135 @@
+site:
+  name: "AI Chat Buddy"
+  tagline: "A practical AI helper for everyday support."
+  description: "A Google Play-ready pre-launch landing website for an AI assistant app, built as a source-code-first Astro project for RunPod hosting."
+  ownerName: "App Owner"
+  contactEmail: "your.current.gmail.address@gmail.com"
+  supportEmail: "your.current.gmail.address@gmail.com"
+  siteUrl: "https://example.com"
+
+hero:
+  eyebrow: "Coming soon on Google Play"
+  title: "A clean public home for your AI assistant app."
+  subtitle: "This landing site is ready for pre-launch support links, privacy and terms pages, contractor review, and RunPod-based static hosting."
+  primaryButtonText: "Google Play Coming Soon"
+  primaryButtonUrl: "#google-play"
+  secondaryButtonText: "Contact Support"
+  secondaryButtonUrl: "mailto:your.current.gmail.address@gmail.com"
+
+app:
+  title: "About the App"
+  body: "AI Chat Buddy is planned as a simple, approachable AI chat app with clear support paths, privacy/terms pages, and future room for accounts, ads, email integration, status reporting, and launch news."
+  bullets:
+    - "Google Play support-link pages are present: privacy, terms, support, and contact."
+    - "The public website is static, simple, and suitable for Dockerized RunPod deployment."
+    - "Future routes are real files that render safely but stay disabled from navigation until implemented."
+    - "Contact and support use the configured Gmail address for now."
+    - "Email connector, ads provider, dashboards, and status automation are honest STUB_ONLY or NOT_IMPLEMENTED modules."
+
+about:
+  title: "About the Creator"
+  body: "This section is intentionally configurable in src/content/site.yaml so the owner or contractor can replace it with final public copy without digging through page components."
+
+help:
+  title: "User Information"
+  body: "This pre-launch website gives users and Google Play reviewers a stable place to find support, contact details, privacy information, and terms while the app is being prepared."
+  items:
+    - "Use /support or /contact for the current Gmail support path."
+    - "Use /privacy and /terms as draft legal pages that must be reviewed before public launch."
+    - "Do not claim domain email, app accounts, dashboards, or ad networks are live until the stub status is changed and tests are added."
+
+launch:
+  title: "Launch Readiness Snapshot"
+  body: "This section gives a contractor a plain-English view of what exists today and what must not be overstated."
+  items:
+    - label: "Website runtime"
+      value: "Astro static site, built into dist/ and served by nginx in Docker."
+    - label: "Hosting target"
+      value: "Existing always-on RunPod pod; no Vercel, Netlify, Cloudflare, hosted CMS, hosted database, or GitHub requirement."
+    - label: "Google Play support links"
+      value: "Privacy, terms, support, and contact routes exist and build successfully."
+    - label: "Current support email"
+      value: "Configured Gmail address in src/content/site.yaml and .env.example."
+    - label: "Future services"
+      value: "Present as documented stubs only until real provider work is done."
+
+support:
+  responseNote: "For MVP/pre-launch, the fastest reliable support path is email. The site does not store messages yet."
+  contactInstructions:
+    - "Email the configured Gmail support address."
+    - "Include the app name, device model, Android version, and a short description of the issue."
+    - "Do not enter private secrets, passwords, or payment information into the disabled contact form stub."
+
+ads:
+  status: "STUB_ONLY"
+  topBlockOneLabel: "Top Owner Ad Slot Placeholder"
+  topBlockTwoLabel: "Top Secondary Ad Slot Placeholder"
+  midPageLabel: "Google/Android Ad Slot Placeholder"
+  disclosure: "Advertising placements are reserved but no ad provider script is configured or loaded in this version."
+
+links:
+  googlePlay: "NOT_CONFIGURED"
+  privacy: "/privacy"
+  terms: "/terms"
+  support: "/support"
+  contact: "/contact"
+
+navigation:
+  - label: "Home"
+    href: "/"
+    enabled: true
+  - label: "Support"
+    href: "/support"
+    enabled: true
+  - label: "Contact"
+    href: "/contact"
+    enabled: true
+  - label: "Privacy"
+    href: "/privacy"
+    enabled: true
+  - label: "Terms"
+    href: "/terms"
+    enabled: true
+  - label: "FAQ"
+    href: "/faq"
+    enabled: false
+  - label: "Status"
+    href: "/status"
+    enabled: false
+  - label: "Blog"
+    href: "/blog"
+    enabled: false
+
+futurePages:
+  blog:
+    enabled: false
+    route: "/blog"
+    title: "Blog"
+  news:
+    enabled: false
+    route: "/news"
+    title: "News"
+  faq:
+    enabled: false
+    route: "/faq"
+    title: "FAQ"
+  status:
+    enabled: false
+    route: "/status"
+    title: "System Status"
+  account:
+    enabled: false
+    route: "/account"
+    title: "Account"
+  dashboard:
+    enabled: false
+    route: "/dashboard"
+    title: "Dashboard"
+  admin:
+    enabled: false
+    route: "/admin"
+    title: "Admin"
+  emailSettings:
+    enabled: false
+    route: "/email-settings"
+    title: "Email Settings"

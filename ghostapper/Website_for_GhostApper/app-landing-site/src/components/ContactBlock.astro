@@ -1,0 +1,11 @@
+---
+import { getMailto } from '../lib/config';
+const { config } = Astro.props;
+const email = config.site.contactEmail;
+---
+<section class="card">
+  <h2>Contact & Support</h2>
+  <p>For this release, contact and support use the configured Gmail address. Domain email and the email connector are deliberately marked STUB_ONLY until a provider is selected and tested.</p>
+  <p><strong>Current contact:</strong> <a href={getMailto(email, `${config.site.name} Contact`)}>{email}</a></p>
+  <a class="button primary" href={getMailto(email, `${config.site.name} Contact`)}>Email Support</a>
+</section>

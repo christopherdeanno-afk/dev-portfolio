@@ -1,0 +1,22 @@
+---
+import YAML from 'yaml';
+import fs from 'node:fs';
+import path from 'node:path';
+const postsPath = path.join(process.cwd(), 'src', 'content', 'placeholder_blog_posts.yaml');
+const data = YAML.parse(fs.readFileSync(postsPath, 'utf8')) as { posts?: Array<{ slug: string; title: string; status: string; excerpt: string }> };
+const posts = data.posts ?? [];
+---
+<section class="card">
+  <h2>Blog / News Reserved Area</h2>
+  <p>Blog publishing is scaffolded but disabled from navigation. The content loader exists so a contractor has a clear starting point.</p>
+  <div class="stub-grid">
+    {posts.map((post) => (
+      <article class="stub-card">
+        <strong>{post.title}</strong>
+        <span>{post.status}</span>
+        <small>{post.excerpt}</small>
+      </article>
+    ))}
+  </div>
+  <p class="muted">See <code>docs/BLOG_EXPANSION_STUB.md</code> before enabling public blog links.</p>
+</section>

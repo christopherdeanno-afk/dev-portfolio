@@ -1,0 +1,135 @@
+{
+  "$defs": {
+    "module": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "pattern": "^THEN ",
+          "type": "string"
+        },
+        "affected_capabilities": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "condition": {
+          "pattern": "^IF ",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "domain": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "evidence_refs": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "module_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "policy_key": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "value": {}
+      },
+      "required": [
+        "module_id",
+        "domain",
+        "policy_key",
+        "value",
+        "condition",
+        "action",
+        "affected_capabilities",
+        "evidence_refs",
+        "confidence"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:adaptive-interface-synthesis:composite-rule-bundle:pass05",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "generation": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "modules": {
+      "items": {
+        "$ref": "#/$defs/module"
+      },
+      "minItems": 10,
+      "type": "array"
+    },
+    "mutation_family": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "mutation_history": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "parent_rule_ids": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "policy": {
+      "required": [
+        "optional_flag_policy",
+        "boolean_policy",
+        "choice_policy",
+        "fixed_nargs_policy",
+        "mutex_policy",
+        "ordering_policy",
+        "append_policy",
+        "path_policy",
+        "invalid_probe_guard",
+        "metamorphic_guard",
+        "promotion_guard",
+        "scope_guard"
+      ],
+      "type": "object"
+    },
+    "rule_id": {
+      "pattern": "^B[0-4]-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "support_boundary": {
+      "const": "trusted_static_single_file_python_argparse_pass05"
+    }
+  },
+  "required": [
+    "rule_id",
+    "parent_rule_ids",
+    "generation",
+    "mutation_family",
+    "modules",
+    "policy",
+    "support_boundary",
+    "mutation_history",
+    "status"
+  ],
+  "title": "PASS 05 Compositional If/Then Rule Bundle",
+  "type": "object"
+}

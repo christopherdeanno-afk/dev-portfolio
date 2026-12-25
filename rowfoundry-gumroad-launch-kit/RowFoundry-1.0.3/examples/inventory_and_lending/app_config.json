@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "_status": "WORKING_RELATIONSHIP_EXAMPLE_WITH_REAL_SQLITE_FOREIGN_KEYS",
+  "application": {
+    "name": "Inventory and Lending",
+    "package": "inventory_and_lending",
+    "description": "Working inventory, borrower, and loan example with enforced relationships.",
+    "theme": "blue_business"
+  },
+  "entities": [
+    {
+      "name": "item",
+      "label": "Item",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "serial_number",
+          "type": "text",
+          "unique": true
+        },
+        {
+          "name": "status",
+          "type": "choice",
+          "options": [
+            "available",
+            "checked_out",
+            "maintenance"
+          ],
+          "default": "available"
+        }
+      ]
+    },
+    {
+      "name": "borrower",
+      "label": "Borrower",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "unique": true
+        }
+      ]
+    },
+    {
+      "name": "loan",
+      "label": "Loan",
+      "fields": [
+        {
+          "name": "item_id",
+          "label": "Item",
+          "type": "relationship",
+          "required": true,
+          "relationship": {
+            "target_entity": "item",
+            "target_field": "_id",
+            "display_field": "name",
+            "on_delete": "restrict"
+          }
+        },
+        {
+          "name": "borrower_id",
+          "label": "Borrower",
+          "type": "relationship",
+          "required": true,
+          "relationship": {
+            "target_entity": "borrower",
+            "target_field": "_id",
+            "display_field": "name",
+            "on_delete": "restrict"
+          }
+        },
+        {
+          "name": "checked_out_at",
+          "type": "datetime",
+          "required": true,
+          "default": "$now"
+        },
+        {
+          "name": "due_date",
+          "type": "date"
+        },
+        {
+          "name": "returned_at",
+          "type": "datetime"
+        },
+        {
+          "name": "notes",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true,
+    "relationships": true,
+    "transactions": true,
+    "reports": false
+  }
+}

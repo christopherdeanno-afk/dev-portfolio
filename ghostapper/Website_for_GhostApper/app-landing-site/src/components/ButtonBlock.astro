@@ -1,0 +1,7 @@
+---
+const { primaryText, primaryUrl, secondaryText, secondaryUrl } = Astro.props;
+---
+<div class="button-row">
+  <a class="button primary" href={primaryUrl}>{primaryText}</a>
+  <a class="button secondary" href={secondaryUrl}>{secondaryText}</a>
+</div>

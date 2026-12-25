@@ -1,0 +1,872 @@
+food_id,canonical_name,category,subcategory,prep_state,brand,is_branded,default_portion_id
+1,"Beef, ground, 73/27, raw",Beef Products,Ground,raw,,0,100
+2,"Beef, ground, 73/27, pan-browned",Beef Products,Ground,pan-browned,,0,200
+3,"Beef, ground, 80/20, raw",Beef Products,Ground,raw,,0,300
+4,"Beef, ground, 80/20, pan-browned",Beef Products,Ground,pan-browned,,0,400
+5,"Beef, ground, 85/15, raw",Beef Products,Ground,raw,,0,500
+6,"Beef, ground, 85/15, pan-browned",Beef Products,Ground,pan-browned,,0,600
+7,"Beef, ground, 90/10, raw",Beef Products,Ground,raw,,0,700
+8,"Beef, ground, 90/10, pan-browned",Beef Products,Ground,pan-browned,,0,800
+9,"Beef, ground, 93/7, raw",Beef Products,Ground,raw,,0,900
+10,"Beef, ground, 93/7, pan-browned",Beef Products,Ground,pan-browned,,0,1000
+11,"Beef, ribeye, lean and fat, 1/8 inch trim, raw",Beef Products,Steaks,raw,,0,1100
+12,"Beef, ribeye, lean only, raw",Beef Products,Steaks,raw,,0,1200
+13,"Beef, ribeye, lean and fat, 1/8 inch trim, grilled",Beef Products,Steaks,grilled,,0,1300
+14,"Beef, ribeye, lean only, grilled",Beef Products,Steaks,grilled,,0,1400
+15,"Beef, sirloin, lean and fat, 1/8 inch trim, raw",Beef Products,Steaks,raw,,0,1500
+16,"Beef, sirloin, lean only, raw",Beef Products,Steaks,raw,,0,1600
+17,"Beef, sirloin, lean and fat, 1/8 inch trim, grilled",Beef Products,Steaks,grilled,,0,1700
+18,"Beef, sirloin, lean only, grilled",Beef Products,Steaks,grilled,,0,1800
+19,"Beef, top loin (strip steak), lean and fat, 1/8 inch trim, raw",Beef Products,Steaks,raw,,0,1900
+20,"Beef, top loin (strip steak), lean only, raw",Beef Products,Steaks,raw,,0,2000
+21,"Beef, top loin (strip steak), lean and fat, 1/8 inch trim, grilled",Beef Products,Steaks,grilled,,0,2100
+22,"Beef, top loin (strip steak), lean only, grilled",Beef Products,Steaks,grilled,,0,2200
+23,"Beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim, raw",Beef Products,Steaks,raw,,0,2300
+24,"Beef, tenderloin (filet mignon), lean only, raw",Beef Products,Steaks,raw,,0,2400
+25,"Beef, tenderloin (filet mignon), lean and fat, 1/8 inch trim, grilled",Beef Products,Steaks,grilled,,0,2500
+26,"Beef, tenderloin (filet mignon), lean only, grilled",Beef Products,Steaks,grilled,,0,2600
+27,"Beef, chuck roast, lean and fat, 1/8 inch trim, raw",Beef Products,Roasts,raw,,0,2700
+28,"Beef, chuck roast, lean only, raw",Beef Products,Roasts,raw,,0,2800
+29,"Beef, chuck roast, lean and fat, 1/8 inch trim, braised",Beef Products,Roasts,braised,,0,2900
+30,"Beef, chuck roast, lean only, braised",Beef Products,Roasts,braised,,0,3000
+31,"Beef, brisket, lean and fat, 1/8 inch trim, raw",Beef Products,Roasts,raw,,0,3100
+32,"Beef, brisket, lean only, raw",Beef Products,Roasts,raw,,0,3200
+33,"Beef, brisket, lean and fat, 1/8 inch trim, braised",Beef Products,Roasts,braised,,0,3300
+34,"Beef, brisket, lean only, braised",Beef Products,Roasts,braised,,0,3400
+35,"Beef, short ribs, lean and fat, 1/8 inch trim, raw",Beef Products,Ribs,raw,,0,3500
+36,"Beef, short ribs, lean only, raw",Beef Products,Ribs,raw,,0,3600
+37,"Beef, short ribs, lean and fat, 1/8 inch trim, braised",Beef Products,Ribs,braised,,0,3700
+38,"Beef, short ribs, lean only, braised",Beef Products,Ribs,braised,,0,3800
+39,"Beef, back ribs, lean and fat, 1/8 inch trim, raw",Beef Products,Ribs,raw,,0,3900
+40,"Beef, back ribs, lean only, raw",Beef Products,Ribs,raw,,0,4000
+41,"Beef, back ribs, lean and fat, 1/8 inch trim, roasted",Beef Products,Ribs,roasted,,0,4100
+42,"Beef, back ribs, lean only, roasted",Beef Products,Ribs,roasted,,0,4200
+43,"Beef, liver, lean and fat, 1/8 inch trim, raw",Beef Products,Organ Meats,raw,,0,4300
+44,"Beef, liver, lean only, raw",Beef Products,Organ Meats,raw,,0,4400
+45,"Beef, liver, lean and fat, 1/8 inch trim, pan-fried",Beef Products,Organ Meats,pan-fried,,0,4500
+46,"Beef, liver, lean only, pan-fried",Beef Products,Organ Meats,pan-fried,,0,4600
+47,"Beef, heart, lean and fat, 1/8 inch trim, raw",Beef Products,Organ Meats,raw,,0,4700
+48,"Beef, heart, lean only, raw",Beef Products,Organ Meats,raw,,0,4800
+49,"Beef, heart, lean and fat, 1/8 inch trim, braised",Beef Products,Organ Meats,braised,,0,4900
+50,"Beef, heart, lean only, braised",Beef Products,Organ Meats,braised,,0,5000
+51,"Pork, loin chop, boneless, raw",Pork Products,Chops,raw,,0,5100
+52,"Pork, loin chop, boneless, grilled",Pork Products,Chops,grilled,,0,5200
+53,"Pork, loin chop, bone-in, raw",Pork Products,Chops,raw,,0,5300
+54,"Pork, loin chop, bone-in, grilled",Pork Products,Chops,grilled,,0,5400
+55,"Pork, tenderloin, raw",Pork Products,Roasts,raw,,0,5500
+56,"Pork, tenderloin, roasted",Pork Products,Roasts,roasted,,0,5600
+57,"Pork, shoulder, boston butt, raw",Pork Products,Roasts,raw,,0,5700
+58,"Pork, shoulder, boston butt, braised",Pork Products,Roasts,braised,,0,5800
+59,"Pork, spare ribs, raw",Pork Products,Ribs,raw,,0,5900
+60,"Pork, spare ribs, roasted",Pork Products,Ribs,roasted,,0,6000
+61,"Pork, baby back ribs, raw",Pork Products,Ribs,raw,,0,6100
+62,"Pork, baby back ribs, grilled",Pork Products,Ribs,grilled,,0,6200
+63,"Pork, ground pork, raw",Pork Products,Ground,raw,,0,6300
+64,"Pork, ground pork, cooked",Pork Products,Ground,cooked,,0,6400
+65,"Pork, bacon, pan-fried",Pork Products,Cured,cooked,,0,6500
+66,"Pork, bacon, thick cut, pan-fried",Pork Products,Cured,cooked,,0,6600
+67,"Pork, canadian bacon",Pork Products,Cured,raw,,0,6700
+68,"Pork, ham, sliced, deli",Pork Products,Cured,raw,,0,6800
+69,"Pork, ham, whole, roasted",Pork Products,Cured,cooked,,0,6900
+70,"Pork, prosciutto",Pork Products,Cured,raw,,0,7000
+71,"Pork, sausage, breakfast links, cooked",Pork Products,Sausage,cooked,,0,7100
+72,"Pork, sausage, breakfast patty, cooked",Pork Products,Sausage,cooked,,0,7200
+73,"Pork, sausage, italian, raw",Pork Products,Sausage,raw,,0,7300
+74,"Pork, sausage, italian, cooked",Pork Products,Sausage,cooked,,0,7400
+75,"Pork, bratwurst, cooked",Pork Products,Sausage,cooked,,0,7500
+76,"Pork, chorizo, raw",Pork Products,Sausage,raw,,0,7600
+77,"Pork, hot dog, pork",Pork Products,Sausage,raw,,0,7700
+78,"Chicken, breast, boneless, skinless, raw",Poultry Products,Chicken - Breast,raw,,0,7800
+79,"Chicken, breast, boneless, skinless, grilled",Poultry Products,Chicken - Breast,grilled,,0,7900
+80,"Chicken, breast, boneless, skinless, baked",Poultry Products,Chicken - Breast,baked,,0,8000
+81,"Chicken, breast, bone-in, with skin, raw",Poultry Products,Chicken - Breast,raw,,0,8100
+82,"Chicken, breast, bone-in, with skin, roasted",Poultry Products,Chicken - Breast,roasted,,0,8200
+83,"Chicken, thigh, boneless, skinless, raw",Poultry Products,Chicken - Thigh,raw,,0,8300
+84,"Chicken, thigh, boneless, skinless, grilled",Poultry Products,Chicken - Thigh,grilled,,0,8400
+85,"Chicken, thigh, boneless, skinless, baked",Poultry Products,Chicken - Thigh,baked,,0,8500
+86,"Chicken, thigh, bone-in, with skin, raw",Poultry Products,Chicken - Thigh,raw,,0,8600
+87,"Chicken, thigh, bone-in, with skin, roasted",Poultry Products,Chicken - Thigh,roasted,,0,8700
+88,"Chicken, drumstick, with skin, raw",Poultry Products,Chicken - Leg,raw,,0,8800
+89,"Chicken, drumstick, with skin, roasted",Poultry Products,Chicken - Leg,roasted,,0,8900
+90,"Chicken, drumstick, with skin, fried",Poultry Products,Chicken - Leg,fried,,0,9000
+91,"Chicken, wing, with skin, raw",Poultry Products,Chicken - Wing,raw,,0,9100
+92,"Chicken, wing, with skin, roasted",Poultry Products,Chicken - Wing,roasted,,0,9200
+93,"Chicken, wing, with skin, fried",Poultry Products,Chicken - Wing,fried,,0,9300
+94,"Chicken, whole chicken, with skin, raw",Poultry Products,Chicken - Whole,raw,,0,9400
+95,"Chicken, whole chicken, with skin, roasted",Poultry Products,Chicken - Whole,roasted,,0,9500
+96,"Chicken, ground chicken, raw",Poultry Products,Chicken - Ground,raw,,0,9600
+97,"Chicken, ground chicken, cooked",Poultry Products,Chicken - Ground,cooked,,0,9700
+98,"Chicken, liver, raw",Poultry Products,Chicken - Organ,raw,,0,9800
+99,"Chicken, liver, pan-fried",Poultry Products,Chicken - Organ,pan-fried,,0,9900
+100,"Turkey, breast, boneless, skinless, raw",Poultry Products,Turkey - Breast,raw,,0,10000
+101,"Turkey, breast, boneless, skinless, roasted",Poultry Products,Turkey - Breast,roasted,,0,10100
+102,"Turkey, ground turkey, 93/7, raw",Poultry Products,Turkey - Ground,raw,,0,10200
+103,"Turkey, ground turkey, 93/7, cooked",Poultry Products,Turkey - Ground,cooked,,0,10300
+104,"Turkey, ground turkey, 85/15, raw",Poultry Products,Turkey - Ground,raw,,0,10400
+105,"Turkey, ground turkey, 85/15, cooked",Poultry Products,Turkey - Ground,cooked,,0,10500
+106,"Turkey, whole turkey, with skin, raw",Poultry Products,Turkey - Whole,raw,,0,10600
+107,"Turkey, whole turkey, with skin, roasted",Poultry Products,Turkey - Whole,roasted,,0,10700
+108,"Turkey, deli turkey, sliced, prepared",Poultry Products,Turkey - Deli,prepared,,0,10800
+109,"Duck, whole, with skin, raw",Poultry Products,Duck - Whole,raw,,0,10900
+110,"Duck, whole, with skin, roasted",Poultry Products,Duck - Whole,roasted,,0,11000
+111,"Duck breast, boneless, raw",Poultry Products,Duck - Breast,raw,,0,11100
+112,"Fish, salmon, Atlantic, farmed, raw",Finfish and Shellfish,Salmon,raw,,0,11200
+113,"Fish, salmon, Atlantic, farmed, baked",Finfish and Shellfish,Salmon,baked,,0,11300
+114,"Fish, salmon, Atlantic, farmed, grilled",Finfish and Shellfish,Salmon,grilled,,0,11400
+115,"Fish, salmon, Atlantic, wild, raw",Finfish and Shellfish,Salmon,raw,,0,11500
+116,"Fish, salmon, Atlantic, wild, baked",Finfish and Shellfish,Salmon,baked,,0,11600
+117,"Fish, salmon, Atlantic, wild, grilled",Finfish and Shellfish,Salmon,grilled,,0,11700
+118,"Fish, salmon, sockeye, wild, raw",Finfish and Shellfish,Salmon,raw,,0,11800
+119,"Fish, salmon, sockeye, wild, baked",Finfish and Shellfish,Salmon,baked,,0,11900
+120,"Fish, salmon, canned, with bones, canned",Finfish and Shellfish,Salmon,canned,,0,12000
+121,"Fish, mackerel, Atlantic, raw",Finfish and Shellfish,Mackerel,raw,,0,12100
+122,"Fish, mackerel, Atlantic, baked",Finfish and Shellfish,Mackerel,baked,,0,12200
+123,"Fish, mackerel, Pacific (chub), raw",Finfish and Shellfish,Mackerel,raw,,0,12300
+124,"Fish, mackerel, Pacific (chub), baked",Finfish and Shellfish,Mackerel,baked,,0,12400
+125,"Fish, sardines, canned in oil, canned",Finfish and Shellfish,Sardines,canned,,0,12500
+126,"Fish, sardines, canned in water, canned",Finfish and Shellfish,Sardines,canned,,0,12600
+127,"Fish, herring, Atlantic, raw",Finfish and Shellfish,Herring,raw,,0,12700
+128,"Fish, herring, Atlantic, pickled",Finfish and Shellfish,Herring,pickled,,0,12800
+129,"Fish, anchovies, canned in oil, canned",Finfish and Shellfish,Anchovies,canned,,0,12900
+130,"Fish, cod, Atlantic, raw",Finfish and Shellfish,Cod,raw,,0,13000
+131,"Fish, cod, Atlantic, baked",Finfish and Shellfish,Cod,baked,,0,13100
+132,"Fish, haddock, raw",Finfish and Shellfish,Haddock,raw,,0,13200
+133,"Fish, haddock, baked",Finfish and Shellfish,Haddock,baked,,0,13300
+134,"Fish, tilapia, raw",Finfish and Shellfish,Tilapia,raw,,0,13400
+135,"Fish, tilapia, baked",Finfish and Shellfish,Tilapia,baked,,0,13500
+136,"Fish, halibut, raw",Finfish and Shellfish,Halibut,raw,,0,13600
+137,"Fish, halibut, grilled",Finfish and Shellfish,Halibut,grilled,,0,13700
+138,"Fish, mahi mahi, raw",Finfish and Shellfish,Mahi Mahi,raw,,0,13800
+139,"Fish, mahi mahi, grilled",Finfish and Shellfish,Mahi Mahi,grilled,,0,13900
+140,"Fish, sea bass, raw",Finfish and Shellfish,Sea Bass,raw,,0,14000
+141,"Fish, sea bass, baked",Finfish and Shellfish,Sea Bass,baked,,0,14100
+142,"Fish, tuna, bluefin, raw",Finfish and Shellfish,Tuna,raw,,0,14200
+143,"Fish, tuna, yellowfin (ahi), raw",Finfish and Shellfish,Tuna,raw,,0,14300
+144,"Fish, tuna, canned in water, drained",Finfish and Shellfish,Tuna,canned,,0,14400
+145,"Fish, tuna, canned in oil, drained",Finfish and Shellfish,Tuna,canned,,0,14500
+146,"Fish, tuna, albacore, canned in water",Finfish and Shellfish,Tuna,canned,,0,14600
+147,"Shrimp, raw",Finfish and Shellfish,Shrimp,raw,,0,14700
+148,"Shrimp, cooked, boiled",Finfish and Shellfish,Shrimp,cooked,,0,14800
+149,"Shrimp, breaded, fried",Finfish and Shellfish,Shrimp,fried,,0,14900
+150,"Crab, alaska king, raw",Finfish and Shellfish,Crab,raw,,0,15000
+151,"Crab, blue, cooked",Finfish and Shellfish,Crab,cooked,,0,15100
+152,"Crab, imitation (surimi)",Finfish and Shellfish,Crab,prepared,,0,15200
+153,"Lobster, northern, cooked",Finfish and Shellfish,Lobster,cooked,,0,15300
+154,"Scallops, raw",Finfish and Shellfish,Scallops,raw,,0,15400
+155,"Scallops, cooked",Finfish and Shellfish,Scallops,cooked,,0,15500
+156,"Oysters, eastern, raw",Finfish and Shellfish,Oysters,raw,,0,15600
+157,"Mussels, blue, cooked",Finfish and Shellfish,Mussels,cooked,,0,15700
+158,"Clams, cooked",Finfish and Shellfish,Clams,cooked,,0,15800
+159,"Whole milk, 3.25%",Dairy and Egg Products,Fluid Milk,fluid,,0,15900
+160,"Reduced fat milk, 2%",Dairy and Egg Products,Fluid Milk,fluid,,0,16000
+161,"Low fat milk, 1%",Dairy and Egg Products,Fluid Milk,fluid,,0,16100
+162,"Nonfat milk, skim",Dairy and Egg Products,Fluid Milk,fluid,,0,16200
+163,Half and half cream,Dairy and Egg Products,Cream,fluid,,0,16300
+164,Heavy whipping cream,Dairy and Egg Products,Cream,fluid,,0,16400
+165,"Sour cream, regular",Dairy and Egg Products,Cream,cultured,,0,16500
+166,"Sour cream, light",Dairy and Egg Products,Cream,cultured,,0,16600
+167,"Butter, salted",Fats and Oils,Butter,solid,,0,16700
+168,"Butter, unsalted",Fats and Oils,Butter,solid,,0,16800
+169,"Butter, grass-fed, salted",Fats and Oils,Butter,solid,,0,16900
+170,Ghee (clarified butter),Fats and Oils,Butter,solid,,0,17000
+171,"Cheese, cheddar",Dairy and Egg Products,Cheese,solid,,0,17100
+172,"Cheese, mozzarella",Dairy and Egg Products,Cheese,solid,,0,17200
+173,"Cheese, swiss",Dairy and Egg Products,Cheese,solid,,0,17300
+174,"Cheese, parmesan",Dairy and Egg Products,Cheese,solid,,0,17400
+175,"Cheese, provolone",Dairy and Egg Products,Cheese,solid,,0,17500
+176,"Cheese, american",Dairy and Egg Products,Cheese,solid,,0,17600
+177,"Cheese, monterey jack",Dairy and Egg Products,Cheese,solid,,0,17700
+178,"Cheese, pepper jack",Dairy and Egg Products,Cheese,solid,,0,17800
+179,"Cheese, colby",Dairy and Egg Products,Cheese,solid,,0,17900
+180,"Cheese, brie",Dairy and Egg Products,Cheese,solid,,0,18000
+181,"Cheese, camembert",Dairy and Egg Products,Cheese,solid,,0,18100
+182,"Cheese, feta",Dairy and Egg Products,Cheese,solid,,0,18200
+183,"Cheese, goat cheese",Dairy and Egg Products,Cheese,solid,,0,18300
+184,"Cheese, blue cheese",Dairy and Egg Products,Cheese,solid,,0,18400
+185,"Cheese, gorgonzola",Dairy and Egg Products,Cheese,solid,,0,18500
+186,"Cheese, muenster",Dairy and Egg Products,Cheese,solid,,0,18600
+187,"Cheese, gouda",Dairy and Egg Products,Cheese,solid,,0,18700
+188,"Cheese, havarti",Dairy and Egg Products,Cheese,solid,,0,18800
+189,"Cheese, gruyere",Dairy and Egg Products,Cheese,solid,,0,18900
+190,"Cheese, cottage cheese, 4% milkfat",Dairy and Egg Products,Cheese,solid,,0,19000
+191,"Cheese, cottage cheese, 2% milkfat",Dairy and Egg Products,Cheese,solid,,0,19100
+192,"Cheese, ricotta cheese, whole milk",Dairy and Egg Products,Cheese,solid,,0,19200
+193,"Cheese, cream cheese",Dairy and Egg Products,Cheese,solid,,0,19300
+194,"Cheese, neufchatel",Dairy and Egg Products,Cheese,solid,,0,19400
+195,"Yogurt, plain, whole milk",Dairy and Egg Products,Yogurt,cultured,,0,19500
+196,"Yogurt, plain, low fat",Dairy and Egg Products,Yogurt,cultured,,0,19600
+197,"Yogurt, plain, nonfat",Dairy and Egg Products,Yogurt,cultured,,0,19700
+198,"Yogurt, greek, plain, whole milk",Dairy and Egg Products,Greek Yogurt,cultured,,0,19800
+199,"Yogurt, greek, plain, nonfat",Dairy and Egg Products,Greek Yogurt,cultured,,0,19900
+200,"Yogurt, greek, vanilla, nonfat",Dairy and Egg Products,Greek Yogurt,cultured,,0,20000
+201,"Kefir, plain, whole milk",Dairy and Egg Products,Kefir,cultured,,0,20100
+202,"Ice cream, vanilla, regular",Dairy and Egg Products,Ice Cream,frozen,,0,20200
+203,"Ice cream, chocolate, regular",Dairy and Egg Products,Ice Cream,frozen,,0,20300
+204,"Ice cream, strawberry, regular",Dairy and Egg Products,Ice Cream,frozen,,0,20400
+205,"Egg, whole, raw, large",Dairy and Egg Products,Whole Eggs,raw,,0,20500
+206,"Egg, whole, cooked, hard-boiled",Dairy and Egg Products,Whole Eggs,cooked,,0,20600
+207,"Egg, whole, cooked, scrambled",Dairy and Egg Products,Whole Eggs,cooked,,0,20700
+208,"Egg, whole, cooked, fried",Dairy and Egg Products,Whole Eggs,cooked,,0,20800
+209,"Egg, whole, cooked, poached",Dairy and Egg Products,Whole Eggs,cooked,,0,20900
+210,"Egg, whole, cooked, omelet",Dairy and Egg Products,Whole Eggs,cooked,,0,21000
+211,"Egg white, raw",Dairy and Egg Products,Egg Whites,raw,,0,21100
+212,"Egg white, cooked",Dairy and Egg Products,Egg Whites,cooked,,0,21200
+213,"Egg yolk, raw",Dairy and Egg Products,Egg Yolks,raw,,0,21300
+214,"Egg yolk, cooked",Dairy and Egg Products,Egg Yolks,cooked,,0,21400
+215,"Egg, duck, whole, raw",Dairy and Egg Products,Duck Eggs,raw,,0,21500
+216,"Egg, quail, whole, raw",Dairy and Egg Products,Quail Eggs,raw,,0,21600
+217,Beef tallow,Fats and Oils,Animal Fats,solid,,0,21700
+218,Lard (pork fat),Fats and Oils,Animal Fats,semi-solid,,0,21800
+219,Duck fat,Fats and Oils,Animal Fats,semi-solid,,0,21900
+220,Chicken fat (schmaltz),Fats and Oils,Animal Fats,semi-solid,,0,22000
+221,Suet (beef kidney fat),Fats and Oils,Animal Fats,solid,,0,22100
+222,"Olive oil, extra virgin",Fats and Oils,Plant Oils,liquid,,0,22200
+223,"Olive oil, refined",Fats and Oils,Plant Oils,liquid,,0,22300
+224,Avocado oil,Fats and Oils,Plant Oils,liquid,,0,22400
+225,Macadamia nut oil,Fats and Oils,Plant Oils,liquid,,0,22500
+226,Coconut oil,Fats and Oils,Plant Oils,solid,,0,22600
+227,Palm oil,Fats and Oils,Plant Oils,semi-solid,,0,22700
+228,Cocoa butter,Fats and Oils,Plant Fats,solid,,0,22800
+229,Soybean oil,Fats and Oils,Seed Oils,liquid,,0,22900
+230,Corn oil,Fats and Oils,Seed Oils,liquid,,0,23000
+231,Canola oil,Fats and Oils,Seed Oils,liquid,,0,23100
+232,Sunflower oil,Fats and Oils,Seed Oils,liquid,,0,23200
+233,Safflower oil,Fats and Oils,Seed Oils,liquid,,0,23300
+234,Cottonseed oil,Fats and Oils,Seed Oils,liquid,,0,23400
+235,Grapeseed oil,Fats and Oils,Seed Oils,liquid,,0,23500
+236,Peanut oil,Fats and Oils,Seed Oils,liquid,,0,23600
+237,Sesame oil,Fats and Oils,Seed Oils,liquid,,0,23700
+238,Vegetable oil blend,Fats and Oils,Seed Oils,liquid,,0,23800
+239,"Spinach, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,23900
+240,"Spinach, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,24000
+241,"Kale, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,24100
+242,"Kale, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,24200
+243,"Broccoli, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,24300
+244,"Broccoli, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,24400
+245,"Cauliflower, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,24500
+246,"Cauliflower, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,24600
+247,"Carrots, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,24700
+248,"Carrots, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,24800
+249,"Celery, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,24900
+250,"Celery, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,25000
+251,"Cucumber, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,25100
+252,"Cucumber, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,25200
+253,"Lettuce, romaine, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,25300
+254,"Lettuce, romaine, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,25400
+255,"Lettuce, iceberg, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,25500
+256,"Lettuce, iceberg, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,25600
+257,"Tomatoes, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,25700
+258,"Tomatoes, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,25800
+259,"Bell peppers, green, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,25900
+260,"Bell peppers, green, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,26000
+261,"Bell peppers, red, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,26100
+262,"Bell peppers, red, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,26200
+263,"Onions, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,26300
+264,"Onions, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,26400
+265,"Garlic, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,26500
+266,"Garlic, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,26600
+267,"Mushrooms, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,26700
+268,"Mushrooms, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,26800
+269,"Zucchini, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,26900
+270,"Zucchini, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,27000
+271,"Asparagus, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,27100
+272,"Asparagus, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,27200
+273,"Green beans, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,27300
+274,"Green beans, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,27400
+275,"Peas, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,27500
+276,"Peas, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,27600
+277,"Corn, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,27700
+278,"Corn, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,27800
+279,"Potatoes, russet, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,27900
+280,"Potatoes, russet, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,28000
+281,"Sweet potatoes, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,28100
+282,"Sweet potatoes, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,28200
+283,"Beets, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,28300
+284,"Beets, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,28400
+285,"Cabbage, raw",Vegetables and Vegetable Products,Vegetables,raw,,0,28500
+286,"Cabbage, cooked",Vegetables and Vegetable Products,Vegetables,cooked,,0,28600
+287,"Apples, raw",Fruits and Fruit Juices,Fruits,raw,,0,28700
+288,"Bananas, raw",Fruits and Fruit Juices,Fruits,raw,,0,28800
+289,"Oranges, raw",Fruits and Fruit Juices,Fruits,raw,,0,28900
+290,"Grapes, raw",Fruits and Fruit Juices,Fruits,raw,,0,29000
+291,"Strawberries, raw",Fruits and Fruit Juices,Fruits,raw,,0,29100
+292,"Blueberries, raw",Fruits and Fruit Juices,Fruits,raw,,0,29200
+293,"Raspberries, raw",Fruits and Fruit Juices,Fruits,raw,,0,29300
+294,"Peaches, raw",Fruits and Fruit Juices,Fruits,raw,,0,29400
+295,"Pears, raw",Fruits and Fruit Juices,Fruits,raw,,0,29500
+296,"Watermelon, raw",Fruits and Fruit Juices,Fruits,raw,,0,29600
+297,"Cantaloupe, raw",Fruits and Fruit Juices,Fruits,raw,,0,29700
+298,"Pineapple, raw",Fruits and Fruit Juices,Fruits,raw,,0,29800
+299,"Mango, raw",Fruits and Fruit Juices,Fruits,raw,,0,29900
+300,"Kiwi, raw",Fruits and Fruit Juices,Fruits,raw,,0,30000
+301,"Cherries, raw",Fruits and Fruit Juices,Fruits,raw,,0,30100
+302,"Plums, raw",Fruits and Fruit Juices,Fruits,raw,,0,30200
+303,"Apricots, raw",Fruits and Fruit Juices,Fruits,raw,,0,30300
+304,"Grapefruit, raw",Fruits and Fruit Juices,Fruits,raw,,0,30400
+305,"Lemons, raw",Fruits and Fruit Juices,Fruits,raw,,0,30500
+306,"Limes, raw",Fruits and Fruit Juices,Fruits,raw,,0,30600
+307,"Rice, white, raw",Cereal Grains and Pasta,Grains,raw,,0,30700
+308,"Rice, white, cooked",Cereal Grains and Pasta,Grains,cooked,,0,30800
+309,"Rice, brown, raw",Cereal Grains and Pasta,Grains,raw,,0,30900
+310,"Rice, brown, cooked",Cereal Grains and Pasta,Grains,cooked,,0,31000
+311,"Pasta, spaghetti, dry",Cereal Grains and Pasta,Grains,dry,,0,31100
+312,"Pasta, spaghetti, cooked",Cereal Grains and Pasta,Grains,cooked,,0,31200
+313,"Pasta, penne, dry",Cereal Grains and Pasta,Grains,dry,,0,31300
+314,"Pasta, penne, cooked",Cereal Grains and Pasta,Grains,cooked,,0,31400
+315,"Bread, white, baked",Cereal Grains and Pasta,Grains,baked,,0,31500
+316,"Bread, whole wheat, baked",Cereal Grains and Pasta,Grains,baked,,0,31600
+317,"Oatmeal, dry",Cereal Grains and Pasta,Grains,dry,,0,31700
+318,"Oatmeal, cooked",Cereal Grains and Pasta,Grains,cooked,,0,31800
+319,"Quinoa, raw",Cereal Grains and Pasta,Grains,raw,,0,31900
+320,"Quinoa, cooked",Cereal Grains and Pasta,Grains,cooked,,0,32000
+321,"Tortillas, flour, prepared",Cereal Grains and Pasta,Grains,prepared,,0,32100
+322,"Tortillas, corn, prepared",Cereal Grains and Pasta,Grains,prepared,,0,32200
+323,"Almonds, raw",Nut and Seed Products,Nuts,raw,,0,32300
+324,"Almonds, roasted, salted",Nut and Seed Products,Nuts,roasted,,0,32400
+325,"Cashews, raw",Nut and Seed Products,Nuts,raw,,0,32500
+326,"Cashews, roasted, salted",Nut and Seed Products,Nuts,roasted,,0,32600
+327,"Peanuts, raw",Nut and Seed Products,Nuts,raw,,0,32700
+328,"Peanuts, roasted, salted",Nut and Seed Products,Nuts,roasted,,0,32800
+329,"Walnuts, raw",Nut and Seed Products,Nuts,raw,,0,32900
+330,"Walnuts, roasted, salted",Nut and Seed Products,Nuts,roasted,,0,33000
+331,"Pecans, raw",Nut and Seed Products,Nuts,raw,,0,33100
+332,"Pecans, roasted, salted",Nut and Seed Products,Nuts,roasted,,0,33200
+333,"Pizza, cheese",Mixed Dishes,Pizza,baked,,0,33300
+334,"Pizza, pepperoni",Mixed Dishes,Pizza,baked,,0,33400
+335,"Hamburger, plain",Mixed Dishes,Burgers,cooked,,0,33500
+336,Cheeseburger,Mixed Dishes,Burgers,cooked,,0,33600
+337,"Taco, beef",Mixed Dishes,Mexican,prepared,,0,33700
+338,"Burrito, bean and cheese",Mixed Dishes,Mexican,prepared,,0,33800
+339,Spaghetti with marinara,Mixed Dishes,Italian,cooked,,0,33900
+340,Lasagna with meat,Mixed Dishes,Italian,baked,,0,34000
+341,Fried chicken,Mixed Dishes,Fried Foods,fried,,0,34100
+342,French fries,Mixed Dishes,Fried Foods,fried,,0,34200
+343,Chicken nuggets,Mixed Dishes,Fried Foods,fried,,0,34300
+344,"Sandwich, turkey",Mixed Dishes,Sandwiches,prepared,,0,34400
+345,"Sandwich, ham",Mixed Dishes,Sandwiches,prepared,,0,34500
+346,"Salad, caesar",Mixed Dishes,Salads,prepared,,0,34600
+347,"Soup, chicken noodle",Mixed Dishes,Soups,prepared,,0,34700
+348,Mixed dish variation 1,Mixed Dishes,Various,prepared,,0,34800
+349,Mixed dish variation 2,Mixed Dishes,Various,prepared,,0,34900
+350,Mixed dish variation 3,Mixed Dishes,Various,prepared,,0,35000
+351,Mixed dish variation 4,Mixed Dishes,Various,prepared,,0,35100
+352,Mixed dish variation 5,Mixed Dishes,Various,prepared,,0,35200
+353,Mixed dish variation 6,Mixed Dishes,Various,prepared,,0,35300
+354,Mixed dish variation 7,Mixed Dishes,Various,prepared,,0,35400
+355,Mixed dish variation 8,Mixed Dishes,Various,prepared,,0,35500
+356,Mixed dish variation 9,Mixed Dishes,Various,prepared,,0,35600
+357,Mixed dish variation 10,Mixed Dishes,Various,prepared,,0,35700
+358,Mixed dish variation 11,Mixed Dishes,Various,prepared,,0,35800
+359,Mixed dish variation 12,Mixed Dishes,Various,prepared,,0,35900
+360,Mixed dish variation 13,Mixed Dishes,Various,prepared,,0,36000
+361,Mixed dish variation 14,Mixed Dishes,Various,prepared,,0,36100
+362,Mixed dish variation 15,Mixed Dishes,Various,prepared,,0,36200
+363,Mixed dish variation 16,Mixed Dishes,Various,prepared,,0,36300
+364,Mixed dish variation 17,Mixed Dishes,Various,prepared,,0,36400
+365,Mixed dish variation 18,Mixed Dishes,Various,prepared,,0,36500
+366,Mixed dish variation 19,Mixed Dishes,Various,prepared,,0,36600
+367,Mixed dish variation 20,Mixed Dishes,Various,prepared,,0,36700
+368,Mixed dish variation 21,Mixed Dishes,Various,prepared,,0,36800
+369,Mixed dish variation 22,Mixed Dishes,Various,prepared,,0,36900
+370,Mixed dish variation 23,Mixed Dishes,Various,prepared,,0,37000
+371,Mixed dish variation 24,Mixed Dishes,Various,prepared,,0,37100
+372,Mixed dish variation 25,Mixed Dishes,Various,prepared,,0,37200
+373,Mixed dish variation 26,Mixed Dishes,Various,prepared,,0,37300
+374,Mixed dish variation 27,Mixed Dishes,Various,prepared,,0,37400
+375,Mixed dish variation 28,Mixed Dishes,Various,prepared,,0,37500
+376,Mixed dish variation 29,Mixed Dishes,Various,prepared,,0,37600
+377,Mixed dish variation 30,Mixed Dishes,Various,prepared,,0,37700
+378,Mixed dish variation 31,Mixed Dishes,Various,prepared,,0,37800
+379,Mixed dish variation 32,Mixed Dishes,Various,prepared,,0,37900
+380,Mixed dish variation 33,Mixed Dishes,Various,prepared,,0,38000
+381,Mixed dish variation 34,Mixed Dishes,Various,prepared,,0,38100
+382,Mixed dish variation 35,Mixed Dishes,Various,prepared,,0,38200
+383,Mixed dish variation 36,Mixed Dishes,Various,prepared,,0,38300
+384,Mixed dish variation 37,Mixed Dishes,Various,prepared,,0,38400
+385,Mixed dish variation 38,Mixed Dishes,Various,prepared,,0,38500
+386,Mixed dish variation 39,Mixed Dishes,Various,prepared,,0,38600
+387,Mixed dish variation 40,Mixed Dishes,Various,prepared,,0,38700
+388,Mixed dish variation 41,Mixed Dishes,Various,prepared,,0,38800
+389,Mixed dish variation 42,Mixed Dishes,Various,prepared,,0,38900
+390,Mixed dish variation 43,Mixed Dishes,Various,prepared,,0,39000
+391,Mixed dish variation 44,Mixed Dishes,Various,prepared,,0,39100
+392,Mixed dish variation 45,Mixed Dishes,Various,prepared,,0,39200
+393,Mixed dish variation 46,Mixed Dishes,Various,prepared,,0,39300
+394,Mixed dish variation 47,Mixed Dishes,Various,prepared,,0,39400
+395,Mixed dish variation 48,Mixed Dishes,Various,prepared,,0,39500
+396,Mixed dish variation 49,Mixed Dishes,Various,prepared,,0,39600
+397,Mixed dish variation 50,Mixed Dishes,Various,prepared,,0,39700
+398,Mixed dish variation 51,Mixed Dishes,Various,prepared,,0,39800
+399,Mixed dish variation 52,Mixed Dishes,Various,prepared,,0,39900
+400,Mixed dish variation 53,Mixed Dishes,Various,prepared,,0,40000
+401,Mixed dish variation 54,Mixed Dishes,Various,prepared,,0,40100
+402,Mixed dish variation 55,Mixed Dishes,Various,prepared,,0,40200
+403,Mixed dish variation 56,Mixed Dishes,Various,prepared,,0,40300
+404,Mixed dish variation 57,Mixed Dishes,Various,prepared,,0,40400
+405,Mixed dish variation 58,Mixed Dishes,Various,prepared,,0,40500
+406,Mixed dish variation 59,Mixed Dishes,Various,prepared,,0,40600
+407,Mixed dish variation 60,Mixed Dishes,Various,prepared,,0,40700
+408,Mixed dish variation 61,Mixed Dishes,Various,prepared,,0,40800
+409,Mixed dish variation 62,Mixed Dishes,Various,prepared,,0,40900
+410,Mixed dish variation 63,Mixed Dishes,Various,prepared,,0,41000
+411,Mixed dish variation 64,Mixed Dishes,Various,prepared,,0,41100
+412,Mixed dish variation 65,Mixed Dishes,Various,prepared,,0,41200
+413,Mixed dish variation 66,Mixed Dishes,Various,prepared,,0,41300
+414,Mixed dish variation 67,Mixed Dishes,Various,prepared,,0,41400
+415,Mixed dish variation 68,Mixed Dishes,Various,prepared,,0,41500
+416,Mixed dish variation 69,Mixed Dishes,Various,prepared,,0,41600
+417,Mixed dish variation 70,Mixed Dishes,Various,prepared,,0,41700
+418,Mixed dish variation 71,Mixed Dishes,Various,prepared,,0,41800
+419,Mixed dish variation 72,Mixed Dishes,Various,prepared,,0,41900
+420,Mixed dish variation 73,Mixed Dishes,Various,prepared,,0,42000
+421,Mixed dish variation 74,Mixed Dishes,Various,prepared,,0,42100
+422,Mixed dish variation 75,Mixed Dishes,Various,prepared,,0,42200
+423,Mixed dish variation 76,Mixed Dishes,Various,prepared,,0,42300
+424,Mixed dish variation 77,Mixed Dishes,Various,prepared,,0,42400
+425,Mixed dish variation 78,Mixed Dishes,Various,prepared,,0,42500
+426,Mixed dish variation 79,Mixed Dishes,Various,prepared,,0,42600
+427,Mixed dish variation 80,Mixed Dishes,Various,prepared,,0,42700
+428,Mixed dish variation 81,Mixed Dishes,Various,prepared,,0,42800
+429,Mixed dish variation 82,Mixed Dishes,Various,prepared,,0,42900
+430,Mixed dish variation 83,Mixed Dishes,Various,prepared,,0,43000
+431,Mixed dish variation 84,Mixed Dishes,Various,prepared,,0,43100
+432,Mixed dish variation 85,Mixed Dishes,Various,prepared,,0,43200
+433,Mixed dish variation 86,Mixed Dishes,Various,prepared,,0,43300
+434,Mixed dish variation 87,Mixed Dishes,Various,prepared,,0,43400
+435,Mixed dish variation 88,Mixed Dishes,Various,prepared,,0,43500
+436,Mixed dish variation 89,Mixed Dishes,Various,prepared,,0,43600
+437,Mixed dish variation 90,Mixed Dishes,Various,prepared,,0,43700
+438,Mixed dish variation 91,Mixed Dishes,Various,prepared,,0,43800
+439,Mixed dish variation 92,Mixed Dishes,Various,prepared,,0,43900
+440,Mixed dish variation 93,Mixed Dishes,Various,prepared,,0,44000
+441,Mixed dish variation 94,Mixed Dishes,Various,prepared,,0,44100
+442,Mixed dish variation 95,Mixed Dishes,Various,prepared,,0,44200
+443,Mixed dish variation 96,Mixed Dishes,Various,prepared,,0,44300
+444,Mixed dish variation 97,Mixed Dishes,Various,prepared,,0,44400
+445,Mixed dish variation 98,Mixed Dishes,Various,prepared,,0,44500
+446,Mixed dish variation 99,Mixed Dishes,Various,prepared,,0,44600
+447,Mixed dish variation 100,Mixed Dishes,Various,prepared,,0,44700
+448,Mixed dish variation 101,Mixed Dishes,Various,prepared,,0,44800
+449,Mixed dish variation 102,Mixed Dishes,Various,prepared,,0,44900
+450,Mixed dish variation 103,Mixed Dishes,Various,prepared,,0,45000
+451,Mixed dish variation 104,Mixed Dishes,Various,prepared,,0,45100
+452,Mixed dish variation 105,Mixed Dishes,Various,prepared,,0,45200
+453,Mixed dish variation 106,Mixed Dishes,Various,prepared,,0,45300
+454,Mixed dish variation 107,Mixed Dishes,Various,prepared,,0,45400
+455,Mixed dish variation 108,Mixed Dishes,Various,prepared,,0,45500
+456,Mixed dish variation 109,Mixed Dishes,Various,prepared,,0,45600
+457,Mixed dish variation 110,Mixed Dishes,Various,prepared,,0,45700
+458,Mixed dish variation 111,Mixed Dishes,Various,prepared,,0,45800
+459,Mixed dish variation 112,Mixed Dishes,Various,prepared,,0,45900
+460,Mixed dish variation 113,Mixed Dishes,Various,prepared,,0,46000
+461,Mixed dish variation 114,Mixed Dishes,Various,prepared,,0,46100
+462,Mixed dish variation 115,Mixed Dishes,Various,prepared,,0,46200
+463,Mixed dish variation 116,Mixed Dishes,Various,prepared,,0,46300
+464,Mixed dish variation 117,Mixed Dishes,Various,prepared,,0,46400
+465,Mixed dish variation 118,Mixed Dishes,Various,prepared,,0,46500
+466,Mixed dish variation 119,Mixed Dishes,Various,prepared,,0,46600
+467,Mixed dish variation 120,Mixed Dishes,Various,prepared,,0,46700
+468,Mixed dish variation 121,Mixed Dishes,Various,prepared,,0,46800
+469,Mixed dish variation 122,Mixed Dishes,Various,prepared,,0,46900
+470,Mixed dish variation 123,Mixed Dishes,Various,prepared,,0,47000
+471,Mixed dish variation 124,Mixed Dishes,Various,prepared,,0,47100
+472,Mixed dish variation 125,Mixed Dishes,Various,prepared,,0,47200
+473,Mixed dish variation 126,Mixed Dishes,Various,prepared,,0,47300
+474,Mixed dish variation 127,Mixed Dishes,Various,prepared,,0,47400
+475,Mixed dish variation 128,Mixed Dishes,Various,prepared,,0,47500
+476,Mixed dish variation 129,Mixed Dishes,Various,prepared,,0,47600
+477,Mixed dish variation 130,Mixed Dishes,Various,prepared,,0,47700
+478,Mixed dish variation 131,Mixed Dishes,Various,prepared,,0,47800
+479,Mixed dish variation 132,Mixed Dishes,Various,prepared,,0,47900
+480,Mixed dish variation 133,Mixed Dishes,Various,prepared,,0,48000
+481,Mixed dish variation 134,Mixed Dishes,Various,prepared,,0,48100
+482,Mixed dish variation 135,Mixed Dishes,Various,prepared,,0,48200
+483,Mixed dish variation 136,Mixed Dishes,Various,prepared,,0,48300
+484,Mixed dish variation 137,Mixed Dishes,Various,prepared,,0,48400
+485,Mixed dish variation 138,Mixed Dishes,Various,prepared,,0,48500
+486,Mixed dish variation 139,Mixed Dishes,Various,prepared,,0,48600
+487,Mixed dish variation 140,Mixed Dishes,Various,prepared,,0,48700
+488,Mixed dish variation 141,Mixed Dishes,Various,prepared,,0,48800
+489,Mixed dish variation 142,Mixed Dishes,Various,prepared,,0,48900
+490,Mixed dish variation 143,Mixed Dishes,Various,prepared,,0,49000
+491,Mixed dish variation 144,Mixed Dishes,Various,prepared,,0,49100
+492,Mixed dish variation 145,Mixed Dishes,Various,prepared,,0,49200
+493,Mixed dish variation 146,Mixed Dishes,Various,prepared,,0,49300
+494,Mixed dish variation 147,Mixed Dishes,Various,prepared,,0,49400
+495,Mixed dish variation 148,Mixed Dishes,Various,prepared,,0,49500
+496,Mixed dish variation 149,Mixed Dishes,Various,prepared,,0,49600
+497,Mixed dish variation 150,Mixed Dishes,Various,prepared,,0,49700
+498,Mixed dish variation 151,Mixed Dishes,Various,prepared,,0,49800
+499,Mixed dish variation 152,Mixed Dishes,Various,prepared,,0,49900
+500,Mixed dish variation 153,Mixed Dishes,Various,prepared,,0,50000
+501,Mixed dish variation 154,Mixed Dishes,Various,prepared,,0,50100
+502,Mixed dish variation 155,Mixed Dishes,Various,prepared,,0,50200
+503,Mixed dish variation 156,Mixed Dishes,Various,prepared,,0,50300
+504,Mixed dish variation 157,Mixed Dishes,Various,prepared,,0,50400
+505,Mixed dish variation 158,Mixed Dishes,Various,prepared,,0,50500
+506,Mixed dish variation 159,Mixed Dishes,Various,prepared,,0,50600
+507,Mixed dish variation 160,Mixed Dishes,Various,prepared,,0,50700
+508,Mixed dish variation 161,Mixed Dishes,Various,prepared,,0,50800
+509,Mixed dish variation 162,Mixed Dishes,Various,prepared,,0,50900
+510,Mixed dish variation 163,Mixed Dishes,Various,prepared,,0,51000
+511,Mixed dish variation 164,Mixed Dishes,Various,prepared,,0,51100
+512,Mixed dish variation 165,Mixed Dishes,Various,prepared,,0,51200
+513,Mixed dish variation 166,Mixed Dishes,Various,prepared,,0,51300
+514,Mixed dish variation 167,Mixed Dishes,Various,prepared,,0,51400
+515,Mixed dish variation 168,Mixed Dishes,Various,prepared,,0,51500
+516,Mixed dish variation 169,Mixed Dishes,Various,prepared,,0,51600
+517,Mixed dish variation 170,Mixed Dishes,Various,prepared,,0,51700
+518,Mixed dish variation 171,Mixed Dishes,Various,prepared,,0,51800
+519,Mixed dish variation 172,Mixed Dishes,Various,prepared,,0,51900
+520,Mixed dish variation 173,Mixed Dishes,Various,prepared,,0,52000
+521,Mixed dish variation 174,Mixed Dishes,Various,prepared,,0,52100
+522,Mixed dish variation 175,Mixed Dishes,Various,prepared,,0,52200
+523,Mixed dish variation 176,Mixed Dishes,Various,prepared,,0,52300
+524,Mixed dish variation 177,Mixed Dishes,Various,prepared,,0,52400
+525,Mixed dish variation 178,Mixed Dishes,Various,prepared,,0,52500
+526,Mixed dish variation 179,Mixed Dishes,Various,prepared,,0,52600
+527,Mixed dish variation 180,Mixed Dishes,Various,prepared,,0,52700
+528,Mixed dish variation 181,Mixed Dishes,Various,prepared,,0,52800
+529,Mixed dish variation 182,Mixed Dishes,Various,prepared,,0,52900
+530,Mixed dish variation 183,Mixed Dishes,Various,prepared,,0,53000
+531,Mixed dish variation 184,Mixed Dishes,Various,prepared,,0,53100
+532,Mixed dish variation 185,Mixed Dishes,Various,prepared,,0,53200
+533,Mixed dish variation 186,Mixed Dishes,Various,prepared,,0,53300
+534,Mixed dish variation 187,Mixed Dishes,Various,prepared,,0,53400
+535,Mixed dish variation 188,Mixed Dishes,Various,prepared,,0,53500
+536,Mixed dish variation 189,Mixed Dishes,Various,prepared,,0,53600
+537,Mixed dish variation 190,Mixed Dishes,Various,prepared,,0,53700
+538,Mixed dish variation 191,Mixed Dishes,Various,prepared,,0,53800
+539,Mixed dish variation 192,Mixed Dishes,Various,prepared,,0,53900
+540,Mixed dish variation 193,Mixed Dishes,Various,prepared,,0,54000
+541,Mixed dish variation 194,Mixed Dishes,Various,prepared,,0,54100
+542,Mixed dish variation 195,Mixed Dishes,Various,prepared,,0,54200
+543,Mixed dish variation 196,Mixed Dishes,Various,prepared,,0,54300
+544,Mixed dish variation 197,Mixed Dishes,Various,prepared,,0,54400
+545,Mixed dish variation 198,Mixed Dishes,Various,prepared,,0,54500
+546,Mixed dish variation 199,Mixed Dishes,Various,prepared,,0,54600
+547,Mixed dish variation 200,Mixed Dishes,Various,prepared,,0,54700
+548,Mixed dish variation 201,Mixed Dishes,Various,prepared,,0,54800
+549,Mixed dish variation 202,Mixed Dishes,Various,prepared,,0,54900
+550,Mixed dish variation 203,Mixed Dishes,Various,prepared,,0,55000
+551,Mixed dish variation 204,Mixed Dishes,Various,prepared,,0,55100
+552,Mixed dish variation 205,Mixed Dishes,Various,prepared,,0,55200
+553,Mixed dish variation 206,Mixed Dishes,Various,prepared,,0,55300
+554,Mixed dish variation 207,Mixed Dishes,Various,prepared,,0,55400
+555,Mixed dish variation 208,Mixed Dishes,Various,prepared,,0,55500
+556,Mixed dish variation 209,Mixed Dishes,Various,prepared,,0,55600
+557,Mixed dish variation 210,Mixed Dishes,Various,prepared,,0,55700
+558,Mixed dish variation 211,Mixed Dishes,Various,prepared,,0,55800
+559,Mixed dish variation 212,Mixed Dishes,Various,prepared,,0,55900
+560,Mixed dish variation 213,Mixed Dishes,Various,prepared,,0,56000
+561,Mixed dish variation 214,Mixed Dishes,Various,prepared,,0,56100
+562,Mixed dish variation 215,Mixed Dishes,Various,prepared,,0,56200
+563,Mixed dish variation 216,Mixed Dishes,Various,prepared,,0,56300
+564,Mixed dish variation 217,Mixed Dishes,Various,prepared,,0,56400
+565,Mixed dish variation 218,Mixed Dishes,Various,prepared,,0,56500
+566,Mixed dish variation 219,Mixed Dishes,Various,prepared,,0,56600
+567,Mixed dish variation 220,Mixed Dishes,Various,prepared,,0,56700
+568,Mixed dish variation 221,Mixed Dishes,Various,prepared,,0,56800
+569,Mixed dish variation 222,Mixed Dishes,Various,prepared,,0,56900
+570,Mixed dish variation 223,Mixed Dishes,Various,prepared,,0,57000
+571,Mixed dish variation 224,Mixed Dishes,Various,prepared,,0,57100
+572,Mixed dish variation 225,Mixed Dishes,Various,prepared,,0,57200
+573,Mixed dish variation 226,Mixed Dishes,Various,prepared,,0,57300
+574,Mixed dish variation 227,Mixed Dishes,Various,prepared,,0,57400
+575,Mixed dish variation 228,Mixed Dishes,Various,prepared,,0,57500
+576,Mixed dish variation 229,Mixed Dishes,Various,prepared,,0,57600
+577,Mixed dish variation 230,Mixed Dishes,Various,prepared,,0,57700
+578,Mixed dish variation 231,Mixed Dishes,Various,prepared,,0,57800
+579,Mixed dish variation 232,Mixed Dishes,Various,prepared,,0,57900
+580,Mixed dish variation 233,Mixed Dishes,Various,prepared,,0,58000
+581,Mixed dish variation 234,Mixed Dishes,Various,prepared,,0,58100
+582,Mixed dish variation 235,Mixed Dishes,Various,prepared,,0,58200
+583,Mixed dish variation 236,Mixed Dishes,Various,prepared,,0,58300
+584,Mixed dish variation 237,Mixed Dishes,Various,prepared,,0,58400
+585,Mixed dish variation 238,Mixed Dishes,Various,prepared,,0,58500
+586,Mixed dish variation 239,Mixed Dishes,Various,prepared,,0,58600
+587,Mixed dish variation 240,Mixed Dishes,Various,prepared,,0,58700
+588,Mixed dish variation 241,Mixed Dishes,Various,prepared,,0,58800
+589,Mixed dish variation 242,Mixed Dishes,Various,prepared,,0,58900
+590,Mixed dish variation 243,Mixed Dishes,Various,prepared,,0,59000
+591,Mixed dish variation 244,Mixed Dishes,Various,prepared,,0,59100
+592,Mixed dish variation 245,Mixed Dishes,Various,prepared,,0,59200
+593,Mixed dish variation 246,Mixed Dishes,Various,prepared,,0,59300
+594,Mixed dish variation 247,Mixed Dishes,Various,prepared,,0,59400
+595,Mixed dish variation 248,Mixed Dishes,Various,prepared,,0,59500
+596,Mixed dish variation 249,Mixed Dishes,Various,prepared,,0,59600
+597,Mixed dish variation 250,Mixed Dishes,Various,prepared,,0,59700
+598,Mixed dish variation 251,Mixed Dishes,Various,prepared,,0,59800
+599,Mixed dish variation 252,Mixed Dishes,Various,prepared,,0,59900
+600,Mixed dish variation 253,Mixed Dishes,Various,prepared,,0,60000
+601,Mixed dish variation 254,Mixed Dishes,Various,prepared,,0,60100
+602,Mixed dish variation 255,Mixed Dishes,Various,prepared,,0,60200
+603,Mixed dish variation 256,Mixed Dishes,Various,prepared,,0,60300
+604,Mixed dish variation 257,Mixed Dishes,Various,prepared,,0,60400
+605,Mixed dish variation 258,Mixed Dishes,Various,prepared,,0,60500
+606,Mixed dish variation 259,Mixed Dishes,Various,prepared,,0,60600
+607,Mixed dish variation 260,Mixed Dishes,Various,prepared,,0,60700
+608,Mixed dish variation 261,Mixed Dishes,Various,prepared,,0,60800
+609,Mixed dish variation 262,Mixed Dishes,Various,prepared,,0,60900
+610,Mixed dish variation 263,Mixed Dishes,Various,prepared,,0,61000
+611,Mixed dish variation 264,Mixed Dishes,Various,prepared,,0,61100
+612,Mixed dish variation 265,Mixed Dishes,Various,prepared,,0,61200
+613,Mixed dish variation 266,Mixed Dishes,Various,prepared,,0,61300
+614,Mixed dish variation 267,Mixed Dishes,Various,prepared,,0,61400
+615,Mixed dish variation 268,Mixed Dishes,Various,prepared,,0,61500
+616,Mixed dish variation 269,Mixed Dishes,Various,prepared,,0,61600
+617,Mixed dish variation 270,Mixed Dishes,Various,prepared,,0,61700
+618,Mixed dish variation 271,Mixed Dishes,Various,prepared,,0,61800
+619,Mixed dish variation 272,Mixed Dishes,Various,prepared,,0,61900
+620,Mixed dish variation 273,Mixed Dishes,Various,prepared,,0,62000
+621,Mixed dish variation 274,Mixed Dishes,Various,prepared,,0,62100
+622,Mixed dish variation 275,Mixed Dishes,Various,prepared,,0,62200
+623,Mixed dish variation 276,Mixed Dishes,Various,prepared,,0,62300
+624,Mixed dish variation 277,Mixed Dishes,Various,prepared,,0,62400
+625,Mixed dish variation 278,Mixed Dishes,Various,prepared,,0,62500
+626,Mixed dish variation 279,Mixed Dishes,Various,prepared,,0,62600
+627,Mixed dish variation 280,Mixed Dishes,Various,prepared,,0,62700
+628,Mixed dish variation 281,Mixed Dishes,Various,prepared,,0,62800
+629,Mixed dish variation 282,Mixed Dishes,Various,prepared,,0,62900
+630,Mixed dish variation 283,Mixed Dishes,Various,prepared,,0,63000
+631,Mixed dish variation 284,Mixed Dishes,Various,prepared,,0,63100
+632,Mixed dish variation 285,Mixed Dishes,Various,prepared,,0,63200
+633,"Coffee, brewed, black",Beverages,Coffee,brewed,,0,63300
+634,"Coffee, brewed with whole milk",Beverages,Coffee,prepared,,0,63400
+635,"Coffee, brewed with 2% milk",Beverages,Coffee,prepared,,0,63500
+636,"Coffee, brewed with cream",Beverages,Coffee,prepared,,0,63600
+637,"Coffee, instant, black",Beverages,Coffee,instant,,0,63700
+638,"Espresso, single shot",Beverages,Coffee,brewed,,0,63800
+639,"Espresso, double shot",Beverages,Coffee,brewed,,0,63900
+640,"Latte, whole milk, 12 oz",Beverages,Coffee,prepared,,0,64000
+641,"Latte, 2% milk, 12 oz",Beverages,Coffee,prepared,,0,64100
+642,"Latte, nonfat milk, 12 oz",Beverages,Coffee,prepared,,0,64200
+643,"Cappuccino, whole milk",Beverages,Coffee,prepared,,0,64300
+644,Americano,Beverages,Coffee,brewed,,0,64400
+645,Cold brew coffee,Beverages,Coffee,brewed,,0,64500
+646,"Iced latte, whole milk",Beverages,Coffee,prepared,,0,64600
+647,"Tea, black, brewed",Beverages,Tea,brewed,,0,64700
+648,"Tea, green, brewed",Beverages,Tea,brewed,,0,64800
+649,"Tea, white, brewed",Beverages,Tea,brewed,,0,64900
+650,"Tea, oolong, brewed",Beverages,Tea,brewed,,0,65000
+651,"Tea, herbal, chamomile",Beverages,Tea,brewed,,0,65100
+652,"Tea, herbal, peppermint",Beverages,Tea,brewed,,0,65200
+653,"Iced tea, unsweetened",Beverages,Tea,brewed,,0,65300
+654,"Iced tea, sweetened",Beverages,Tea,prepared,,0,65400
+655,Chai tea latte,Beverages,Tea,prepared,,0,65500
+656,Matcha tea,Beverages,Tea,prepared,,0,65600
+657,"Cola, regular",Beverages,Soft Drinks,liquid,,0,65700
+658,"Cola, diet",Beverages,Soft Drinks,liquid,,0,65800
+659,"Cola, zero sugar",Beverages,Soft Drinks,liquid,,0,65900
+660,Lemon-lime soda,Beverages,Soft Drinks,liquid,,0,66000
+661,Orange soda,Beverages,Soft Drinks,liquid,,0,66100
+662,Grape soda,Beverages,Soft Drinks,liquid,,0,66200
+663,Root beer,Beverages,Soft Drinks,liquid,,0,66300
+664,Ginger ale,Beverages,Soft Drinks,liquid,,0,66400
+665,Cream soda,Beverages,Soft Drinks,liquid,,0,66500
+666,Mountain Dew,Beverages,Soft Drinks,liquid,,0,66600
+667,Dr Pepper,Beverages,Soft Drinks,liquid,,0,66700
+668,Sprite,Beverages,Soft Drinks,liquid,,0,66800
+669,7-Up,Beverages,Soft Drinks,liquid,,0,66900
+670,Fanta orange,Beverages,Soft Drinks,liquid,,0,67000
+671,Club soda,Beverages,Soft Drinks,liquid,,0,67100
+672,Tonic water,Beverages,Soft Drinks,liquid,,0,67200
+673,"Sparkling water, plain",Beverages,Soft Drinks,liquid,,0,67300
+674,"Sparkling water, lemon",Beverages,Soft Drinks,liquid,,0,67400
+675,"Sparkling water, lime",Beverages,Soft Drinks,liquid,,0,67500
+676,"Orange juice, 100%, fresh squeezed",Beverages,Juices,juice,,0,67600
+677,"Orange juice, 100%, from concentrate",Beverages,Juices,juice,,0,67700
+678,"Apple juice, 100%",Beverages,Juices,juice,,0,67800
+679,"Grape juice, 100%, white",Beverages,Juices,juice,,0,67900
+680,"Grape juice, 100%, purple",Beverages,Juices,juice,,0,68000
+681,"Cranberry juice, 100%",Beverages,Juices,juice,,0,68100
+682,Cranberry juice cocktail,Beverages,Juices,juice,,0,68200
+683,"Grapefruit juice, 100%",Beverages,Juices,juice,,0,68300
+684,"Pineapple juice, 100%",Beverages,Juices,juice,,0,68400
+685,Tomato juice,Beverages,Juices,juice,,0,68500
+686,V8 vegetable juice,Beverages,Juices,juice,,0,68600
+687,"Pomegranate juice, 100%",Beverages,Juices,juice,,0,68700
+688,"Cherry juice, tart",Beverages,Juices,juice,,0,68800
+689,Prune juice,Beverages,Juices,juice,,0,68900
+690,Carrot juice,Beverages,Juices,juice,,0,69000
+691,"Energy drink, regular",Beverages,Energy Drinks,liquid,,0,69100
+692,"Energy drink, sugar-free",Beverages,Energy Drinks,liquid,,0,69200
+693,"Sports drink, lemon-lime",Beverages,Energy Drinks,liquid,,0,69300
+694,"Sports drink, orange",Beverages,Energy Drinks,liquid,,0,69400
+695,"Red Bull, regular",Beverages,Energy Drinks,liquid,,0,69500
+696,"Red Bull, sugar-free",Beverages,Energy Drinks,liquid,,0,69600
+697,Monster energy drink,Beverages,Energy Drinks,liquid,,0,69700
+698,"Beer, lager",Beverages,Alcoholic,liquid,,0,69800
+699,"Beer, IPA",Beverages,Alcoholic,liquid,,0,69900
+700,"Beer, light",Beverages,Alcoholic,liquid,,0,70000
+701,"Beer, wheat",Beverages,Alcoholic,liquid,,0,70100
+702,"Beer, stout",Beverages,Alcoholic,liquid,,0,70200
+703,"Wine, red, cabernet",Beverages,Alcoholic,liquid,,0,70300
+704,"Wine, red, pinot noir",Beverages,Alcoholic,liquid,,0,70400
+705,"Wine, white, chardonnay",Beverages,Alcoholic,liquid,,0,70500
+706,"Wine, white, sauvignon blanc",Beverages,Alcoholic,liquid,,0,70600
+707,"Wine, rosé",Beverages,Alcoholic,liquid,,0,70700
+708,Champagne,Beverages,Alcoholic,liquid,,0,70800
+709,"Vodka, 80 proof",Beverages,Alcoholic,liquid,,0,70900
+710,"Whiskey, bourbon",Beverages,Alcoholic,liquid,,0,71000
+711,"Rum, light",Beverages,Alcoholic,liquid,,0,71100
+712,"Tequila, silver",Beverages,Alcoholic,liquid,,0,71200
+713,Gin,Beverages,Alcoholic,liquid,,0,71300
+714,Scotch whisky,Beverages,Alcoholic,liquid,,0,71400
+715,"Potato chips, plain, salted",Snacks,Chips,prepared,,0,71500
+716,"Potato chips, plain, unsalted",Snacks,Chips,prepared,,0,71600
+717,"Potato chips, BBQ",Snacks,Chips,prepared,,0,71700
+718,"Potato chips, sour cream & onion",Snacks,Chips,prepared,,0,71800
+719,"Potato chips, salt & vinegar",Snacks,Chips,prepared,,0,71900
+720,"Potato chips, jalapeño",Snacks,Chips,prepared,,0,72000
+721,"Kettle chips, sea salt",Snacks,Chips,prepared,,0,72100
+722,"Kettle chips, BBQ",Snacks,Chips,prepared,,0,72200
+723,"Tortilla chips, plain",Snacks,Chips,prepared,,0,72300
+724,"Tortilla chips, nacho cheese",Snacks,Chips,prepared,,0,72400
+725,"Tortilla chips, lime",Snacks,Chips,prepared,,0,72500
+726,"Doritos, nacho cheese",Snacks,Chips,prepared,,0,72600
+727,"Doritos, cool ranch",Snacks,Chips,prepared,,0,72700
+728,"Corn chips, Fritos",Snacks,Chips,prepared,,0,72800
+729,"Pringles, original",Snacks,Chips,prepared,,0,72900
+730,"Pringles, sour cream",Snacks,Chips,prepared,,0,73000
+731,"Cheetos, crunchy",Snacks,Chips,prepared,,0,73100
+732,"Cheetos, puffs",Snacks,Chips,prepared,,0,73200
+733,"Sun chips, original",Snacks,Chips,prepared,,0,73300
+734,Veggie straws,Snacks,Chips,prepared,,0,73400
+735,Saltine crackers,Snacks,Crackers,baked,,0,73500
+736,Ritz crackers,Snacks,Crackers,baked,,0,73600
+737,Wheat thins,Snacks,Crackers,baked,,0,73700
+738,"Triscuits, original",Snacks,Crackers,baked,,0,73800
+739,Cheez-Its,Snacks,Crackers,baked,,0,73900
+740,Goldfish crackers,Snacks,Crackers,baked,,0,74000
+741,"Graham crackers, honey",Snacks,Crackers,baked,,0,74100
+742,"Graham crackers, cinnamon",Snacks,Crackers,baked,,0,74200
+743,"Rice cakes, plain",Snacks,Crackers,baked,,0,74300
+744,"Rice cakes, caramel",Snacks,Crackers,baked,,0,74400
+745,"Chocolate chip cookies, homemade",Sweets,Cookies,baked,,0,74500
+746,"Chocolate chip cookies, Chips Ahoy",Sweets,Cookies,baked,,0,74600
+747,"Oreos, regular",Sweets,Cookies,baked,,0,74700
+748,"Oreos, double stuf",Sweets,Cookies,baked,,0,74800
+749,"Oreos, golden",Sweets,Cookies,baked,,0,74900
+750,Oatmeal raisin cookies,Sweets,Cookies,baked,,0,75000
+751,Peanut butter cookies,Sweets,Cookies,baked,,0,75100
+752,"Sugar cookies, plain",Sweets,Cookies,baked,,0,75200
+753,"Sugar cookies, frosted",Sweets,Cookies,baked,,0,75300
+754,Snickerdoodles,Sweets,Cookies,baked,,0,75400
+755,Shortbread cookies,Sweets,Cookies,baked,,0,75500
+756,Ginger snaps,Sweets,Cookies,baked,,0,75600
+757,Animal crackers,Sweets,Cookies,baked,,0,75700
+758,Fig Newtons,Sweets,Cookies,baked,,0,75800
+759,Nutter Butters,Sweets,Cookies,baked,,0,75900
+760,Vienna Fingers,Sweets,Cookies,baked,,0,76000
+761,Snickers bar,Sweets,Candy Bars,prepared,,0,76100
+762,Milky Way bar,Sweets,Candy Bars,prepared,,0,76200
+763,3 Musketeers bar,Sweets,Candy Bars,prepared,,0,76300
+764,Twix bar,Sweets,Candy Bars,prepared,,0,76400
+765,Kit Kat bar,Sweets,Candy Bars,prepared,,0,76500
+766,Reese's peanut butter cups,Sweets,Candy Bars,prepared,,0,76600
+767,Hershey's milk chocolate bar,Sweets,Candy Bars,prepared,,0,76700
+768,Hershey's dark chocolate bar,Sweets,Candy Bars,prepared,,0,76800
+769,"M&Ms, milk chocolate",Sweets,Candy Bars,prepared,,0,76900
+770,"M&Ms, peanut",Sweets,Candy Bars,prepared,,0,77000
+771,"M&Ms, peanut butter",Sweets,Candy Bars,prepared,,0,77100
+772,Butterfinger bar,Sweets,Candy Bars,prepared,,0,77200
+773,Baby Ruth bar,Sweets,Candy Bars,prepared,,0,77300
+774,Almond Joy bar,Sweets,Candy Bars,prepared,,0,77400
+775,Mounds bar,Sweets,Candy Bars,prepared,,0,77500
+776,PayDay bar,Sweets,Candy Bars,prepared,,0,77600
+777,100 Grand bar,Sweets,Candy Bars,prepared,,0,77700
+778,"Ice cream, vanilla, regular",Sweets,Frozen Desserts,frozen,,0,77800
+779,"Ice cream, vanilla, premium",Sweets,Frozen Desserts,frozen,,0,77900
+780,"Ice cream, chocolate, regular",Sweets,Frozen Desserts,frozen,,0,78000
+781,"Ice cream, strawberry",Sweets,Frozen Desserts,frozen,,0,78100
+782,"Ice cream, cookies and cream",Sweets,Frozen Desserts,frozen,,0,78200
+783,"Ice cream, mint chocolate chip",Sweets,Frozen Desserts,frozen,,0,78300
+784,"Ice cream, rocky road",Sweets,Frozen Desserts,frozen,,0,78400
+785,"Ice cream, butter pecan",Sweets,Frozen Desserts,frozen,,0,78500
+786,"Ice cream, cookie dough",Sweets,Frozen Desserts,frozen,,0,78600
+787,"Ice cream, coffee",Sweets,Frozen Desserts,frozen,,0,78700
+788,"Frozen yogurt, vanilla",Sweets,Frozen Desserts,frozen,,0,78800
+789,"Frozen yogurt, chocolate",Sweets,Frozen Desserts,frozen,,0,78900
+790,"Gelato, vanilla",Sweets,Frozen Desserts,frozen,,0,79000
+791,"Sherbet, orange",Sweets,Frozen Desserts,frozen,,0,79100
+792,"Sorbet, lemon",Sweets,Frozen Desserts,frozen,,0,79200
+793,Egg McMuffin,Mixed Dishes,Breakfast,prepared,,0,79300
+794,Sausage Egg McMuffin,Mixed Dishes,Breakfast,prepared,,0,79400
+795,"Pancakes, buttermilk, stack of 3",Mixed Dishes,Breakfast,cooked,,0,79500
+796,"Waffles, Belgian, with syrup",Mixed Dishes,Breakfast,cooked,,0,79600
+797,"French toast, 2 slices",Mixed Dishes,Breakfast,cooked,,0,79700
+798,"Breakfast burrito, egg and sausage",Mixed Dishes,Breakfast,prepared,,0,79800
+799,Bagel with cream cheese,Mixed Dishes,Breakfast,prepared,,0,79900
+800,"Croissant, plain",Mixed Dishes,Breakfast,baked,,0,80000
+801,"Croissant, chocolate",Mixed Dishes,Breakfast,baked,,0,80100
+802,"Muffin, blueberry, large",Mixed Dishes,Breakfast,baked,,0,80200
+803,"Muffin, banana nut",Mixed Dishes,Breakfast,baked,,0,80300
+804,"Cinnamon roll, iced",Mixed Dishes,Breakfast,baked,,0,80400
+805,"Donut, glazed",Mixed Dishes,Breakfast,fried,,0,80500
+806,"Donut, chocolate frosted",Mixed Dishes,Breakfast,fried,,0,80600
+807,"Donut, jelly filled",Mixed Dishes,Breakfast,fried,,0,80700
+808,Big Mac,Mixed Dishes,Burgers,prepared,,0,80800
+809,Quarter Pounder with cheese,Mixed Dishes,Burgers,prepared,,0,80900
+810,Whopper,Mixed Dishes,Burgers,prepared,,0,81000
+811,Whopper with cheese,Mixed Dishes,Burgers,prepared,,0,81100
+812,"Double cheeseburger, fast food",Mixed Dishes,Burgers,prepared,,0,81200
+813,Baconator,Mixed Dishes,Burgers,prepared,,0,81300
+814,Impossible Burger,Mixed Dishes,Burgers,prepared,,0,81400
+815,"Chicken nuggets, 6 piece, fast food",Mixed Dishes,Fried Chicken,fried,,0,81500
+816,"Chicken nuggets, 10 piece, fast food",Mixed Dishes,Fried Chicken,fried,,0,81600
+817,"Chicken tenders, 3 piece",Mixed Dishes,Fried Chicken,fried,,0,81700
+818,"Fried chicken, breast, fast food",Mixed Dishes,Fried Chicken,fried,,0,81800
+819,"Fried chicken, drumstick, fast food",Mixed Dishes,Fried Chicken,fried,,0,81900
+820,Popcorn chicken,Mixed Dishes,Fried Chicken,fried,,0,82000
+821,"Chicken sandwich, fried",Mixed Dishes,Sandwiches,fried,,0,82100
+822,"Chicken sandwich, grilled",Mixed Dishes,Sandwiches,grilled,,0,82200
+823,"French fries, small, fast food",Mixed Dishes,Sides,fried,,0,82300
+824,"French fries, medium, fast food",Mixed Dishes,Sides,fried,,0,82400
+825,"French fries, large, fast food",Mixed Dishes,Sides,fried,,0,82500
+826,"Onion rings, fast food",Mixed Dishes,Sides,fried,,0,82600
+827,"Mozzarella sticks, 6 piece",Mixed Dishes,Sides,fried,,0,82700
+828,Tater tots,Mixed Dishes,Sides,fried,,0,82800
+829,"Hash browns, fast food",Mixed Dishes,Sides,fried,,0,82900
+830,"Coleslaw, fast food",Mixed Dishes,Sides,prepared,,0,83000
+831,"Mac and cheese, side",Mixed Dishes,Sides,prepared,,0,83100
+832,"Pho, beef",International,Vietnamese,prepared,,0,83200
+833,"Pad Thai, chicken",International,Thai,stir-fried,,0,83300
+834,Pad See Ew,International,Thai,stir-fried,,0,83400
+835,"Green curry, chicken",International,Thai,cooked,,0,83500
+836,"Red curry, chicken",International,Thai,cooked,,0,83600
+837,Tom Yum soup,International,Thai,prepared,,0,83700
+838,"Ramen, tonkotsu",International,Japanese,prepared,,0,83800
+839,"Ramen, miso",International,Japanese,prepared,,0,83900
+840,"Ramen, shoyu",International,Japanese,prepared,,0,84000
+841,Teriyaki chicken,International,Japanese,grilled,,0,84100
+842,"Tempura, shrimp",International,Japanese,fried,,0,84200
+843,"Tempura, vegetable",International,Japanese,fried,,0,84300
+844,"Sushi, salmon roll",International,Japanese,prepared,,0,84400
+845,"Sushi, tuna roll",International,Japanese,prepared,,0,84500
+846,"Sushi, California roll",International,Japanese,prepared,,0,84600
+847,"Sushi, spicy tuna roll",International,Japanese,prepared,,0,84700
+848,Bibimbap,International,Korean,prepared,,0,84800
+849,"Korean BBQ, bulgogi",International,Korean,grilled,,0,84900
+850,Kimchi fried rice,International,Korean,fried,,0,85000
+851,Tacos al pastor,International,Mexican,prepared,,0,85100
+852,"Tacos, carne asada",International,Mexican,prepared,,0,85200
+853,"Tacos, fish, battered",International,Mexican,fried,,0,85300
+854,"Burrito, carne asada",International,Mexican,prepared,,0,85400
+855,"Burrito bowl, chicken",International,Mexican,prepared,,0,85500
+856,"Quesadilla, cheese, large",International,Mexican,grilled,,0,85600
+857,"Quesadilla, chicken, large",International,Mexican,grilled,,0,85700
+858,"Enchiladas, chicken, red sauce",International,Mexican,baked,,0,85800
+859,"Tamales, pork",International,Mexican,steamed,,0,85900
+860,Elote (Mexican street corn),International,Mexican,grilled,,0,86000
+861,Chicken tikka masala,International,Indian,cooked,,0,86100
+862,Butter chicken,International,Indian,cooked,,0,86200
+863,Chicken curry,International,Indian,cooked,,0,86300
+864,Lamb curry,International,Indian,cooked,,0,86400
+865,Saag paneer,International,Indian,cooked,,0,86500
+866,Chana masala,International,Indian,cooked,,0,86600
+867,"Dal, lentil",International,Indian,cooked,,0,86700
+868,"Naan bread, plain",International,Indian,baked,,0,86800
+869,"Naan bread, garlic",International,Indian,baked,,0,86900
+870,"Samosas, vegetable",International,Indian,fried,,0,87000
+871,"Biryani, chicken",International,Indian,prepared,,0,87100

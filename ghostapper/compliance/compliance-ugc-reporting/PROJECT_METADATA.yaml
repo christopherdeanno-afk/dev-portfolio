@@ -1,0 +1,9 @@
+module: compliance-ugc-reporting
+title: "UGC Reporting"
+slug: ugc-reporting
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/ugc-reporting.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-ugc-reporting/app_scaffold
+primary_table: ugc_reports

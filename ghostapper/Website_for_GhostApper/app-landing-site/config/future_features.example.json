@@ -1,0 +1,10 @@
+{
+  "blog": false,
+  "news": false,
+  "faq": false,
+  "status": false,
+  "account": false,
+  "dashboard": false,
+  "admin": false,
+  "emailSettings": false
+}

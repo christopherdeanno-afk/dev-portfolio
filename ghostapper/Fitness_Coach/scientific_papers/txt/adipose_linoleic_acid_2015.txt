@@ -1,0 +1,12 @@
+SOURCE_KEY: adipose_linoleic_acid_2015
+            STRATEGY: pmc_efetch
+            PMC_ID: PMC4642429
+            TITLE: Increase in Adipose Tissue Linoleic Acid of US Adults in the Last Half Century 1 2
+            JOURNAL: Advances in Nutrition
+            YEAR: 2015
+            DOI: 10.3945/an.115.009944
+            PMID: 26567191
+            HAS_FULL_BODY: False
+
+            ABSTRACT
+Linoleic acid (LA) is a bioactive fatty acid with diverse effects on human physiology and pathophysiology. LA is a major dietary fatty acid, and also one of the most abundant fatty acids in adipose tissue, where its concentration reflects dietary intake. Over the last half century in the United States, dietary LA intake has greatly increased as dietary fat sources have shifted toward polyunsaturated seed oils such as soybean oil. We have conducted a systematic literature review of studies reporting the concentration of LA in subcutaneous adipose tissue of US cohorts. Our results indicate that adipose tissue LA has increased by 136% over the last half century and that this increase is highly correlated with an increase in dietary LA intake over the same period of time.

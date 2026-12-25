@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPS_MANAGER_AGENT</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand">
+        <h2>Ops Manager</h2>
+        <p>Personal control plane for your online life.</p>
+      </div>
+      <nav>
+        <a href="/app/chat">Home / Chat</a>
+        <a href="/app/life-ops">Life Ops Intake</a>
+        <a href="/app/lost-mode">Lost Mode</a>
+        <a href="/app/state">State Files</a>
+        <a href="/app/assets">Assets</a>
+        <a href="/app/update-packet">Update Packet</a>
+        <a href="/app/import-scan">Import Scan</a>
+        <a href="/app/indexing">Indexing</a>
+        <a href="/app/openai-sdk">OpenAI SDK</a>
+        <a href="/app/vector-store">Vector Store</a>
+        <a href="/app/secrets">Secrets / Env</a>
+        <a href="/app/operator">Operator</a>
+        <a href="/app/remote-ssh">Remote SSH</a>
+        <a href="/app/approvals">Approvals</a>
+        <a href="/app/capabilities">Capabilities</a>
+        <a href="/app/self-checks">Self Checks</a>
+        <a href="/app/truth-report">Truth Report</a>
+        <a href="/app/conflicts">Conflicts</a>
+        <a href="/app/costs">Costs</a>
+        <a href="/app/errors">Errors</a>
+        <a href="/app/backups">Backups</a>
+        <a href="/app/before-action-snapshots">Snapshots</a>
+        <a href="/app/session-closeouts">Closeouts</a>
+        <a href="/app/session-closeouts/new">New Closeout</a>
+        <a href="/app/external-state">External State</a>
+      </nav>
+      <form method="post" action="/logout">
+        <button>Logout</button>
+      </form>
+    </aside>
+    <main>
+      {% block body %}{% endblock %}
+    </main>
+  </div>
+</body>
+</html>

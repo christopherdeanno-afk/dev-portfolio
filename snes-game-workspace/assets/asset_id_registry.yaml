@@ -1,0 +1,7 @@
+schema_version: 1
+status: source_and_runtime_bundle_verified
+owner_path: "assets"
+implementation_verified: true
+canonical_manifest: "assets/asset_manifest.json"
+id_namespace: "asset.valdoth"
+scope: "Stable source and processed-frame IDs; no SDL texture handle or atlas-coordinate identity."

@@ -1,0 +1,14 @@
+---
+import { getEnabledNavigation } from '../lib/config';
+const { config } = Astro.props;
+const nav = getEnabledNavigation(config);
+---
+<header class="site-header">
+  <a class="brand" href="/" aria-label={`${config.site.name} home`}>
+    <span>{config.site.name}</span>
+    <small>{config.site.tagline}</small>
+  </a>
+  <nav aria-label="Primary navigation">
+    {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+  </nav>
+</header>

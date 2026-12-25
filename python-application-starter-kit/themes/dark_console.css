@@ -1,0 +1,6 @@
+/* STATUS: REFERENCE CSS. Browser UI uses built-in colors with this theme name. */
+:root {
+  --surface: #111827;
+  --text: #f9fafb;
+  --accent: #22c55e;
+}

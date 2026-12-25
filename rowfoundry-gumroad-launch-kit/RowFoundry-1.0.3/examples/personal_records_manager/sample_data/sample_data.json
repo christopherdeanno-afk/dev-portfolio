@@ -1,0 +1,14 @@
+{
+  "record": [
+    {
+      "title": "Vehicle registration",
+      "description": "Example record stored locally in SQLite.",
+      "status": "active"
+    },
+    {
+      "title": "Archived receipt",
+      "description": "Example archived record for search and filtering.",
+      "status": "archived"
+    }
+  ]
+}

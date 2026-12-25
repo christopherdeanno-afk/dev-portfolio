@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% block body %}
+<h1>OpenAI SDK Layer</h1>
+<p>This page checks whether the installed OpenAI Python SDK is ready for Responses API, embeddings, and optional vector-store sync. Raw API keys are never printed here.</p>
+
+<h2>Offline SDK inspection</h2>
+<form method="post" action="/app/openai-sdk/inspect"><button>Run offline SDK inspection</button></form>
+
+<h2>Approved live API smoke test</h2>
+<p>This spends a tiny amount of API credit, so it requires an approval. The exact approval action is shown below.</p>
+<pre>OPENAI_LIVE_API_TEST</pre>
+<form method="post" action="/app/openai-sdk/live-test">
+<label>Approval ID</label><br><input name="approval_id" style="width: 420px"><br>
+<label>Model override (optional)</label><br><input name="model" placeholder="Leave blank to use OPENAI_LIGHT_MODEL / OPENAI_MODEL / gpt-4o-mini" style="width: 520px"><br><br>
+<button>Run approved live API test</button>
+</form>
+
+<h2>Latest result</h2>
+{% if result %}<pre>{{ result.model_dump_json(indent=2) }}</pre>{% endif %}
+
+<h2>OPENAI_SDK_STATE.md</h2>
+<pre>{{ content }}</pre>
+{% endblock %}

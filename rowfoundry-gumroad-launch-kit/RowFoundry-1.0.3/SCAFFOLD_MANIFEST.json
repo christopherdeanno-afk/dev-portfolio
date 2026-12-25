@@ -1,0 +1,16 @@
+{
+  "manifest_version": 1,
+  "version": "1.0.3",
+  "product": "RowFoundry",
+  "generator": "rowfoundry-template-builder",
+  "runtime_package": "rowfoundry",
+  "generated_project_boundary": "A generated project vendors the RowFoundry runtime and remains a local, unauthenticated application by default.",
+  "required_generated_artifacts": [
+    "app_config.json",
+    "run.py",
+    "pyproject.toml",
+    "README.md",
+    "PRODUCT_STATUS.md",
+    "src/rowfoundry"
+  ]
+}

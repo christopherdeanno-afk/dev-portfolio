@@ -1,0 +1,222 @@
+{
+  "project_name": "Causal Coherence Manuscript Workbench",
+  "policy": {
+    "finish_me_status": "INCOMPLETE",
+    "finish_me_alert": "FINISH ME! THIS FOLDER IS NOT PRODUCTION READY.",
+    "update_rule": "Any source, manuscript, proof, chunk, or navigation change is incomplete until local docs and ancestor docs are synchronized."
+  },
+  "tree": {
+    "max_depth": 10,
+    "ignore_names": [
+      ".git",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".venv",
+      "__pycache__"
+    ]
+  },
+  "propagation": {
+    "digest_exclude_globs": [
+      "FILE_TREE.md",
+      "FILE_TREE.txt",
+      "PROPAGATION_MANIFEST.md",
+      "START_HERE.md",
+      "reports/*"
+    ]
+  },
+  "managed_folders": [
+    {
+      "path": ".",
+      "class": "A",
+      "title": "Causal Coherence Manuscript Workbench",
+      "purpose": "Root command center for the page-numbered Causal Coherence manuscript, its V3 source trunk, its antecedent source work, and its derivative proof branches."
+    },
+    {
+      "path": "00_original_source_copies",
+      "class": "B",
+      "title": "Original Source Copies",
+      "purpose": "Immutable preservation area for raw source copies before any Russian Doll organization or manuscript transformation."
+    },
+    {
+      "path": "00_original_source_copies/current_workspace_full_copy",
+      "class": "B",
+      "title": "Current Workspace Full Copy",
+      "purpose": "Unchanged copy of the original current workspace from /home/deanno/Desktop/new causal coherence."
+    },
+    {
+      "path": "01_project_control",
+      "class": "B",
+      "title": "Layer 01 Project Control",
+      "purpose": "Top control layer for the 10-layer manuscript genealogy and Russian Doll operating contract."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript",
+      "class": "B",
+      "title": "Layer 02 Page Numbered Working Manuscript",
+      "purpose": "Working manuscript layer where assembled text is split into numbered pages and 25-page chunk folders."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation",
+      "class": "C",
+      "title": "Layer 03 Current Synthesis And Navigation",
+      "purpose": "Current synthesis layer holding navigational guides and the unified working master derived from V3 and later development."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work",
+      "class": "C",
+      "title": "Layer 04 Rebuilt Master Derivative Work",
+      "purpose": "Derivative rebuilt-master layer that reformats the theory from axioms through recovered structures and open problems."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work",
+      "class": "C",
+      "title": "Layer 05 Strict Derivation Derivative Work",
+      "purpose": "Derivative strict-derivation layer that tests what can be claimed from the invariant light-cone premise and what remains extra input."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps",
+      "class": "C",
+      "title": "Layer 06 Proofs Rebuttals And Status Maps",
+      "purpose": "Derivative proof-control layer for claim status, rebuttal handling, complaint response, and six-burden proof attempts."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work",
+      "class": "C",
+      "title": "Layer 07 QCD Cosmology Closure Derivative Work",
+      "purpose": "Derivative closure layer for QCD coherence, horizon scale, H0, R Lambda, and micro-to-cosmology bridge attempts."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk",
+      "class": "C",
+      "title": "Layer 08 Complete V3 Law Source Trunk",
+      "purpose": "Primary source-trunk layer for CAUSAL_COHERENCE_COMPLETE_V3.txt, from which the newer derivative work branches upward."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk/09_prior_complete_law_versions",
+      "class": "C",
+      "title": "Layer 09 Prior Complete Law Versions",
+      "purpose": "Earlier complete-law versions beneath V3, preserved as direct precursors to the V3 source trunk."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk/09_prior_complete_law_versions/10_antecedent_source_work",
+      "class": "C",
+      "title": "Layer 10 Antecedent Source Work",
+      "purpose": "Deepest origin layer containing the older speedoflighttheory source work that precedes the V3 source trunk."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk/09_prior_complete_law_versions/10_antecedent_source_work/speedoflighttheory_full_copy",
+      "class": "C",
+      "title": "Speed Of Light Theory Full Copy",
+      "purpose": "Unchanged copy of the antecedent source folder from the old physics theories location."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk/09_prior_complete_law_versions/prior_complete_version_files",
+      "class": "C",
+      "title": "Prior Complete Version Files",
+      "purpose": "Copied CAUSAL_COHERENCE_COMPLETE.txt and CAUSAL_COHERENCE_COMPLETE_V2.txt from the antecedent source folder."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/08_complete_v3_law_source_trunk/v3_source_trunk_files",
+      "class": "C",
+      "title": "V3 Source Trunk Files",
+      "purpose": "Copied source trunk file CAUSAL_COHERENCE_COMPLETE_V3.txt."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/07_qcd_cosmology_closure_derivative_work/qcd_horizon_closure_files",
+      "class": "C",
+      "title": "QCD Horizon Closure Files",
+      "purpose": "Copied derivative closure files for QCD parameters, six-burden H Lambda, horizon evolution, H0, beta, and R Lambda."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/06_proofs_rebuttals_and_status_maps/proof_rebuttal_status_files",
+      "class": "C",
+      "title": "Proof Rebuttal Status Files",
+      "purpose": "Copied claim map, rebuttal, hard-complaint response, and baryon six-burden proof files."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/05_strict_derivation_derivative_work/strict_derivation_files",
+      "class": "C",
+      "title": "Strict Derivation Files",
+      "purpose": "Copied first-principle, ledger, strict-step, and hard-gap derivation documents."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/04_rebuilt_master_derivative_work/rebuilt_master_files",
+      "class": "C",
+      "title": "Rebuilt Master Files",
+      "purpose": "Copied rebuilt master DOCX and markdown conversion used as a derivative manuscript base."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/03_current_synthesis_and_navigation/current_synthesis_files",
+      "class": "C",
+      "title": "Current Synthesis Files",
+      "purpose": "Copied current synthesis and navigation files, including the unified master, new theory parts, breadcrumbs, and navigation guide."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/compiled_exports",
+      "class": "C",
+      "title": "Compiled Manuscript Exports",
+      "purpose": "Generated manuscript master files and future DOCX/PDF exports derived from the page-numbered working manuscript."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages",
+      "class": "C",
+      "title": "Manuscript Page Chunks",
+      "purpose": "Container for 25-page chunk folders. Each chunk folder contains numbered page markdown files and its own Russian Doll docs."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_001_pages_001_025",
+      "class": "C",
+      "title": "Manuscript Chunk 001 pages 001-025",
+      "purpose": "25-page manuscript chunk folder for chunk_001_pages_001_025; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_002_pages_026_050",
+      "class": "C",
+      "title": "Manuscript Chunk 002 pages 026-050",
+      "purpose": "25-page manuscript chunk folder for chunk_002_pages_026_050; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_003_pages_051_075",
+      "class": "C",
+      "title": "Manuscript Chunk 003 pages 051-075",
+      "purpose": "25-page manuscript chunk folder for chunk_003_pages_051_075; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_004_pages_076_100",
+      "class": "C",
+      "title": "Manuscript Chunk 004 pages 076-100",
+      "purpose": "25-page manuscript chunk folder for chunk_004_pages_076_100; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_005_pages_101_125",
+      "class": "C",
+      "title": "Manuscript Chunk 005 pages 101-125",
+      "purpose": "25-page manuscript chunk folder for chunk_005_pages_101_125; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_006_pages_126_150",
+      "class": "C",
+      "title": "Manuscript Chunk 006 pages 126-150",
+      "purpose": "25-page manuscript chunk folder for chunk_006_pages_126_150; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "01_project_control/02_page_numbered_working_manuscript/pages/chunk_007_pages_151_163",
+      "class": "C",
+      "title": "Manuscript Chunk 007 pages 151-163",
+      "purpose": "25-page manuscript chunk folder for chunk_007_pages_151_163; contains numbered page files and the full Russian Doll navigation stack."
+    },
+    {
+      "path": "reports",
+      "class": "B",
+      "title": "Russian Doll Reports",
+      "purpose": "Verification, fullpass, doctor, and audit reports for this workbench."
+    },
+    {
+      "path": "tools",
+      "class": "B",
+      "title": "Workbench Tools",
+      "purpose": "Local automation tools for Russian Doll verification and page chunk generation."
+    }
+  ]
+}

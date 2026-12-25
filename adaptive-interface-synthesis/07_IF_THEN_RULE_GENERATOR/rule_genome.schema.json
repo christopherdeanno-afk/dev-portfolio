@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:adaptive-interface-synthesis:rule-genome:pass04",
+  "title": "PASS 04 Structured If/Then Rule Genome",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rule_id",
+    "parent_rule_id",
+    "generation",
+    "mutation_family",
+    "condition",
+    "action",
+    "affected_capabilities",
+    "policy",
+    "evidence_refs",
+    "confidence",
+    "support_boundary",
+    "mutation_history",
+    "status"
+  ],
+  "properties": {
+    "rule_id": {"type": "string", "pattern": "^R[0-9]+-[0-9a-f]{12}$"},
+    "parent_rule_id": {"type": ["string", "null"]},
+    "generation": {"type": "integer", "minimum": 0, "maximum": 3},
+    "mutation_family": {"type": "string", "minLength": 1},
+    "condition": {"type": "string", "pattern": "^IF "},
+    "action": {"type": "string", "pattern": "^THEN "},
+    "affected_capabilities": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "policy": {"type": "object", "minProperties": 10},
+    "evidence_refs": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "support_boundary": {"const": "trusted_static_single_file_python_argparse_pass04"},
+    "mutation_history": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "status": {"type": "string"}
+  }
+}

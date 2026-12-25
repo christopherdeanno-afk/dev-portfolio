@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devplaybook"
+version = "0.5.0"
+description = "Fail-fast Python application scaffold with logic-path inspection and atomic source editing."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+py-modules = ["application_launcher", "logic_path", "main"]
+packages = [
+    "config",
+    "core",
+    "debugger",
+    "developer_tools",
+    "expansion",
+    "expansion.bays",
+    "gui",
+    "services",
+    "strainer",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
+testpaths = ["tests"]

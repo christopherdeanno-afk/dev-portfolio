@@ -1,0 +1,9 @@
+{
+  "status": "NOT_CONFIGURED",
+  "active": false,
+  "title": "Your book promo title here",
+  "subtitle": "Optional Kindle/book subtitle here",
+  "image_url": "https://replace-with-your-image-url",
+  "click_url": "https://replace-with-your-kindle-or-author-link",
+  "cta_text": "Read on Kindle"
+}

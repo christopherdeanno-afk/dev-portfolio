@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.valdoth.reference_dungeon_art.v1",
+  "status": "verified_local_reference_backed_bundle",
+  "source_images": [
+    {
+      "path": "assets/reference/valdoth_intake_20260825_dungeon_portals_kit.png",
+      "sha256": "042a2d70f03181631297589052942d8b092272b0696b5c5aec0520b55ff5dc91"
+    },
+    {
+      "path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "sha256": "c2197b4ac49d4f637a46cc60f05e83c3c896ee6520e7b1e4e40a97db26409838"
+    },
+    {
+      "path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "sha256": "9dffe011c66d933e85d887efd5cdbc1ec396cdaf1277247362e4c0b8158e9259"
+    },
+    {
+      "path": "assets/reference/valdoth_intake_20260825_hooded_delver_sheet.png",
+      "sha256": "b7274e9bf05c36c90a631590379716ca397bdc886e61fa8378f5c35d62f1a16f"
+    },
+    {
+      "path": "assets/reference/valdoth_intake_20260825_skeletal_guard_sheet.png",
+      "sha256": "d8a636615e2542baec9a00ca2ade7c385ce4ae601ec1d0fc828c6dd51f0db32f"
+    }
+  ],
+  "source_sheet": {
+    "path": "assets/source/sprites/generated/valdoth_reference_dungeon_art_sheet_v1.png",
+    "sha256": "2b6254f7ce5794525f06a29e9bc5b45cae9cf838b602635745ca968d0636cdbc"
+  },
+  "format": "bmp_sdl_native",
+  "frames": [
+    {
+      "name": "floor_1",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_floor_1_v1.bmp",
+      "sha256": "022289c05f510785fc8844d2cb6d0b91e96100ba8f85095183ffdcc43efe5bb1",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        35,
+        45,
+        168,
+        181
+      ]
+    },
+    {
+      "name": "floor_2",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_floor_2_v1.bmp",
+      "sha256": "22b6c3f24e26a9390bd4f5155045730898a5594e2a5387f74b4d50d65db4832c",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        187,
+        45,
+        319,
+        181
+      ]
+    },
+    {
+      "name": "floor_3",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_floor_3_v1.bmp",
+      "sha256": "a15aa0501cd4f3fe75c337c342c6ff2d217889e52c0feac0eee4059a3a37a8b1",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        340,
+        45,
+        474,
+        181
+      ]
+    },
+    {
+      "name": "floor_4",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_floor_4_v1.bmp",
+      "sha256": "7391fe47db90ff82f8bdedae3209765354c30cd8f335ca9dc7e1cc09f345dbc2",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        500,
+        45,
+        635,
+        181
+      ]
+    },
+    {
+      "name": "floor_5",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_floor_5_v1.bmp",
+      "sha256": "9aa8d6175849d62b3cad2b1f532250043ba9cd79662843e7a8e42087c21190b6",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        654,
+        45,
+        790,
+        181
+      ]
+    },
+    {
+      "name": "wall_1",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_wall_1_v1.bmp",
+      "sha256": "9cc675354e4d6d0761944131b669494166e51202494f6cbb8e2bb1e9a9aa9f1b",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        35,
+        205,
+        270,
+        352
+      ]
+    },
+    {
+      "name": "wall_2",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_wall_2_v1.bmp",
+      "sha256": "0427a6b606ab8da4df86b31d6ff6d5b56bbd9a7848fa12451152870f95a4d683",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        296,
+        205,
+        486,
+        352
+      ]
+    },
+    {
+      "name": "wall_3",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_wall_3_v1.bmp",
+      "sha256": "765d65cc6847039c259463f9ecac06ab9cf0b8730880415c4454e2111c6a37a6",
+      "width": 16,
+      "height": 16,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_tiles_kit.png",
+      "source_crop": [
+        505,
+        205,
+        635,
+        352
+      ]
+    },
+    {
+      "name": "player_front",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_player_front_v1.bmp",
+      "sha256": "b9b94b1d6d1fd6bafca9215ad36467bbec8403be406b92bc126ce39855cfdca5",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_hooded_delver_sheet.png",
+      "source_crop": [
+        0,
+        0,
+        313,
+        313
+      ]
+    },
+    {
+      "name": "player_back",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_player_back_v1.bmp",
+      "sha256": "6ce4d2ee33f991c893b508855f82fc479bb936d62a4988b1c3904eed388ff512",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_hooded_delver_sheet.png",
+      "source_crop": [
+        313,
+        313,
+        626,
+        626
+      ]
+    },
+    {
+      "name": "player_side",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_player_side_v1.bmp",
+      "sha256": "e3aeb17a228df2461fb9ed3fec12c10047d465e38ff2841136866fc7d213b632",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_hooded_delver_sheet.png",
+      "source_crop": [
+        0,
+        626,
+        313,
+        939
+      ]
+    },
+    {
+      "name": "player_attack",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_player_attack_v1.bmp",
+      "sha256": "846fecc72f7ca66baf356e3a40f5b878f4923c9397ea4e0c89eaae9d6af2725b",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_hooded_delver_sheet.png",
+      "source_crop": [
+        939,
+        939,
+        1254,
+        1254
+      ]
+    },
+    {
+      "name": "enemy_front",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_enemy_front_v1.bmp",
+      "sha256": "e9568c3d3b635fd72d7a66673c91d05c2e1bd34ea81eb0c0f1b2b4ac3d29b524",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_skeletal_guard_sheet.png",
+      "source_crop": [
+        0,
+        0,
+        280,
+        280
+      ]
+    },
+    {
+      "name": "enemy_back",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_enemy_back_v1.bmp",
+      "sha256": "73c256299a76cf5e34e2b37e45e20a9b1dcfa14145df95f522a2c0e9db59eee9",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_skeletal_guard_sheet.png",
+      "source_crop": [
+        280,
+        280,
+        560,
+        560
+      ]
+    },
+    {
+      "name": "enemy_side",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_enemy_side_v1.bmp",
+      "sha256": "b4e32a16cd0e6ae743c578fed25437fc8abc87baac6682831b4353b0e49b8f3b",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_skeletal_guard_sheet.png",
+      "source_crop": [
+        560,
+        560,
+        840,
+        840
+      ]
+    },
+    {
+      "name": "enemy_attack",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_enemy_attack_v1.bmp",
+      "sha256": "89c817cb571c9065afa7635a737b1e2af2cd23e3b58865f1232b7b9952123f94",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_skeletal_guard_sheet.png",
+      "source_crop": [
+        0,
+        560,
+        280,
+        840
+      ]
+    },
+    {
+      "name": "torch",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_torch_v1.bmp",
+      "sha256": "77619226f40fa80f6a6d482079a3645c34687d5d944d99158cf0f2da9466ad5d",
+      "width": 24,
+      "height": 24,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "source_crop": [
+        70,
+        55,
+        310,
+        370
+      ]
+    },
+    {
+      "name": "wall_torch",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_wall_torch_v1.bmp",
+      "sha256": "77619226f40fa80f6a6d482079a3645c34687d5d944d99158cf0f2da9466ad5d",
+      "width": 24,
+      "height": 24,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "source_crop": [
+        70,
+        55,
+        310,
+        370
+      ]
+    },
+    {
+      "name": "bones",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_bones_v1.bmp",
+      "sha256": "c75525df37f9812848c383d8b47efc82fa117d1c1d769b14384896211a724621",
+      "width": 24,
+      "height": 24,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "source_crop": [
+        65,
+        470,
+        370,
+        760
+      ]
+    },
+    {
+      "name": "pillar",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_pillar_v1.bmp",
+      "sha256": "780d725aa329d82e28eae9fda6034ce612867dc67a446d4541a1ace2660664d1",
+      "width": 24,
+      "height": 24,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "source_crop": [
+        640,
+        700,
+        930,
+        1086
+      ]
+    },
+    {
+      "name": "chest",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_chest_v1.bmp",
+      "sha256": "044c052b7e1de1ce3003f490ae1393c5909072b10766b2d08ffec37b053f84fe",
+      "width": 24,
+      "height": 24,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_props_kit.png",
+      "source_crop": [
+        350,
+        700,
+        650,
+        1086
+      ]
+    },
+    {
+      "name": "descent",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_descent_v1.bmp",
+      "sha256": "d4b0d15bfb20f5e10af7c8b0349107aa686a8f2ef0d2049e14933206b8e6cc56",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_portals_kit.png",
+      "source_crop": [
+        700,
+        20,
+        1448,
+        620
+      ]
+    },
+    {
+      "name": "door",
+      "path": "assets/processed/sprite_atlases/valdoth_reference_door_v1.bmp",
+      "sha256": "27a4a2ec241f8be13f61668f656fcc2052278f405be52ebb38de3e378a1f157b",
+      "width": 32,
+      "height": 32,
+      "source_path": "assets/reference/valdoth_intake_20260825_dungeon_portals_kit.png",
+      "source_crop": [
+        360,
+        600,
+        1090,
+        1070
+      ]
+    }
+  ]
+}

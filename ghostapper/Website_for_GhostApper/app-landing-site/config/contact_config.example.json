@@ -1,0 +1,6 @@
+{
+  "status": "GMAIL_ONLY_FOR_MVP",
+  "publicContactEmail": "your.current.gmail.address@gmail.com",
+  "contactFormStorage": "STUB_ONLY",
+  "emailConnector": "STUB_ONLY"
+}

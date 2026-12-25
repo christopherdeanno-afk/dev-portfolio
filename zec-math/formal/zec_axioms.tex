@@ -1,0 +1,146 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Zero-Excitation Cosmology: Algebraic Core, Pass 01}
+\author{Research workspace}
+\date{24 August 2026}
+\begin{document}
+\maketitle
+
+\section{Primitive algebra}
+Let $A$ be an abelian group of complete history classes and let
+\[
+\Theta:A\to A
+\]
+be an involutive automorphism:
+\[
+\Theta^2=1.
+\]
+Define
+\[
+N:=1+\Theta,\qquad D:=1-\Theta.
+\]
+
+\begin{proposition}
+$DN=ND=0$.
+\end{proposition}
+\begin{proof}
+$(1-\Theta)(1+\Theta)=1-\Theta^2=0$, and similarly in the reverse order.
+\end{proof}
+
+Hence there is a two-periodic complex
+\[
+\cdots\xrightarrow{N}A\xrightarrow{D}A\xrightarrow{N}A\xrightarrow{D}A\xrightarrow{N}\cdots.
+\]
+
+\begin{definition}[Ontic quotient]
+\[
+\mathfrak Z(A,\Theta):=\operatorname{coker}N=A/NA.
+\]
+\end{definition}
+In this quotient $[\Theta a]=-[a]$.
+
+\begin{definition}[ZEC symmetric obstruction]
+\[
+\mathcal O_0(A,\Theta)
+:=\frac{\ker D}{\operatorname{im}N}
+=\widehat H^0(C_2,A).
+\]
+For $R\in\ker D$, define $\operatorname{Obs}(R)$ to be its class in $\mathcal O_0$.
+\end{definition}
+
+\begin{definition}[Norm-exact totality]
+A mirror-invariant total $R$ is ZEC-exact if
+\[
+R\in\operatorname{im}N.
+\]
+Equivalently,
+\[
+\operatorname{Obs}(R)=0.
+\]
+\end{definition}
+
+\section{Orbit decomposition}
+Suppose $A$ is free abelian on a basis permuted by $\Theta$. Let $p$ be the number of two-element orbits and $f$ the number of fixed orbits.
+
+\begin{theorem}
+\[
+\mathfrak Z(A,\Theta)\cong\mathbb Z^p\oplus(\mathbb Z/2)^f.
+\]
+\end{theorem}
+
+\begin{theorem}
+\[
+\mathcal O_0(A,\Theta)\cong(\mathbb Z/2)^f.
+\]
+\end{theorem}
+
+\begin{corollary}
+A two-element mirror orbit has no symmetric Tate obstruction. A fixed primitive orbit contributes a possible mod-$2$ residual.
+\end{corollary}
+
+\section{Doubled dynamics}
+Let $(\Gamma,\omega,H)$ be a Hamiltonian system and use the product symplectic space
+\[
+(\Gamma_+\times\Gamma_-,\omega_+\oplus\omega_-).
+\]
+Define the difference constraint
+\[
+C:=H_+-H_-.
+\]
+Then Hamiltonian flow in a parameter $\lambda$ is
+\[
+\frac{dz_+}{d\lambda}=X_{H_+},\qquad
+\frac{dz_-}{d\lambda}=-X_{H_-}.
+\]
+Set
+\[
+t_+=\lambda,\qquad t_-=-\lambda.
+\]
+Then
+\[
+\frac{dz_+}{dt_+}=X_{H_+},\qquad
+\frac{dz_-}{dt_-}=X_{H_-}.
+\]
+Thus both branches possess ordinary forward local dynamics while their orientations are opposite in the joint parametrization.
+
+\section{Mirror parity}
+If
+\[
+\phi(-\eta)=\sigma\phi(\eta),\qquad\sigma=\pm1,
+\]
+then analyticity at $\eta=0$ implies
+\[
+\sigma=+1\Rightarrow \phi^{(2k+1)}(0)=0,
+\]
+\[
+\sigma=-1\Rightarrow \phi^{(2k)}(0)=0.
+\]
+
+\section{Pass-02 extension pointer}
+The spectrum-level refinement and modular mirror results are developed in
+\texttt{formal/zec\_pass02.tex}. In particular, the classical obstruction
+\(\widehat H^0(C_2,A)\) is the degree-zero homotopy of the Tate spectrum of
+\(HA\), and the Tomita modular generator satisfies a mirror-odd relation under
+an explicit ZEC commutant hypothesis.
+
+\section{Candidate fundamental condition}
+The current mathematical form of the ZEC hypothesis is
+\[
+\boxed{
+R\in\operatorname{im}(1+\Theta)
+}
+\]
+inside a physically justified group/category of decorated complete histories. Equivalently, for mirror-invariant $R$,
+\[
+\boxed{
+[R]=0\in\widehat H^0(C_2,A).
+}
+\]
+The unresolved physical task is to define $A$ and $\Theta$ non-arbitrarily and derive observable restrictions.
+
+\end{document}

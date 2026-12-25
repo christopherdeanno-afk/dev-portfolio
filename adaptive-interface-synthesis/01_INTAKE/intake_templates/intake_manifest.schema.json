@@ -1,0 +1,44 @@
+{
+  "$id": "urn:ais:intake-manifest:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "accepted_source": {
+      "pattern": "^[^/\\\\]+\\.py$",
+      "type": "string"
+    },
+    "boundary": {
+      "const": "trusted_single_file_python_argparse"
+    },
+    "execution_authorization": {
+      "const": "not_implied_by_intake"
+    },
+    "job_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "size_bytes": {
+      "maximum": 2097152,
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "job_id",
+    "accepted_source",
+    "sha256",
+    "size_bytes",
+    "boundary",
+    "execution_authorization"
+  ],
+  "title": "AIS Intake Manifest",
+  "type": "object"
+}

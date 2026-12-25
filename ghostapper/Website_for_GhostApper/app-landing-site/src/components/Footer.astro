@@ -1,0 +1,14 @@
+---
+const { config } = Astro.props;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <p>© {year} {config.site.name}. All rights reserved.</p>
+  <p class="muted">Email connector: STUB_ONLY. Ads: STUB_ONLY. Domain email: NOT_CONFIGURED.</p>
+  <div class="footer-links">
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="/support">Support</a>
+    <a href="/contact">Contact</a>
+  </div>
+</footer>

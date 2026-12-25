@@ -1,0 +1,15 @@
+{
+  "pass": 10,
+  "status": "development_only",
+  "note": "Not a universal provider/platform/release claim.",
+  "supported": [
+    "retained Pass 01-08 tested development capabilities",
+    "one narrow owner-supplied old ChatGPT export profile",
+    "local Foundry Vault and local managed/external asset locations",
+    "verified common-file extraction/search set documented in PROJECT_TRUTH.md",
+    "Python desktop sidecar IPC/lifecycle and Vault path handoff",
+    "Pass 09 documentation hardening/audit and Pass 09.5 full navigation regression as private development infrastructure",
+    "host-agnostic canonical React GUI source compiled in the constrained development host",
+    "loopback-only GUI development host bridging allowlisted Python desktop operations and configured native-workflow simulations"
+  ]
+}

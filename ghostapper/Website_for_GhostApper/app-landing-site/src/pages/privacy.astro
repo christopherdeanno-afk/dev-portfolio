@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalPage from '../components/LegalPage.astro';
+import { loadLegalConfig } from '../lib/config';
+const legal = loadLegalConfig();
+---
+<BaseLayout title="Privacy Policy" description="Privacy policy draft page for Google Play support readiness">
+  <LegalPage section={legal.privacy} />
+</BaseLayout>

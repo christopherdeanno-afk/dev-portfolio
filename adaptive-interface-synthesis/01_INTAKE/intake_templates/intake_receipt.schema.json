@@ -1,0 +1,6 @@
+{
+  "planned_path": "01_INTAKE/intake_templates/intake_receipt.schema.json",
+  "schema_version": 1,
+  "status": "SCAFFOLD_ONLY_NOT_IMPLEMENTED",
+  "truth": "This placeholder exists because the supplied file tree declared it. No schema or behavior is implemented yet."
+}

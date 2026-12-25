@@ -1,0 +1,53 @@
+terminal:
+  require_approval_for_state_changing: false
+  readonly_commands:
+    - pwd
+    - ls
+    - cat
+    - tail
+    - grep
+    - find
+    - git status
+    - git log
+    - df
+    - du
+    - ps
+    - python --version
+    - python3 --version
+    - pip freeze
+    - nvidia-smi
+    - whoami
+    - date
+    - which
+    - head
+  state_changing_prefixes:
+    - pip install
+    - npm install
+    - git add
+    - git commit
+    - service restart
+    - systemctl
+    - touch
+    - mv
+    - cp
+    - echo
+    - sed -i
+    - nano
+    - vim
+    - python -m pip install
+    - python -m build
+    - npm run build
+  dangerous_fragments:
+    - rm
+    - git reset --hard
+    - git clean
+    - force push
+    - push --force
+    - chmod -R
+    - chown -R
+    - mkfs
+    - dd if=
+    - shutdown
+    - reboot
+approvals:
+  ttl_minutes: 480

@@ -1,0 +1,2 @@
+"""Fitness Coach application package."""
+

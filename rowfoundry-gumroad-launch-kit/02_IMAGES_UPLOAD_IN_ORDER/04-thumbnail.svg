@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">RowFoundry product thumbnail</title>
+  <desc id="desc">RowFoundry local Python and SQLite application generator.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12182c"/>
+      <stop offset="58%" stop-color="#213f55"/>
+      <stop offset="100%" stop-color="#0c0f1b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#53d6c6"/>
+      <stop offset="100%" stop-color="#86b7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="720" cy="80" r="205" fill="#53d6c6" opacity=".08"/>
+  <circle cx="650" cy="690" r="265" fill="#86b7ff" opacity=".09"/>
+  <rect x="74" y="86" width="86" height="86" rx="20" fill="url(#accent)"/>
+  <path d="M101 113h21c13 0 21 7 21 18 0 8-4 14-11 17l13 18h-15l-10-16h-7v16h-12zm12 10v17h8c6 0 10-3 10-9s-4-8-10-8z" fill="#12182c"/>
+  <text x="74" y="310" font-family="system-ui, sans-serif" font-size="72" font-weight="800" fill="#f8fbff">RowFoundry</text>
+  <text x="77" y="360" font-family="system-ui, sans-serif" font-size="26" fill="#c7d7e6">Local Python &amp; SQLite</text>
+  <rect x="74" y="430" width="206" height="54" rx="27" fill="#173448" stroke="#53d6c6" stroke-width="2"/>
+  <text x="105" y="465" font-family="system-ui, sans-serif" font-size="23" font-weight="700" fill="#8df0e2">Python 3.11+</text>
+  <rect x="300" y="430" width="148" height="54" rx="27" fill="#173448" stroke="#53d6c6" stroke-width="2"/>
+  <text x="335" y="465" font-family="system-ui, sans-serif" font-size="23" font-weight="700" fill="#8df0e2">SQLite</text>
+  <line x1="74" y1="560" x2="726" y2="560" stroke="#59768d" stroke-opacity=".6"/>
+  <text x="74" y="620" font-family="system-ui, sans-serif" font-size="25" fill="#f8fbff">Build local data apps from JSON.</text>
+  <text x="74" y="673" font-family="system-ui, sans-serif" font-size="21" fill="#a9bfce">Relationships · Attachments · Backups</text>
+</svg>

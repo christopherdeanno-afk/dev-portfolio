@@ -1,0 +1,60 @@
+START HERE — RowFoundry 1.0.3
+
+Thank you for buying RowFoundry.
+
+RowFoundry is a local Python and SQLite CRUD application generator. It is
+verified on Linux with Python 3.11. It is source code for developers, not a
+hosted SaaS service, public web server, or no-code platform.
+
+YOUR DOWNLOAD
+
+Download and extract RowFoundry-1.0.3.zip. Open a terminal in the extracted
+RowFoundry-1.0.3 folder.
+
+QUICK START
+
+1. Confirm Python 3.11 is installed:
+
+python3.11 --version
+
+2. Create and activate a private environment:
+
+python3.11 -m venv .venv
+source .venv/bin/activate
+
+3. Install RowFoundry:
+
+python -m pip install --upgrade pip "setuptools>=68"
+python -m pip install --no-build-isolation -e .
+rowfoundry doctor
+
+4. Start the included demo:
+
+rowfoundry init-db --config examples/personal_records_manager/app_config.json --database demo.sqlite3
+
+rowfoundry serve --config examples/personal_records_manager/app_config.json --database demo.sqlite3
+
+5. Open the local address printed in the terminal. It is normally:
+
+http://127.0.0.1:8000
+
+IMPORTANT
+
+Do not use --allow-remote for a normal local application. The built-in browser
+interface has no user accounts, authentication, or permissions.
+
+SUPPORT
+
+For download, installation, or reproducible product issues, reply to your
+Gumroad purchase receipt. Include your Linux distribution, Python version, the
+command you ran, and complete error output.
+
+REFUNDS
+
+Every direct Gumroad web purchase includes a 14-day money-back guarantee.
+Reply to your purchase receipt within 14 calendar days to request a refund.
+
+FULL DOCUMENTATION
+
+The extracted download includes BUYER_QUICKSTART.md, full technical
+documentation, the license, refund policy, privacy notice, and support policy.

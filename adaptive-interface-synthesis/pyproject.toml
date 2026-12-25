@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-interface-synthesis"
+version = "0.12.0.dev12"
+description = "Evidence-driven wrapper synthesis for bounded Python argparse programs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Proprietary development workspace"}
+authors = [{name = "Christopher"}]
+dependencies = []
+
+[project.scripts]
+ais = "adaptive_interface_synthesis.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

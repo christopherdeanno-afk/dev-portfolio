@@ -1,0 +1,13 @@
+{
+  "status": "active_private_development",
+  "title": "Conversation Foundry",
+  "workspace": "V4 Russian Doll development workspace",
+  "product_intent": "local-first conversation/work Vault with portable user-owned data",
+  "release_status": "blocked",
+  "private_infrastructure": [
+    "Russian Doll",
+    "internal evidence",
+    "private prompts/notes",
+    "owner private dumps"
+  ]
+}

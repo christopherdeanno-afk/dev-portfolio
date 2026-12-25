@@ -1,0 +1,2 @@
+"""Core application lifecycle package."""
+

@@ -1,0 +1,10 @@
+{
+  "status": "open",
+  "questions": [
+    "How much does the ChatGPT export schema vary across export generations/accounts?",
+    "How are actual binary image/audio/video payloads represented in the richer owner export?",
+    "What versioning contract should canonical ownership formats promise before release?",
+    "Should rich internal/tool/reasoning content be user-visible by default or behind filters?",
+    "Which desktop platforms/package formats should be verified first when equipped hosts are available?"
+  ]
+}

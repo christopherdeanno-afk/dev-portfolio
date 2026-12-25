@@ -1,0 +1,53 @@
+[
+  {
+    "id": "fixture-branching-001",
+    "title": "Branching Fixture",
+    "create_time": 1760100000,
+    "update_time": 1760100004,
+    "current_node": "assistant-branch-b",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["user-001"]
+      },
+      "user-001": {
+        "id": "user-001",
+        "message": {
+          "id": "m-user-001",
+          "author": {"role": "user"},
+          "create_time": 1760100001,
+          "content": {"content_type": "text", "parts": ["Give me two branches."]},
+          "metadata": {}
+        },
+        "parent": "root",
+        "children": ["assistant-branch-a", "assistant-branch-b"]
+      },
+      "assistant-branch-a": {
+        "id": "assistant-branch-a",
+        "message": {
+          "id": "m-assistant-a",
+          "author": {"role": "assistant"},
+          "create_time": 1760100002,
+          "content": {"content_type": "text", "parts": ["Branch A"]},
+          "metadata": {"branch": "A"}
+        },
+        "parent": "user-001",
+        "children": []
+      },
+      "assistant-branch-b": {
+        "id": "assistant-branch-b",
+        "message": {
+          "id": "m-assistant-b",
+          "author": {"role": "assistant"},
+          "create_time": 1760100003,
+          "content": {"content_type": "text", "parts": ["Branch B"]},
+          "metadata": {"branch": "B"}
+        },
+        "parent": "user-001",
+        "children": []
+      }
+    }
+  }
+]

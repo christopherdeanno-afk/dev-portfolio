@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<h1>Visible Backup / Export</h1><form method="post"><label>Reason</label><input name="reason" value="manual"><button>Make visible backup</button></form>{% if result %}<h2>Result: {{result.status}}</h2><pre>{{result.model_dump_json(indent=2)}}</pre>{% endif %}{% endblock %}

@@ -1,0 +1,14 @@
+{
+  "pass": 10,
+  "status": "active",
+  "claims": [
+    "Retained Pass 01-08 development capabilities remain valid within their documented bounds; Pass 09/09.5 hardened private continuity/navigation tooling.",
+    "One private old ChatGPT export profile imported 195 conversations / 48,300 message nodes in retained narrow evidence.",
+    "Foundry Vault/universal local assets/common-file extraction-search and current-schema Vault-aware recovery are verified development capabilities within documented bounds.",
+    "Python desktop IPC/sidecar lifecycle and selected-path-to-Vault ingest/search are verified.",
+    "Pass 10 canonical host-agnostic React source compiles in the constrained development host and its lightweight loopback host exercises allowlisted Python engine operations including Vault asset ingest/search.",
+    "Pass 10 Tauri TypeScript adapter consumes the same canonical GUI source, but native Tauri/Rust execution remains unverified.",
+    "Documentation audit and full navigation-integrity regression are active private closure gates.",
+    "Pass 10 contains a Rust long-lived call_engine sidecar-supervisor source registered in the Tauri invoke handler; static contract tests pass, while native compile/execution remains unverified."
+  ]
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=Ledger personal health instrument
+After=network-online.target
+
+[Service]
+Type=simple
+# Adjust to where this repo lives on your machine.
+WorkingDirectory=%h/ledger
+Environment=NODE_ENV=production
+# Point at your Node 24 binary (version pinned in .nvmrc; this is the nvm layout).
+ExecStart=%h/.nvm/versions/node/v24.21.0/bin/node src/server/index.ts
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target

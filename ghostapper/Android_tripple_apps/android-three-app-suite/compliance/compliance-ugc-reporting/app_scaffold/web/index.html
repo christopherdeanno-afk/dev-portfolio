@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UGC Reporting - Compliance Console</title>
+  <style>
+    body { font-family: sans-serif; margin: 24px; max-width: 920px; }
+    .grid { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+    textarea, input, button { width: 100%; padding: 8px; box-sizing: border-box; }
+    pre { background: #f5f5f5; padding: 12px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>UGC Reporting Compliance Console (Scaffold)</h1>
+  <p>Endpoint base: <code>/api/compliance/ugc-reporting</code></p>
+  <div class="grid">
+    <div>
+      <label>Actor ID</label>
+      <input id="actorId" placeholder="user_123" />
+    </div>
+    <div>
+      <label>Target ID (optional)</label>
+      <input id="targetId" placeholder="target_456" />
+    </div>
+  </div>
+  <label>Payload JSON</label>
+  <textarea id="payload" rows="8">{"note":"scaffold event"}</textarea>
+  <button id="createBtn">Create Record</button>
+  <button id="listBtn">List Records</button>
+  <pre id="output">Ready.</pre>
+  <script src="./app.js"></script>
+</body>
+</html>

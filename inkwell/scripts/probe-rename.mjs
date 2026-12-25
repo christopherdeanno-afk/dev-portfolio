@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+p.on('pageerror', e => console.log('[pageerror]', e.message));
+await p.goto('http://127.0.0.1:4747/', { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+await p.getByTitle('Click to rename the project').click();
+await p.keyboard.type('Uranus System TEST'); await p.keyboard.press('Enter'); await p.waitForTimeout(1500);
+await p.reload({ waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+console.log('title after reload:', await p.locator('h1, button[title="Click to rename the project"]').first().innerText());
+await p.getByTitle('Click to rename the project').click();
+await p.keyboard.type('Uranus System'); await p.keyboard.press('Enter'); await p.waitForTimeout(1500);
+console.log('restored:', await p.getByTitle('Click to rename the project').innerText());
+await b.close();

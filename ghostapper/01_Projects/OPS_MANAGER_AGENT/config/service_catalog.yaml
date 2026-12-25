@@ -1,0 +1,53 @@
+# Service catalog for UI selections and non-hardcoded routing.
+services:
+- key: runpod
+  label: RunPod
+  state_reader_tool: runpod_state_reader
+  state_file: RUNPOD_STATE.md
+  dropbox_file: runpod.txt
+- key: porkbun
+  label: Porkbun DNS
+  state_reader_tool: porkbun_dns_reader
+  state_file: PORKBUN_DNS_STATE.md
+  dropbox_file: porkbun.txt
+- key: google_workspace
+  label: Google Workspace
+  state_reader_tool: google_workspace_state_reader
+  state_file: GOOGLE_WORKSPACE_EMAIL_STATE.md
+  dropbox_file: google_workspace.txt
+- key: google_play
+  label: Google Play
+  state_reader_tool: google_play_state_reader
+  state_file: GOOGLE_PLAY_STATE.md
+- key: billing
+  label: Billing
+  state_reader_tool: billing_asset_reader
+  state_file: BILLING_STATE.md
+- key: huggingface
+  label: Hugging Face
+  state_reader_tool: huggingface_model_reader
+  state_file: HUGGINGFACE_STATE.md
+  dropbox_file: huggingface.txt
+- key: icedrive
+  label: IceDrive
+  state_reader_tool: icedrive_backup_reader
+  state_file: ICEDRIVE_BACKUP_STATE.md
+  dropbox_file: icedrive.txt
+- key: openai
+  label: OpenAI
+  state_reader_tool: openai_sdk_state_reader
+  state_file: OPENAI_SDK_STATE.md
+  dropbox_file: openai.txt
+- key: github
+  label: GitHub
+  state_reader_tool: github_repo_state_reader
+  state_file: GIT_REALITY_MAP.md
+  dropbox_file: github.txt
+- key: lemon_squeezy
+  label: Lemon Squeezy
+  dropbox_file: lemon_squeezy.txt
+  state_file: BILLING_STATE.md
+- key: paypal
+  label: PayPal
+  dropbox_file: paypal.txt
+  state_file: BILLING_STATE.md

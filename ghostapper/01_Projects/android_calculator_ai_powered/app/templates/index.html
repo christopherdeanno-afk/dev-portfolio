@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AI Calculator</title>
+  <link rel="stylesheet" href="/static/app.css" />
+  <!-- Material Icons for Android Look -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- Login Screen -->
+  <div id="login-screen" class="screen active">
+    <div class="login-container">
+      <div class="app-logo">
+        <span class="material-icons" style="font-size: 64px;">calculate</span>
+      </div>
+      <h2>AI Calculator</h2>
+      <p class="subtitle">Log in to sync your brain</p>
+      <form id="login-form" class="stack">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="PIN / Password" required />
+        <button type="submit" class="primary-btn">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main App Screen -->
+  <div id="main-app" class="screen">
+    
+    <!-- Top Ad Banner (Own Apps) -->
+    <div class="ad-banner top-banner">
+      <a href="#">Check out my other Apps & Kindle Books!</a>
+    </div>
+    
+    <!-- Calculator View -->
+    <div id="view-calculator" class="view active">
+      <div class="calc-display-area">
+        <div class="calc-history" id="calc-history"></div>
+        <div class="calc-display" id="calc-display">0</div>
+      </div>
+      
+      <div class="calc-keypad">
+        <!-- Scientific row -->
+        <button class="key func" data-val="sin">sin</button>
+        <button class="key func" data-val="cos">cos</button>
+        <button class="key func" data-val="tan">tan</button>
+        <button class="key func" data-val="sqrt">√</button>
+        
+        <button class="key func" data-val="ln">ln</button>
+        <button class="key func" data-val="log">log</button>
+        <button class="key func" data-val="^">x^y</button>
+        <button class="key func" data-val="pi">π</button>
+        
+        <!-- Memory Row -->
+        <button class="key mem" data-val="mc">MC</button>
+        <button class="key mem" data-val="mr">MR</button>
+        <button class="key mem" data-val="m+">M+</button>
+        <button class="key mem" data-val="m-">M-</button>
+
+        <!-- Standard numpad -->
+        <button class="key act" data-val="ac">AC</button>
+        <button class="key act" data-val="c">C</button>
+        <button class="key act" data-val="back">⌫</button>
+        <button class="key op" data-val="/">÷</button>
+        
+        <button class="key num" data-val="7">7</button>
+        <button class="key num" data-val="8">8</button>
+        <button class="key num" data-val="9">9</button>
+        <button class="key op" data-val="*">×</button>
+        
+        <button class="key num" data-val="4">4</button>
+        <button class="key num" data-val="5">5</button>
+        <button class="key num" data-val="6">6</button>
+        <button class="key op" data-val="-">−</button>
+        
+        <button class="key num" data-val="1">1</button>
+        <button class="key num" data-val="2">2</button>
+        <button class="key num" data-val="3">3</button>
+        <button class="key op" data-val="+">+</button>
+        
+        <button class="key num" data-val="0" style="grid-column: span 2;">0</button>
+        <button class="key num" data-val=".">.</button>
+        <button class="key eq" data-val="=">=</button>
+      </div>
+    </div>
+
+    <!-- Meta Math (Chat) View -->
+    <div id="view-chat" class="view">
+      <div class="chat-header">
+        <h2>Meta Math AI</h2>
+        <span class="material-icons header-icon" id="settings-icon">settings</span>
+      </div>
+      
+      <!-- Settings Panel Overlay -->
+      <div id="settings-panel" class="settings-panel hidden">
+        <h3>Model & Modes</h3>
+        <div class="toggle-row">
+          <label class="toggle"><input type="checkbox" id="help-mode-toggle" checked /> App Brain</label>
+          <label class="toggle"><input type="checkbox" id="library-mode-toggle" checked /> Context Memory</label>
+          <label class="toggle"><input type="checkbox" id="sandbox-mode-toggle" checked /> Sandbox Mode</label>
+        </div>
+        <button class="ghost-btn" id="app-reindex" type="button" style="margin-top:10px; width:100%;">Reindex App Brain</button>
+        <button class="ghost-btn" id="close-settings" type="button" style="margin-top:10px; width:100%;">Close Settings</button>
+      </div>
+
+      <div class="chat-log" id="chat-log">
+        <div class="chat-bubble assistant">Hello! I am Meta Math. I can help with complex math problems or explain your calculator history.</div>
+      </div>
+      <form id="chat-form" class="chat-input">
+        <textarea id="chat-input" name="message" placeholder="Ask me anything..."></textarea>
+        <button type="submit" class="icon-btn"><span class="material-icons">send</span></button>
+      </form>
+    </div>
+
+    <!-- Bottom Ad Banner (Google Ads) -->
+    <div class="ad-banner bottom-banner">
+      <span class="material-icons">ads_click</span> Google Ads Banner Space
+    </div>
+
+    <!-- Tip Jar Modal Overlay -->
+    <div id="tip-jar-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3>Support a Solo Dev!</h3>
+        <p class="modal-sub">Building AI tools takes time and lots of coffee. Any support is deeply appreciated!</p>
+        
+        <div class="tip-options">
+          <button class="tip-btn" data-amount="1"><strong>$1</strong> "You appreciate me"</button>
+          <button class="tip-btn" data-amount="5"><strong>$5</strong> "Buy me some coffee"</button>
+          <button class="tip-btn" data-amount="10"><strong>$10</strong> "Help keep the lights on!!"</button>
+        </div>
+        <input type="number" id="custom-tip" placeholder="Custom Amount $" />
+        <button class="primary-btn tip-submit-btn">Send Tip</button>
+        <button class="ghost-btn close-modal-btn">Maybe Later</button>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-target="view-calculator">
+        <span class="material-icons">calculate</span>
+        <span>Calculator</span>
+      </button>
+      <button class="nav-item" data-target="view-chat">
+        <span class="material-icons">forum</span>
+        <span>Meta Math</span>
+      </button>
+    </nav>
+    
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html></span>
+      </button>
+    </nav>
+    
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

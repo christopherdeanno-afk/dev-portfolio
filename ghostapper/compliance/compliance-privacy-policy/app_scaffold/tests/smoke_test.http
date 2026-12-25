@@ -1,0 +1,16 @@
+### health
+GET http://localhost:8080/health
+
+### create
+POST http://localhost:8080/api/compliance/privacy-policy/records
+Content-Type: application/json
+
+{
+  "actorId": "user_001",
+  "payload": {
+    "event": "policy publication event"
+  }
+}
+
+### list
+GET http://localhost:8080/api/compliance/privacy-policy/records

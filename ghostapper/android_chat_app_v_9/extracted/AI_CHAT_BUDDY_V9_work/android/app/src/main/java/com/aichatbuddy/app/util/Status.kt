@@ -1,0 +1,2 @@
+package com.aichatbuddy.app.util
+enum class CapabilityStatus { ACTIVE, READ_ONLY, APPROVAL_REQUIRED, DISABLED_FOR_SAFETY, NOT_CONFIGURED, NOT_IMPLEMENTED, FAILED_SELF_TEST }

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "fixture-conversation-001",
+    "title": "Conversation Foundry First Fixture",
+    "create_time": 1760000000.0,
+    "update_time": 1760000060.0,
+    "current_node": "node-assistant-002",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["node-user-001"]
+      },
+      "node-user-001": {
+        "id": "node-user-001",
+        "message": {
+          "id": "message-user-001",
+          "author": {"role": "user"},
+          "create_time": 1760000001.0,
+          "content": {
+            "content_type": "text",
+            "parts": ["Hello Conversation Foundry."]
+          },
+          "metadata": {"fixture_marker": "user-one"}
+        },
+        "parent": "root",
+        "children": ["node-assistant-001"]
+      },
+      "node-assistant-001": {
+        "id": "node-assistant-001",
+        "message": {
+          "id": "message-assistant-001",
+          "author": {"role": "assistant"},
+          "create_time": 1760000002.0,
+          "content": {
+            "content_type": "text",
+            "parts": ["This is the first preserved assistant message."]
+          },
+          "metadata": {"fixture_marker": "assistant-one"}
+        },
+        "parent": "node-user-001",
+        "children": ["node-assistant-002"]
+      },
+      "node-assistant-002": {
+        "id": "node-assistant-002",
+        "message": {
+          "id": "message-assistant-002",
+          "author": {"role": "assistant"},
+          "create_time": 1760000003.0,
+          "content": {
+            "content_type": "text",
+            "parts": ["Line one.", "Line two survives normalization."]
+          },
+          "metadata": {"fixture_marker": "assistant-two"}
+        },
+        "parent": "node-assistant-001",
+        "children": []
+      }
+    },
+    "fixture_unknown_field": {
+      "must_remain_in_raw_record": true
+    }
+  }
+]

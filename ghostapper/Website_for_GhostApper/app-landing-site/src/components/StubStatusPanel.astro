@@ -1,0 +1,17 @@
+---
+import { futureFeatureRegistry } from '../lib/futureFeatureRegistry';
+const features = Object.values(futureFeatureRegistry);
+---
+<section class="card">
+  <h2>Reserved Future Features</h2>
+  <p>These are intentionally present in the codebase but not exposed in navigation until real implementation work is done.</p>
+  <div class="stub-grid">
+    {features.map((feature) => (
+      <a class="stub-card" href={feature.route}>
+        <strong>{feature.title}</strong>
+        <span>{feature.status}</span>
+        <small>{feature.docsPath}</small>
+      </a>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,46 @@
+# --- Android / Android Studio ---
+*.iml
+.gradle/
+/build/
+**/build/
+/local.properties
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
+*.hprof
+
+# Keystore / app secrets
+*.jks
+*.keystore
+google-services.json
+
+# --- Node / Astro (for website projects) ---
+**/node_modules/
+**/dist/
+**/.astro/
+**/.vite/
+**/.env
+**/.env.*
+!**/.env.example
+**/coverage/
+**/release/
+**/*.log
+**/*.sqlite
+**/*.db
+
+# --- Keep artifacts tracked for this workspace ---
+# (intentionally no ignores here for packet runs or source zips)

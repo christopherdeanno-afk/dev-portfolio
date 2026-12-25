@@ -1,0 +1,169 @@
+# THE LAW OF CAUSAL COHERENCE — SIX BENCHMARK DERIVATIONS IN MINKOWSKI SPACE
+## (No Wick rotation, light-cone first. Distance = latency: \(d = c\,\Delta t\). Stability = phase-lock within finite causal bandwidth \(c\).)
+
+---
+
+## 1) RELATIVISTIC MUON LIFETIME (ATMOSPHERIC MUONS)
+
+### A. Setup (proper clock vs. light-cone latency)
+A muon’s decay is governed by its proper-time clock with mean lifetime \(\tau_\mu^0 \approx 2.197\ \mu\mathrm{s}\). In motion through the atmosphere at speed \(v\), proper time relates to lab time by
+\[
+d\tau = dt\sqrt{1-v^2/c^2}\;=\;\frac{dt}{\gamma},\qquad \gamma=\frac{1}{\sqrt{1-\beta^2}},\ \beta\equiv v/c.
+\]
+**Causal-coherence rule:** any internal process must remain phase-locked to events on its own world-line; external observers read that process only through the **retarded** light-cone map. Therefore the observer’s measured “tick” interval dilates by \(\gamma\).
+
+### B. Lifetime in the lab (causal reading of the decay clock)
+The decay law is \(\;N(\tau)=N_0 e^{-\tau/\tau_\mu^0}\). Observers infer \(\tau\) via the retarded map to their coordinate time \(t\):
+\[
+\tau(t) = \!\int_0^t\! \frac{dt'}{\gamma} \;\Rightarrow\;
+N(t)=N_0 \exp\!\Big(-\frac{t}{\gamma\,\tau_\mu^0}\Big).
+\]
+**Measured mean lifetime**:
+\[
+\boxed{\ \tau_\mu^{\rm lab}=\gamma\,\tau_\mu^0\ }.
+\]
+
+### C. Travel distance before decay (survival to sea level)
+Phase-lock implies the muon’s internal “decay phase” advances by \(d\phi=d\tau/\tau_\mu^0\); the external path length is \(dx=v\,dt=v\,\gamma\,d\tau\). The mean displacement is
+\[
+\langle x\rangle = v\,\tau_\mu^{\rm lab}= \beta c\,\gamma\,\tau_\mu^0.
+\]
+For \(\gamma\!\sim\!10\) and \(\beta\!\approx\!1\), \(\langle x\rangle\!\sim\!6.6\ \mathrm{km}\)–\(20\ \mathrm{km}\), matching survival through the atmosphere.
+**Conclusion:** Time dilation emerges as a direct consequence of reading a proper-time oscillator through light-cone latency; no Euclidean tricks are needed.
+
+---
+
+## 2) ZEEMAN EFFECT AS A CAUSAL-BANDWIDTH PERTURBATION
+
+### A. Causal picture of a uniform \( \mathbf{B} \) field
+A static magnetic field corresponds to a stationary **electromagnetic vector potential** \(\mathbf{A}\), which modifies the electron’s phase advance per unit lab time by altering the **retarded** coupling of the electron’s current to the field. In minimal coupling, \( \mathbf{p}\to\mathbf{p}-q\mathbf{A} \). In the causal-coherence view, this is a change in the rate at which the bound state can exchange phase information with the field: an **effective update rate shift**.
+
+### B. Larmor precession as bandwidth offset
+For a bound electron with magnetic moment \(\boldsymbol{\mu} = -g\,\mu_B\,\mathbf{S}/\hbar\), the **precession frequency** arises as the phase-lock rate between the spin’s internal clock and the EM field’s causal channel:
+\[
+\omega_L = \frac{g\,\mu_B B}{\hbar} \approx \frac{eB}{m_e}\cdot\frac{1}{2}\times g,\quad (g\approx 2 \Rightarrow \omega_L\approx \tfrac{eB}{m_e}).
+\]
+This is the unique frequency at which the spin can remain coherently locked to the local EM bandwidth in the presence of \(B\).
+
+### C. Energy shifts (normal Zeeman)
+The energy of a phase-locked state is \(E = \hbar\,(\text{phase advance rate})\). A magnetic field changes that rate by \(\Delta\dot{\phi} = m_j \omega_L\) for magnetic quantum number \(m_j\), giving
+\[
+\boxed{\ \Delta E_{m_j} = m_j\,\hbar\,\omega_L \ =\ m_j\,g\,\mu_B B\ }.
+\]
+This reproduces the **normal Zeeman splitting** without invoking a Euclidean Hamiltonian; it is simply the quantized shift in the field-locked causal update rate of the electron’s bound state. (Anomalous/LS terms arise when orbital and spin phase-locks both contribute; the same bandwidth logic with total \( \mathbf{J} \) yields the standard pattern.)
+
+---
+
+## 3) GRAVITATIONAL REDSHIFT AS LATENCY STRETCH
+
+### A. Proper-time slowdown as bandwidth deficit
+In a static, spherically symmetric field (Schwarzschild exterior), local proper time relates to asymptotic coordinate time by
+\[
+d\tau = dt\,\sqrt{1-\frac{2GM}{rc^2}}.
+\]
+Interpretation: the **local causal bandwidth** is reduced by the factor \( \sqrt{1-2GM/(rc^2)} \). Any clock’s tick (including a photon’s phase) advances more slowly relative to far-away observers.
+
+### B. Frequency shift of light climbing out
+If a photon is emitted at radius \(r_e\) with locally measured frequency \(\nu_e\), a distant observer measures
+\[
+\nu_\infty = \nu_e\,\sqrt{1-\frac{2GM}{r_e c^2}}.
+\]
+Equivalently,
+\[
+\boxed{\ \frac{\nu_\infty}{\nu_e} = \sqrt{1-\frac{2GM}{r_e c^2}}\ }.
+\]
+In bandwidth terms: as the photon traverses regions of **increasing available bandwidth** (moving outward), its **coordinate-time period** expands to keep phase conserved along null cones, yielding the standard gravitational redshift.
+
+### C. Weak-field limit
+For \( \Phi(r)=-GM/r \) with \( |\Phi|/c^2\ll 1 \),
+\[
+\frac{\Delta \nu}{\nu}\approx \frac{\Phi(r_\infty)-\Phi(r_e)}{c^2}\approx -\frac{GM}{r_e c^2}.
+\]
+Exactly the measured Pound–Rebka/clock redshift—now phrased as **causal latency stretch**.
+
+---
+
+## 4) FRAME-DRAGGING (LENSE–THIRRING) AS SYNCHRONIZATION SHEAR
+
+### A. Causal vorticity of the latency field
+A rotating mass with angular momentum \( \mathbf{J} \) induces a **gravitomagnetic** vector potential \( \mathbf{A}_g \) that twists local inertial frames. In causal-bandwidth terms, rotation imposes a **shear** in the spacetime update field: neighboring causal cells must phase-lock to a moving source distribution, producing a small vortical offset in the light-cone alignment.
+
+### B. Precession rate from bandwidth shear
+The Lense–Thirring precession of a local gyroscope’s spin \( \mathbf{S} \) is
+\[
+\boxed{\ \boldsymbol{\Omega}_{\rm LT} = \frac{2G}{c^2}\,\frac{\mathbf{J}-3(\mathbf{J}\!\cdot\!\hat{\mathbf{r}})\hat{\mathbf{r}}}{r^3}\ }\quad\text{(on axis: } \Omega_{\rm LT} = \tfrac{2GJ}{c^2 r^3}\text{)}.
+\]
+Interpretation: \(\boldsymbol{\Omega}_{\rm LT}\) is the **phase-slip rate** needed to keep a local inertial frame synchronized with a source whose internal update pattern (mass currents) is itself rotating. The precession is the minimal causal shear that preserves phase continuity of geodesics around a rotating causal node.
+
+### C. Consistency (Gravity Probe B scale)
+For Earth, \(J\approx I\Omega\) gives \(\Omega_{\rm LT}\sim 10^{-14}\)–\(10^{-12}\ \mathrm{rad\,s^{-1}}\), matching observed precession when integrated over months—**small but nonzero bandwidth shear**, exactly as GR predicts.
+
+---
+
+## 5) CASIMIR EFFECT AS MODE-BANDWIDTH DIFFERENTIAL
+
+### A. Vacuum as a causal update spectrum
+Vacuum fluctuations are the set of allowed **causal update modes** consistent with boundary conditions. Two parallel conducting plates at separation \(a\) remove EM modes that do not fit the light-cone/phase condition between plates:
+\[
+k_z = \frac{n\pi}{a},\quad n=1,2,\ldots
+\]
+Between plates, the **update bandwidth density** is reduced relative to the exterior.
+
+### B. Energy density from mode counting (within causal language)
+Total zero-point energy per unit area between plates,
+\[
+\mathcal{E}_{\rm in}=\frac{\hbar}{2}\sum_{n}\!\int\!\frac{d^2k_\perp}{(2\pi)^2}\,\omega_{n,\mathbf{k}_\perp},\quad \omega=\!c\sqrt{k_\perp^2+(n\pi/a)^2}.
+\]
+Outside, \(\mathcal{E}_{\rm out}\) has continuous \(k_z\). The physical quantity is the **difference** \(\Delta\mathcal{E}=\mathcal{E}_{\rm in}-\mathcal{E}_{\rm out}\), i.e., the **net bandwidth suppression**.
+
+Using standard (zeta-/cutoff-) regularization that preserves causality and removes geometry-independent infinities, the force per area is
+\[
+\boxed{\ \frac{F}{A}=-\frac{\partial}{\partial a}\Delta\mathcal{E} = -\,\frac{\pi^2}{240}\,\frac{\hbar c}{a^4}\ }.
+\]
+**Interpretation:** fewer causal update channels between plates than outside creates an **inward pressure**. The magnitude matches measurement (to a few percent with realistic conductivity/temperature corrections) and contains \(\hbar c\) — the unit product of quantum phase and causal speed.
+
+---
+
+## 6) COSMIC REDSHIFT / HUBBLE EXPANSION AS LARGE-SCALE DESYNCHRONIZATION
+
+### A. Light-cone transport with time-varying bandwidth
+In FRW cosmology, null geodesics obey \(ds^2=0\) with scale factor \(a(t)\), so wavelengths stretch as \(\lambda\propto a(t)\). In causal-bandwidth terms, the **global update lattice** spreads; successive phase fronts must keep causal continuity across an expanding latency grid.
+
+A photon emitted at \(t_e\) with local period \(T_e\) is received at \(t_0\) with period
+\[
+T_0 = T_e\,\frac{a(t_0)}{a(t_e)} \;\Rightarrow\;
+\boxed{\ 1+z = \frac{\nu_e}{\nu_0} = \frac{a(t_0)}{a(t_e)}\ }.
+\]
+No extra postulate: redshift is the **accumulated causal desynchronization** of phase fronts carried along an expanding set of light-cone cross-sections.
+
+### B. Small-z (Hubble–Lemaître law) from bandwidth slope
+For nearby sources, \(a(t)\approx 1+H_0(t-t_0)\). Integrating along the null path of length \(D\),
+\[
+z \approx \frac{H_0 D}{c} \quad\Rightarrow\quad v_{\rm rec}\approx H_0 D,
+\]
+the linear law. At larger \(z\), the same causal picture yields the standard integral
+\[
+\chi(z)=\int_{0}^{z}\frac{c\,dz'}{H(z')},\qquad D_L=(1+z)\,S_k(\chi),
+\]
+with \(H(z)\) set by the energy budget; the **mechanism** remains bandwidth-driven phase stretch, not Euclidean metric postulation.
+
+---
+
+# CROSS-CHECKS AND CONSISTENCY LINKS
+
+1. **Muon dilation** arises from reading a proper oscillator through a retarded map (the essence of \(d\tau=dt/\gamma\)).  
+2. **Zeeman splitting** appears as a quantized change in the bound state’s **phase-lock rate** to an external field (Larmor frequency), giving \(\Delta E = m_j g\mu_B B\).  
+3. **Gravitational redshift** is a local bandwidth deficit: \(\nu_\infty/\nu_e=\sqrt{1-2GM/(rc^2)}\).  
+4. **Frame-dragging** is the vorticity of the latency field sourced by rotating mass currents: \(\boldsymbol{\Omega}_{\rm LT}\sim G\mathbf{J}/(c^2 r^3)\).  
+5. **Casimir force** is the net inward pressure from **suppressed update modes**, yielding \(-\pi^2\hbar c/(240 a^4)\).  
+6. **Cosmic redshift** is cumulative phase desynchronization on an expanding causal lattice: \(1+z=a_0/a_e\).
+
+Every result matches the standard observable formula while preserving the **Minkowski, light-cone-first** ontology:
+- **No Wick rotation**; all clocks and fields evolve in real time.  
+- **Causality is primary**; geometry records bandwidth consumption (curvature, precession, redshift) rather than causing it.  
+- **One invariant rule across scales:** collapse or decoherence occurs when demanded synchronization **exceeds** the finite update rate \(c\); stability is **phase-lock** within it.
+
+\[
+\boxed{\ \textbf{Law of Causal Coherence:}\quad \text{Physical structure = phase-locked information flow at finite }c\ .\ }
+\]
+

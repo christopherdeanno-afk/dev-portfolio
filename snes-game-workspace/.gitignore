@@ -1,0 +1,24 @@
+# Build / language caches
+target/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local/private runtime data
+.env
+*.local
+runtime_data/local/
+generated/temporary/
+generated/caches/
+
+# Owner-preserved third-party source archives; never stage or ship wholesale.
+assets/source/_vendor_source_archives/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

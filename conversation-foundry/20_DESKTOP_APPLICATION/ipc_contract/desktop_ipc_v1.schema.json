@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "conversation_foundry.desktop_ipc.v1",
+  "title": "Conversation Foundry Desktop IPC v1 Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "version", "request_id", "operation", "params"],
+  "properties": {
+    "protocol": {"const": "conversation_foundry.desktop_ipc"},
+    "version": {"const": 1},
+    "request_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "operation": {"type": "string", "minLength": 1, "maxLength": 128},
+    "params": {"type": "object"}
+  }
+}

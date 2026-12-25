@@ -1,0 +1,37 @@
+---
+import { getFutureFeature } from '../lib/futureFeatureRegistry';
+const { title, featureKey } = Astro.props;
+const feature = getFutureFeature(featureKey);
+---
+<section class="reserved-page">
+  <p class="eyebrow">Reserved Future Route</p>
+  <h1>{title ?? feature.title}</h1>
+  <p>This page exists in the codebase but is not enabled in the main navigation yet.</p>
+
+  <div class="status-box">
+    <strong>Status:</strong> {feature.status}<br />
+    <strong>Feature key:</strong> {feature.key}<br />
+    <strong>Route:</strong> {feature.route}<br />
+    <strong>Docs:</strong> <code>{feature.docsPath}</code>
+  </div>
+
+  <section class="card nested-card">
+    <h2>Current MVP behavior</h2>
+    <p>{feature.currentMvpBehavior}</p>
+  </section>
+
+  <section class="card nested-card">
+    <h2>Future intended behavior</h2>
+    <p>{feature.futureBehavior}</p>
+    <h3>Future env/config notes</h3>
+    {feature.envVars.length ? (
+      <ul>{feature.envVars.map((item) => <li><code>{item}</code></li>)}</ul>
+    ) : (
+      <p>No required environment variables for the current stub.</p>
+    )}
+    <h3>Contractor instructions</h3>
+    <ul>{feature.contractorInstructions.map((item) => <li>{item}</li>)}</ul>
+    <h3>Tests to add before enabling</h3>
+    <ul>{feature.testsToAdd.map((item) => <li>{item}</li>)}</ul>
+  </section>
+</section>

@@ -1,0 +1,9 @@
+module: compliance-terms-eula
+title: "Terms EULA"
+slug: terms-eula
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/terms-eula.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-terms-eula/app_scaffold
+primary_table: terms_acceptances

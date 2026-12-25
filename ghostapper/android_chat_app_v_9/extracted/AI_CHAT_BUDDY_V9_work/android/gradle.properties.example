@@ -1,0 +1,4 @@
+# Copy selected values into ~/.gradle/gradle.properties, android/gradle.properties, or export as env vars on RunPod.
+AI_CHAT_BUDDY_BACKEND_BASE_URL=https://your-runpod-http-service-url/
+AI_CHAT_BUDDY_ADMOB_APP_ID=ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyyyy
+AI_CHAT_BUDDY_ADMOB_BANNER_AD_UNIT_ID=ca-app-pub-xxxxxxxxxxxxxxxx/yyyyyyyyyyyy

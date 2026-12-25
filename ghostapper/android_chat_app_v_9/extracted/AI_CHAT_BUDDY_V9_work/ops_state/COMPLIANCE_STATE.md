@@ -1,0 +1,3 @@
+# COMPLIANCE STATE
+Docs/templates: READ_ONLY
+Play Console submission: APPROVAL_REQUIRED / MANUAL_REQUIRED

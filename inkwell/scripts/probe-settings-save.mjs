@@ -1,0 +1,13 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+p.on('pageerror', e => console.log('[pageerror]', e.message));
+await p.goto('http://127.0.0.1:4747/settings', { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+const selects = p.locator('select');
+const fast = selects.nth(1);
+console.log('before:', await fast.inputValue());
+await fast.selectOption('gpt-5.4-nano');
+await p.waitForTimeout(1500);
+console.log('status text:', await p.locator('text=/saved automatically|Unsaved|Saving/').first().innerText());
+await p.reload({ waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+console.log('after reload:', await p.locator('select').nth(1).inputValue());
+await b.close();

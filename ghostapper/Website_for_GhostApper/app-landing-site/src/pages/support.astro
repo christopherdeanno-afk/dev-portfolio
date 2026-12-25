@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactBlock from '../components/ContactBlock.astro';
+import LegalPage from '../components/LegalPage.astro';
+import SupportInstructions from '../components/SupportInstructions.astro';
+import { loadSiteConfig, loadLegalConfig } from '../lib/config';
+const config = loadSiteConfig();
+const legal = loadLegalConfig();
+---
+<BaseLayout title="Support" description="Support page with current Gmail contact path">
+  <LegalPage section={legal.support} />
+  <SupportInstructions config={config} />
+  <ContactBlock config={config} />
+</BaseLayout>

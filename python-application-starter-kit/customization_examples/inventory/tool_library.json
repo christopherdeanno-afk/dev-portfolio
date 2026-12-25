@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Tool Library",
+    "package": "tool_library",
+    "description": "Placeholder customization pack for Tool Library.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "item",
+      "label": "Item",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true
+  }
+}

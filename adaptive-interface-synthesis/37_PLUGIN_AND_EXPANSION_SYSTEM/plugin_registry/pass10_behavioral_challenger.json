@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "plugin_id": "bounded_black_box_challenger_v1",
+  "pass_id": "PASS_10_BEHAVIORAL_CHALLENGER",
+  "kind": "experimental_discovery_provider",
+  "default_enabled": false,
+  "entrypoint": "adaptive_interface_synthesis.behavioral_discovery:BehavioralDiscoveryProvider",
+  "canonical_outputs": ["facts", "operations", "observations", "counterexamples", "reconciliation"],
+  "direct_promotion_authority": false,
+  "target_mutation_allowed": false,
+  "dependency_installation_allowed": false,
+  "customer_runtime_required": false,
+  "status": "EXPERIMENTAL"
+}

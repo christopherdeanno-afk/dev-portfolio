@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | OPS_MANAGER_AGENT</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-page">
+  <div class="login">
+    <h1>Ops Manager</h1>
+    <p>Private single-user operator portal.</p>
+    {% if error %}<div class="error">{{error}}</div>{% endif %}
+    <form method="post">
+      <label>Username</label>
+      <input name="username" placeholder="admin">
+      <label>Password</label>
+      <input name="password" type="password" placeholder="password">
+      <button>Login</button>
+    </form>
+  </div>
+</body>
+</html>

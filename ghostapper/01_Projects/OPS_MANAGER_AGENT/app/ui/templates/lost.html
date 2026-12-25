@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<h1>Lost Mode</h1><p>Use these when you are stressed, confused, or trying to recover where something is.</p>{% for q in questions %}<form method="post" action="/app/chat"><input type="hidden" name="question" value="{{q}}"><button class="wide">{{q}}</button></form>{% endfor %}{% endblock %}

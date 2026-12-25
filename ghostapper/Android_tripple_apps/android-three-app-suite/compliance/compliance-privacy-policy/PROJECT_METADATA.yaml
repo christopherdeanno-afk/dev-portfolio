@@ -1,0 +1,9 @@
+module: compliance-privacy-policy
+title: "Privacy Policy"
+slug: privacy-policy
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/privacy-policy.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-privacy-policy/app_scaffold
+primary_table: policy_versions

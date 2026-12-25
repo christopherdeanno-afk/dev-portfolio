@@ -1,0 +1,1924 @@
+{
+  "file_count": 372,
+  "files": [
+    {
+      "bytes": 363884,
+      "path": "compiled_library/dialogue/lore_fragments/town_01_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "c681a0398d7b368d542c3432f1c283509b8d08e7ac32268fb912c4247f64ad6b"
+    },
+    {
+      "bytes": 363450,
+      "path": "compiled_library/dialogue/lore_fragments/town_02_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "d834054cd7b578544f608217225ea1ae583c66e350edabe7d35bd4fd88aa1c06"
+    },
+    {
+      "bytes": 362500,
+      "path": "compiled_library/dialogue/lore_fragments/town_03_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "8e94d9f2c6de6c90b38e09f058a63cfae517d45f4ddb3f65d49a71fdc6edd740"
+    },
+    {
+      "bytes": 362366,
+      "path": "compiled_library/dialogue/lore_fragments/town_04_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "8edb46ac37d4fe7c29ef280a20f66f7a96d7822ecdd7b370f88fe241e28cd90e"
+    },
+    {
+      "bytes": 362907,
+      "path": "compiled_library/dialogue/lore_fragments/town_05_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "f04efeda82ba5e9efd736e19c19ff73c947eba5b32bad27d8fd769bca8147435"
+    },
+    {
+      "bytes": 360336,
+      "path": "compiled_library/dialogue/lore_fragments/town_06_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "3852d7a508df36c39876ab3bdaed6749b4d11c1baab9fa7bdcb9da34c1bbc796"
+    },
+    {
+      "bytes": 361769,
+      "path": "compiled_library/dialogue/lore_fragments/town_07_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "2f87df85f014b4b4782875291b57f7aed963a992b01e173ecb43c7c642fa7614"
+    },
+    {
+      "bytes": 359301,
+      "path": "compiled_library/dialogue/lore_fragments/town_08_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "c5bb6ddd66a48efae9ad3cd55f04d6fcc5aa192fd319d76b5f923a474d131a0d"
+    },
+    {
+      "bytes": 362262,
+      "path": "compiled_library/dialogue/lore_fragments/town_09_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "e1e52df2e8eb2886ed2b4c7a893bf5784c512d7bd7fbda4b3d9b3f381fca3cb9"
+    },
+    {
+      "bytes": 361761,
+      "path": "compiled_library/dialogue/lore_fragments/town_10_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "7db5588a1a4ef450dc4dd0b74566a45555578396ba5990b076d358c32f066268"
+    },
+    {
+      "bytes": 360537,
+      "path": "compiled_library/dialogue/lore_fragments/town_11_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "5a2a704dfb08d2733bb36355f7a9085557836dbc097ae0ae83b5c59568407aa4"
+    },
+    {
+      "bytes": 362835,
+      "path": "compiled_library/dialogue/lore_fragments/town_12_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "5d5cceffec1dd6b2f715474826a5adc601352bbde367a3acdbca0c5ef80be2d6"
+    },
+    {
+      "bytes": 361523,
+      "path": "compiled_library/dialogue/lore_fragments/town_13_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "41336f5a35ba4f1c99c786223343fca05406058343c5916fbe8b6678fd2bcb9c"
+    },
+    {
+      "bytes": 362209,
+      "path": "compiled_library/dialogue/lore_fragments/town_14_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "ff8a4f3999028379b995cc77e1f45102e147f49f0ef24b7e91223051ba4ce774"
+    },
+    {
+      "bytes": 361762,
+      "path": "compiled_library/dialogue/lore_fragments/town_15_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "cb10410e8f7c36d62bcf32e06244265d2bb906048dd533069778b3ae3e11480c"
+    },
+    {
+      "bytes": 356993,
+      "path": "compiled_library/dialogue/lore_fragments/town_16_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "f655ba3a6b831805e00d9cf3520681595dc780f897f6db8e2fb6e9e158d8564c"
+    },
+    {
+      "bytes": 358254,
+      "path": "compiled_library/dialogue/lore_fragments/town_17_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "afddd5525576cda40ec25798cd44167372f82f6b4f1f218537ee4479c544cdff"
+    },
+    {
+      "bytes": 358340,
+      "path": "compiled_library/dialogue/lore_fragments/town_18_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "eaf24cf38fc3a6a8e0459e7bca50755653319f2676c1054ba8d761a8273ddf8c"
+    },
+    {
+      "bytes": 361128,
+      "path": "compiled_library/dialogue/lore_fragments/town_19_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "414476da445c535e94ac91ac67bef30452baa0a77b061d546a161306275f9703"
+    },
+    {
+      "bytes": 361716,
+      "path": "compiled_library/dialogue/lore_fragments/town_20_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "62d239b5a1de1c7716a8699af92fd83a4c402c691b368bb66ab9b0e916d7ac16"
+    },
+    {
+      "bytes": 358498,
+      "path": "compiled_library/dialogue/lore_fragments/town_21_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "15919a5381bf7ce7d52370624eaa26dbde68148cd55c37a556adb2b08c766cc7"
+    },
+    {
+      "bytes": 360789,
+      "path": "compiled_library/dialogue/lore_fragments/town_22_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "9fc52127639140a0004db46e66ff40baff8299877e6864625ca685c7748fc364"
+    },
+    {
+      "bytes": 362160,
+      "path": "compiled_library/dialogue/lore_fragments/town_23_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "453ea3be183d0cdd7068ea2396e39b0172253f55fe7521278aa35599a02fdda2"
+    },
+    {
+      "bytes": 361674,
+      "path": "compiled_library/dialogue/lore_fragments/town_24_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "6bf3bd36687cde517fa18c915a17ec757ab3961f46ea50d3ffcf8a810aa8200c"
+    },
+    {
+      "bytes": 368304,
+      "path": "compiled_library/dialogue/lore_fragments/town_25_local_voice_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "e453907cf4557996f7081133216271600dddd1f218c87c9b97a0997e9835a22e"
+    },
+    {
+      "bytes": 427513,
+      "path": "compiled_library/dialogue/relationship_lines/town_01_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "6200a1453bfb9e7d4c5589d3a52abce0158b3bcaa0a0d131ae09d929958bab33"
+    },
+    {
+      "bytes": 427366,
+      "path": "compiled_library/dialogue/relationship_lines/town_02_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "2576b5714abe3c43ea4885d88d30420656d32ae3c885820ec044c0b022f3f56c"
+    },
+    {
+      "bytes": 427318,
+      "path": "compiled_library/dialogue/relationship_lines/town_03_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "607eaf4fc53550300be61d6f4b9956145274beca4e65811052cf8b4cc65f80ae"
+    },
+    {
+      "bytes": 425366,
+      "path": "compiled_library/dialogue/relationship_lines/town_04_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "cce8640f09ec2a3ef061bcc456f3b45fa296afe68eb475a227f9f09887396aaa"
+    },
+    {
+      "bytes": 427485,
+      "path": "compiled_library/dialogue/relationship_lines/town_05_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "d7f1c60e28578b6dc88df954d8b82dbc8c3b883b459d849814f32a0e1f87f7f3"
+    },
+    {
+      "bytes": 427365,
+      "path": "compiled_library/dialogue/relationship_lines/town_06_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "81215cd65169ef577324ea64c2fd035a8f48e939a96d8fcd8aba407b300db954"
+    },
+    {
+      "bytes": 426124,
+      "path": "compiled_library/dialogue/relationship_lines/town_07_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "6c83a380e81f9325625cd4fd199ff0ca8129f835900767dcae887b2a05b575e4"
+    },
+    {
+      "bytes": 427407,
+      "path": "compiled_library/dialogue/relationship_lines/town_08_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "0d72129f4a5164183abb9d0d3cc73261002116457eb5566122e38ee2e073df4a"
+    },
+    {
+      "bytes": 428715,
+      "path": "compiled_library/dialogue/relationship_lines/town_09_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "c6082c2bf7086fb3a2f14a6a1929b8da76e28672e944956bfd46239a09371ecd"
+    },
+    {
+      "bytes": 428050,
+      "path": "compiled_library/dialogue/relationship_lines/town_10_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "6580dc634a38521f2e7701a81a17e375ee841e39af20368a3ab7af2d735ca609"
+    },
+    {
+      "bytes": 427474,
+      "path": "compiled_library/dialogue/relationship_lines/town_11_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "ff4daf95881594fd062b20e1b35625cbfb095000ed0085920d5619ebecf560bd"
+    },
+    {
+      "bytes": 426656,
+      "path": "compiled_library/dialogue/relationship_lines/town_12_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "93939494e37b583675a36fde4084f6dacfc3353c2cab9ef0159b3aa246594c1d"
+    },
+    {
+      "bytes": 426946,
+      "path": "compiled_library/dialogue/relationship_lines/town_13_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "5cddfe010670f6967b30ec80e88fe4564059fcedd6fc454d2bc964bd589090a1"
+    },
+    {
+      "bytes": 427788,
+      "path": "compiled_library/dialogue/relationship_lines/town_14_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "e0fe212f43bf465d65c43e07d99bb9523b4901ecec7b8f647520f229d7cb57b6"
+    },
+    {
+      "bytes": 427610,
+      "path": "compiled_library/dialogue/relationship_lines/town_15_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "620c247b833901c90582af5683d824e8865bf7a5399876809fe81784ebc6ca40"
+    },
+    {
+      "bytes": 428458,
+      "path": "compiled_library/dialogue/relationship_lines/town_16_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "bfe24b0773d0e2f00f738950b29a4ce52e1b16287cd829df5ce76f361b91d553"
+    },
+    {
+      "bytes": 426725,
+      "path": "compiled_library/dialogue/relationship_lines/town_17_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "e8f8df48fbf3775c915a3b47fb11118df1181c721a7e7e0c344d455d10de532b"
+    },
+    {
+      "bytes": 425682,
+      "path": "compiled_library/dialogue/relationship_lines/town_18_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "d5a7c2c5fdae058c1729b8145d7c1b8decaa48761a82cdbd7f2b6a774ea41591"
+    },
+    {
+      "bytes": 424835,
+      "path": "compiled_library/dialogue/relationship_lines/town_19_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "a9445f2329c41767c5734228a2a8a0f40e912f85e2f427ccd17a5c485e745d43"
+    },
+    {
+      "bytes": 427636,
+      "path": "compiled_library/dialogue/relationship_lines/town_20_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "6a5e3694d8cd2fc641fc495a7a971cfe78585fcff8a2ce915f4f57ffd64d29c7"
+    },
+    {
+      "bytes": 424962,
+      "path": "compiled_library/dialogue/relationship_lines/town_21_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "4be73cef19b913b9e13a42293ec24a4eb50698648365a6dc9c9dac24f6b931c0"
+    },
+    {
+      "bytes": 428816,
+      "path": "compiled_library/dialogue/relationship_lines/town_22_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "b91802b40f4cce5637bb5b6de50ce8bf8addb93418d7d7f2dd41a579ad05c19a"
+    },
+    {
+      "bytes": 426812,
+      "path": "compiled_library/dialogue/relationship_lines/town_23_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "b274637d76b781ff85e972b7989df800a9b27acb66fc6da53ee24c2e61d7300d"
+    },
+    {
+      "bytes": 426213,
+      "path": "compiled_library/dialogue/relationship_lines/town_24_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "a399ed38769df1e36fd4432843c104efe32314de6d8f2123f19c42d44886c882"
+    },
+    {
+      "bytes": 428275,
+      "path": "compiled_library/dialogue/relationship_lines/town_25_npc_dialogue_valdoth_content_0_3_0.jsonl",
+      "sha256": "78bc61a886dd8dddb97fd957c2bebe729422664c6f8d5a50a3c0c7c2209fae55"
+    },
+    {
+      "bytes": 78919,
+      "path": "compiled_library/dungeons/dungeon_01/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "283fe04ee05c35598d578e10cc67167a068fa31c8e3e4b6626faf3c9a72cfabb"
+    },
+    {
+      "bytes": 119793,
+      "path": "compiled_library/dungeons/dungeon_01/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c65bdad341a465598d9d38545771843c7cc83db7dc80fd7a364d90bcb4b30c24"
+    },
+    {
+      "bytes": 54070,
+      "path": "compiled_library/dungeons/dungeon_01/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "fdf30212c370ebf2af8a9c7a105e6c41c0baad28956a874e45e47dc8611c5127"
+    },
+    {
+      "bytes": 1517993,
+      "path": "compiled_library/dungeons/dungeon_01/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "1b767f04c56427af27262803e681fde55cd2090a49d847c0c8baba2303174f58"
+    },
+    {
+      "bytes": 77969,
+      "path": "compiled_library/dungeons/dungeon_02/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "cba232a4246fd909dafdd5302d3ad5a8e0e3febcfe4ee624e8e182478c4470cf"
+    },
+    {
+      "bytes": 118463,
+      "path": "compiled_library/dungeons/dungeon_02/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "553e62261177a3ec338c1c52b0d73227cebce5d8cdcba6ad9620ec3689d4ea93"
+    },
+    {
+      "bytes": 51963,
+      "path": "compiled_library/dungeons/dungeon_02/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "89b8ba4ccb4b4dd7e66cceaea6d0a5a57206d89ed5d03f7d417e66ecce4fbbd8"
+    },
+    {
+      "bytes": 1471052,
+      "path": "compiled_library/dungeons/dungeon_02/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "44b0177e9c9bd01b87f890502bf77d98874ecf1843779839912e9675cee977e5"
+    },
+    {
+      "bytes": 77234,
+      "path": "compiled_library/dungeons/dungeon_03/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c24876a768a6807b5f6d7df671a1912f02e8f354b743b317e7791c9033324af7"
+    },
+    {
+      "bytes": 117382,
+      "path": "compiled_library/dungeons/dungeon_03/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "94bc28db2b6a488576244a37eba3197acab87e6ef0e7449aa5e542ea8a462c01"
+    },
+    {
+      "bytes": 51090,
+      "path": "compiled_library/dungeons/dungeon_03/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "c94ffd1f2cdc43e1dccd1a38a3176a85862618bae6f442422a4f13687823f658"
+    },
+    {
+      "bytes": 1446402,
+      "path": "compiled_library/dungeons/dungeon_03/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "566814fd0ac725ed6120083734d0ffdf201a6b2656bc85a3d67eedc93550c3f6"
+    },
+    {
+      "bytes": 77426,
+      "path": "compiled_library/dungeons/dungeon_04/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "3ecfae4c15c796571c8851bfa208d7dc066b0e06321e20ddcf3a2e8de8338496"
+    },
+    {
+      "bytes": 118021,
+      "path": "compiled_library/dungeons/dungeon_04/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "e506e7590d15206580d17869fbbd156733d99bea5267ceed810cf1f266305833"
+    },
+    {
+      "bytes": 51627,
+      "path": "compiled_library/dungeons/dungeon_04/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "abc9f39e80325eade08670e03a824515a77ed696a7095f643a9cc3a272571c03"
+    },
+    {
+      "bytes": 1459800,
+      "path": "compiled_library/dungeons/dungeon_04/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "84a0f7e3e303080fb51a46f3fbcd01adb91ba265b3753421e2550058ace20f1c"
+    },
+    {
+      "bytes": 77331,
+      "path": "compiled_library/dungeons/dungeon_05/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "d543cead09d4ddede5efd66a7d47d307ea7fdc23759d39a70c2fae0262d3b406"
+    },
+    {
+      "bytes": 117660,
+      "path": "compiled_library/dungeons/dungeon_05/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ecee61edc9b4efcd356d755056da46b5bad4dd3d70aabfe67f920c7ab74aa1dc"
+    },
+    {
+      "bytes": 51230,
+      "path": "compiled_library/dungeons/dungeon_05/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "6ad71fc620be964a4790aa42e0dbbeb0f8588191ed74797d6d0f185d16db7b9c"
+    },
+    {
+      "bytes": 1462211,
+      "path": "compiled_library/dungeons/dungeon_05/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "a3afd2ca4d23899ff04ef2916df86d1a42ff56b6279f68eaf62b6a786009611a"
+    },
+    {
+      "bytes": 77305,
+      "path": "compiled_library/dungeons/dungeon_06/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "34d7d019d6ee4f64f282ec0ed634872d481ce4c1ed2f0debfdf791882cceea3d"
+    },
+    {
+      "bytes": 117722,
+      "path": "compiled_library/dungeons/dungeon_06/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "43c69f2decee61ec32df13c49219111f546bf7ab3035a051040679e028b25b3d"
+    },
+    {
+      "bytes": 51498,
+      "path": "compiled_library/dungeons/dungeon_06/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "1d69b88b572b97a7c7064ccd2cb5c4de443cbc1074965ccd23d46919f9512e7f"
+    },
+    {
+      "bytes": 1448015,
+      "path": "compiled_library/dungeons/dungeon_06/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "1a74f6292249c5bfe5e1163181f8b3d96129a7eee2bb53f0e6cf99f4b09a9276"
+    },
+    {
+      "bytes": 77392,
+      "path": "compiled_library/dungeons/dungeon_07/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "82c30a1408def23e69bc0553f4dc294bee0c4043860a140bc8f0031e8d77e91f"
+    },
+    {
+      "bytes": 118322,
+      "path": "compiled_library/dungeons/dungeon_07/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "007b13b504fa1d503aa428da5833fa56af416058a3ce752772daaef42a932575"
+    },
+    {
+      "bytes": 51129,
+      "path": "compiled_library/dungeons/dungeon_07/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "162223b71fc0cd5c4efa6237a9869587a39a1b85f0accf8eba943f7cca2cd4cf"
+    },
+    {
+      "bytes": 1428690,
+      "path": "compiled_library/dungeons/dungeon_07/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "47d121993b698bc69bd8e9c4c90a03c20bc0f9b21d615329d48bb0567ce44b67"
+    },
+    {
+      "bytes": 77087,
+      "path": "compiled_library/dungeons/dungeon_08/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "2548b2bef72f73d0d25630bc427c5603771a801e179ba4372bedde68d6b8bd93"
+    },
+    {
+      "bytes": 117648,
+      "path": "compiled_library/dungeons/dungeon_08/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "1caf728f4b8aa34a7eab7b4b90601357b232d63bcacbdf65e9395fd2b1160696"
+    },
+    {
+      "bytes": 50972,
+      "path": "compiled_library/dungeons/dungeon_08/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "98690c69717937567d1923bd0f5d7bc07a8696f2e6360201c79ce8c43fced81e"
+    },
+    {
+      "bytes": 1449897,
+      "path": "compiled_library/dungeons/dungeon_08/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "28d373880748e11de6431646e299b4ed66b4350447e64cc74ef909e4ae11d764"
+    },
+    {
+      "bytes": 78032,
+      "path": "compiled_library/dungeons/dungeon_09/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "3a1554f2e7a617dff3c57fd0903dc13c46fed503c45e6fd5bf03fe1a0ada3648"
+    },
+    {
+      "bytes": 119040,
+      "path": "compiled_library/dungeons/dungeon_09/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "566a2aae7d4e3bd3a8511324199ee9acac56c23cd4338884160a1e4543fc7c79"
+    },
+    {
+      "bytes": 51864,
+      "path": "compiled_library/dungeons/dungeon_09/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "714819e3e85aa8c496940bfabe537f6920794fcf768373e517e60eb6233c347e"
+    },
+    {
+      "bytes": 1461461,
+      "path": "compiled_library/dungeons/dungeon_09/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "2ffe592a8eae6ecff918046e9ec746c1119e74b0b3129dffc27dda452c60d397"
+    },
+    {
+      "bytes": 76723,
+      "path": "compiled_library/dungeons/dungeon_10/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "6b3b8b9e029ed8a3fa567cd2f11f96c5944062c68cd21c296e866053a0affccb"
+    },
+    {
+      "bytes": 116888,
+      "path": "compiled_library/dungeons/dungeon_10/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "9f1a51cc06b3b18f0d7fbf979492dc3ea01f7f1bc79e31ffdac41006e45c13b3"
+    },
+    {
+      "bytes": 51199,
+      "path": "compiled_library/dungeons/dungeon_10/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "c842cc8c7e1251a0e1c822f48dec5b88aad26b02ae7f3d729171d44e994bc710"
+    },
+    {
+      "bytes": 1444497,
+      "path": "compiled_library/dungeons/dungeon_10/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "12452adf0634b22ddcf9f6885383345ae630ca31ad5249585466f812369625b0"
+    },
+    {
+      "bytes": 76821,
+      "path": "compiled_library/dungeons/dungeon_11/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "3e050d608300c16d54dee7b7f26c07313f0d174daa2e30096aff1eb68c314e6a"
+    },
+    {
+      "bytes": 116963,
+      "path": "compiled_library/dungeons/dungeon_11/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "07bd500a36416728e8a845a5d4c562b94c54a1e0388a7cce8d6e38bf7ddcb7f4"
+    },
+    {
+      "bytes": 51358,
+      "path": "compiled_library/dungeons/dungeon_11/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "70bd27953b67f5d0d6e8f97a618e0c512c3b68d17f030ff4cbc6ede65bc0cfd3"
+    },
+    {
+      "bytes": 1450342,
+      "path": "compiled_library/dungeons/dungeon_11/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "a832f48fa5853e28cf9b9e6bc1be87cdd64243119d7baa751fff84ba1f963776"
+    },
+    {
+      "bytes": 78173,
+      "path": "compiled_library/dungeons/dungeon_12/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "b9564a163b995d8732b4db0aeaf1849e3fd7018980cd455ea02f1757192bcafd"
+    },
+    {
+      "bytes": 119096,
+      "path": "compiled_library/dungeons/dungeon_12/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ec6fce5ddcd5e311c3ed33a9ebf82f13ff172cd9acce0504519af5994654bd94"
+    },
+    {
+      "bytes": 52070,
+      "path": "compiled_library/dungeons/dungeon_12/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "30625cb3d251d12e98523271a9042ea2dec0ae053faeb31b0ed9cefbbdb448cb"
+    },
+    {
+      "bytes": 1474425,
+      "path": "compiled_library/dungeons/dungeon_12/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "f93582b94f330b32da03868055184af5606d148e923e64e5f04bdefb1899d61e"
+    },
+    {
+      "bytes": 77509,
+      "path": "compiled_library/dungeons/dungeon_13/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "bdbb80c4d0cfd66aa086acb62b030cb912ec940e0264c49a4d31080f667eb590"
+    },
+    {
+      "bytes": 118312,
+      "path": "compiled_library/dungeons/dungeon_13/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ab470a73ee62a6db470f6bdbd08e67644dbaa40fda79bc3508e0b458c1875020"
+    },
+    {
+      "bytes": 52200,
+      "path": "compiled_library/dungeons/dungeon_13/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "3f83eb6edf3fd7558840740c75ec8bc9c03b9e402b0c38c8104f718ae4fea844"
+    },
+    {
+      "bytes": 1463609,
+      "path": "compiled_library/dungeons/dungeon_13/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "f4060c006a879d0dcdfd44c801874887300bdc15e19a50e222527deb77d3c992"
+    },
+    {
+      "bytes": 77006,
+      "path": "compiled_library/dungeons/dungeon_14/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "3ce55b739cafa2f1c61535430b9d830ae64a392a5b49d83b34a1f53fdde962eb"
+    },
+    {
+      "bytes": 117435,
+      "path": "compiled_library/dungeons/dungeon_14/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "0e6e40425a33974476db568e1c3e447210990a4f63dab0a83e564ecd3a49a71f"
+    },
+    {
+      "bytes": 51104,
+      "path": "compiled_library/dungeons/dungeon_14/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "99e8406279e78c51ac9b5a2ac09effbe615bfdf7e5c50e41035d4d456637d432"
+    },
+    {
+      "bytes": 1453657,
+      "path": "compiled_library/dungeons/dungeon_14/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "2b35ba6eeb948bd85910abd61624e6ed3bc6f0b4039ff0f22407caec859d127e"
+    },
+    {
+      "bytes": 77201,
+      "path": "compiled_library/dungeons/dungeon_15/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "b4efde9056d2ade574677dbd9c9b5eb541179fc74cfafb2f87b93f97587201d6"
+    },
+    {
+      "bytes": 117828,
+      "path": "compiled_library/dungeons/dungeon_15/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "afb3242e6bb963410c83884304c06ff6d7c9faad2be864ebad0d24f2d476a72c"
+    },
+    {
+      "bytes": 50997,
+      "path": "compiled_library/dungeons/dungeon_15/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "5242e290f72d86b7cbc75754fdf711f490f80c42eb2e3cae00d163836708bc23"
+    },
+    {
+      "bytes": 1443018,
+      "path": "compiled_library/dungeons/dungeon_15/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "94744bbb3d1af2a87d7a1276061e0bc51b3f39ea572325332f24b17cb98fb54c"
+    },
+    {
+      "bytes": 75864,
+      "path": "compiled_library/dungeons/dungeon_16/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "3427194f71baaf40def0b1f7d99c70c665ba0610ac5e1027c7959fc38594d7f8"
+    },
+    {
+      "bytes": 115910,
+      "path": "compiled_library/dungeons/dungeon_16/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c6076ac203cc04cf008b9745fd153c9bc297ddbb4bfc2b7815ec06a407cdcab9"
+    },
+    {
+      "bytes": 49883,
+      "path": "compiled_library/dungeons/dungeon_16/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "b61d020b723d4eac71b2f248557ec4c99f0b858bc1358e9a6ee3dd53e2ff6132"
+    },
+    {
+      "bytes": 1419679,
+      "path": "compiled_library/dungeons/dungeon_16/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "ddc0b5fce1b72f31a4778e41aac7692fb57462053b756ee7043f04c0f985c17d"
+    },
+    {
+      "bytes": 76474,
+      "path": "compiled_library/dungeons/dungeon_17/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "10a15fa6cc8116655bcdbe808cf04dc06833461d4df84b435dce6469ddabf710"
+    },
+    {
+      "bytes": 116659,
+      "path": "compiled_library/dungeons/dungeon_17/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "4f500fc1db119dad47c2e1f2ae215a46384503be7d39fbfe15061725807e410e"
+    },
+    {
+      "bytes": 50374,
+      "path": "compiled_library/dungeons/dungeon_17/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "35fe644782b5cc9d94a385b5b753e0f1202942d8627102fd682598be8b749e20"
+    },
+    {
+      "bytes": 1442557,
+      "path": "compiled_library/dungeons/dungeon_17/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "9ffa4e2356486c5f65c8de7ec7a2bb66ab91d5a811b4cb3e2d6a8f4da6490c9a"
+    },
+    {
+      "bytes": 76074,
+      "path": "compiled_library/dungeons/dungeon_18/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "b1d63d753e57765d3d9d4aa6f23f293b8c8bcf5fe66951d387eaa98d608e494b"
+    },
+    {
+      "bytes": 116056,
+      "path": "compiled_library/dungeons/dungeon_18/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "507dbcc9224fb0a75f70d75f6cc2ffbb689e63ded8c9d4a19f021cf62bfeb227"
+    },
+    {
+      "bytes": 50586,
+      "path": "compiled_library/dungeons/dungeon_18/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "a00cca785b244167add56eb394f6f4bebbd62241ae791da7eb17782c1832d4f8"
+    },
+    {
+      "bytes": 1437405,
+      "path": "compiled_library/dungeons/dungeon_18/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "c6f1af8e8d51b8b6fed0ea5d1df7e65c4439c57da2c0de60124c774b53840ed4"
+    },
+    {
+      "bytes": 76694,
+      "path": "compiled_library/dungeons/dungeon_19/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "9553774d1c1450cb288129a482e191b97b69d042ecdb849b598b7f5ae15f6d68"
+    },
+    {
+      "bytes": 117024,
+      "path": "compiled_library/dungeons/dungeon_19/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "3ba68efd4b60386a85f20f168b475352ef46d63bbde63b9ba88847a286a2519c"
+    },
+    {
+      "bytes": 50787,
+      "path": "compiled_library/dungeons/dungeon_19/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "87fafaa54e14eb4c5a2efede4d02d5f78489f0143b6a75e63d9ff61f3032afa2"
+    },
+    {
+      "bytes": 1430198,
+      "path": "compiled_library/dungeons/dungeon_19/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "b734fe9bad4247055806403a7f79bf481dc0e099e9c67ca287de102368c9a0a1"
+    },
+    {
+      "bytes": 76816,
+      "path": "compiled_library/dungeons/dungeon_20/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "0acc7cbc48a4df7fda7ab599a2ac38a909c1e1a631e0913701548b2e5271d7a6"
+    },
+    {
+      "bytes": 117168,
+      "path": "compiled_library/dungeons/dungeon_20/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "af97841c7a42fffdbace6a70620d441d7c26e6d78ef8b17c59bc8790b5f43580"
+    },
+    {
+      "bytes": 50831,
+      "path": "compiled_library/dungeons/dungeon_20/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "6e2d0ae4c749e6989918606a0c443220b06b61589ad7bb9c9093a107a94bc06c"
+    },
+    {
+      "bytes": 1456281,
+      "path": "compiled_library/dungeons/dungeon_20/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "647b949ae1ca750b12f2045c57c885e7b7e7938a4b59d2a76f808b52361c24ce"
+    },
+    {
+      "bytes": 76208,
+      "path": "compiled_library/dungeons/dungeon_21/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "299261a875b8dd4b238aacf336b37d716011b406217395e8ae79d1875870cea4"
+    },
+    {
+      "bytes": 116371,
+      "path": "compiled_library/dungeons/dungeon_21/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "e181123d232b0ae250a23e2d062db5b28a7b0562154f6eef3a02af0df065b3b9"
+    },
+    {
+      "bytes": 50626,
+      "path": "compiled_library/dungeons/dungeon_21/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "b1d90bf4cc555f0986f69dff5a7ab72b2c793e0a39ef4bc52182130af67ce79e"
+    },
+    {
+      "bytes": 1437812,
+      "path": "compiled_library/dungeons/dungeon_21/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "1f8aff07819860f473220224ba69a8b2b5db3ebcad2ffbda4b3129f64c6bc601"
+    },
+    {
+      "bytes": 77950,
+      "path": "compiled_library/dungeons/dungeon_22/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c4f1e0dfd100216d217e9a27104f8d8259c4b2b6a12ca76910bfbf02c99b85ef"
+    },
+    {
+      "bytes": 118648,
+      "path": "compiled_library/dungeons/dungeon_22/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "b1e47d7f41113a86febe2704cef1e3206bd3bb7a6233f1a4330bfc1c50b3fa36"
+    },
+    {
+      "bytes": 51740,
+      "path": "compiled_library/dungeons/dungeon_22/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "347265f6ff6654f5333e847536f8fe1dd261b10e3bdd59ad2851c34ba5aff784"
+    },
+    {
+      "bytes": 1448212,
+      "path": "compiled_library/dungeons/dungeon_22/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "32ac79881dc139113e00b7cddac67b5068e04974aa0bb0a91ef625fb88a94c14"
+    },
+    {
+      "bytes": 78131,
+      "path": "compiled_library/dungeons/dungeon_23/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "65709defec6bd0a8da1a66b066e43e1e4c481ee9f158eaafa80e7910e02a8eee"
+    },
+    {
+      "bytes": 118885,
+      "path": "compiled_library/dungeons/dungeon_23/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "4c8eceb51783a2304d360a2d0bc8ecfed29836a485ceedc29654b25ce8580ac4"
+    },
+    {
+      "bytes": 52459,
+      "path": "compiled_library/dungeons/dungeon_23/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "1204f8fe5b2799255244a101d4b04e15d0a601416d532764282b9f26a8f0cecf"
+    },
+    {
+      "bytes": 1478578,
+      "path": "compiled_library/dungeons/dungeon_23/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "5b1d23813d2b1f3ab501d404ee3a10de7ec0b743b2f4a2c61ab5abb28b791b66"
+    },
+    {
+      "bytes": 77143,
+      "path": "compiled_library/dungeons/dungeon_24/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "eff86a0a51d582fd595148b649450baedb1aa5d0dc2aeae7e9c5e585921b894e"
+    },
+    {
+      "bytes": 117608,
+      "path": "compiled_library/dungeons/dungeon_24/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "fde81c9761ecc8eeb5a5f6e887a31d9145a2f6bd8396bb1a0a997ca786c9b701"
+    },
+    {
+      "bytes": 51500,
+      "path": "compiled_library/dungeons/dungeon_24/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "057ad07c27a85cb214c312d9a897b0608253a2077ba7fe7e570ea399e03c6c24"
+    },
+    {
+      "bytes": 1464093,
+      "path": "compiled_library/dungeons/dungeon_24/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "b66276e81d0957ffdcaac6dfca04f62bb9202bb04c3715181ae264bf93425556"
+    },
+    {
+      "bytes": 78444,
+      "path": "compiled_library/dungeons/dungeon_25/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "23bace2a57f482538095abdb5d1d94d03a71d47f450282e3871ca9ff50468ec0"
+    },
+    {
+      "bytes": 118647,
+      "path": "compiled_library/dungeons/dungeon_25/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "675b57cb283ba8cb5de1b7103d4636a657f4fc5604fc9f38b814e761fe4ff6f3"
+    },
+    {
+      "bytes": 52387,
+      "path": "compiled_library/dungeons/dungeon_25/local_vocabulary/pass_06_boss_lineages_valdoth_content_0_7_0.jsonl",
+      "sha256": "e492b7b314fb08705a188ec7a692106c4f1910e686ce1683b3bb9edb78053983"
+    },
+    {
+      "bytes": 1475584,
+      "path": "compiled_library/dungeons/dungeon_25/local_vocabulary/pass_06_tactical_ecology_valdoth_content_0_7_0.jsonl",
+      "sha256": "770c335803c862ab8a22d22cfeae4b0cd6d6da066eaa841b2c186866af171b32"
+    },
+    {
+      "bytes": 236279,
+      "path": "compiled_library/enemy/archetypes/enemy_pack_valdoth_content_0_2_0.jsonl",
+      "sha256": "fa827675be2e8743d7e3462dae9e97cd2e83bc88b953208250352a7181b37291"
+    },
+    {
+      "bytes": 4096906,
+      "path": "compiled_library/enemy/archetypes/pass_06_enemy_archetypes_valdoth_content_0_7_0.jsonl",
+      "sha256": "88f8c36158bf8dd4fac7dadb229cc464389cc0a06a3c28d3b5379b332f096eb7"
+    },
+    {
+      "bytes": 109525,
+      "path": "compiled_library/enemy/behaviors/enemy_behavior_pack_valdoth_content_0_2_0.jsonl",
+      "sha256": "34762f42ddedccb29076622c10e3cc7da49323770ffe5283f57cae47d78390b9"
+    },
+    {
+      "bytes": 2004035,
+      "path": "compiled_library/enemy/behaviors/pass_06_enemy_behaviors_valdoth_content_0_7_0.jsonl",
+      "sha256": "ea2eaedd832c7ec1ff685fd35f2808e934897fa50023c6ddb43595bcfea52ff8"
+    },
+    {
+      "bytes": 222182,
+      "path": "compiled_library/enemy/difficulty_profiles/pass_06_difficulty_profiles_valdoth_content_0_7_0.jsonl",
+      "sha256": "647eb5c71ec1862eb6ec397b5a6545bffb06b341a2db920e447f41aea6c2ecd3"
+    },
+    {
+      "bytes": 95126,
+      "path": "compiled_library/enemy/elite_modifiers/enemy_modifier_pack_valdoth_content_0_2_0.jsonl",
+      "sha256": "534aedd6600acef58de55df174efe355f125429fb141aa6a93ae887505b28a48"
+    },
+    {
+      "bytes": 1090540,
+      "path": "compiled_library/enemy/elite_modifiers/pass_06_enemy_modifiers_valdoth_content_0_7_0.jsonl",
+      "sha256": "7858cc8d5f2a4d4ac3dafa5edea51bc893ff7966c0385d2603fec1717fa97aac"
+    },
+    {
+      "bytes": 219720,
+      "path": "compiled_library/enemy/spawn_rules/enemy_spawn_pack_valdoth_content_0_2_0.jsonl",
+      "sha256": "a27e3ecc6d7c2a91597a15a950f44b375a3bdf6f8fdc117a8300c9c0c8293886"
+    },
+    {
+      "bytes": 629135,
+      "path": "compiled_library/enemy/spawn_rules/pass_06_spawn_synergy_valdoth_content_0_7_0.jsonl",
+      "sha256": "0361d158f5811b1c0b959dd00beebe481ce166a24473b392cab916167e636e8e"
+    },
+    {
+      "bytes": 558101,
+      "path": "compiled_library/item/base_items/item_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "934a317eed59545a7723fba0951155c07f0b767e628d61ba34e16d6e4ea12008"
+    },
+    {
+      "bytes": 5171579,
+      "path": "compiled_library/item/pass_04_item_components_valdoth_content_0_5_0.jsonl",
+      "sha256": "935c11316c9809fe672df07b75dc82922ecc89053dc8ebcb365d112955fc7660"
+    },
+    {
+      "bytes": 8062554,
+      "path": "compiled_library/item/pass_04_item_definitions_valdoth_content_0_5_0.jsonl",
+      "sha256": "27c30509aabcd06d090c9d00b0a31a00d75e785343196e1751c0c81684cc0b4c"
+    },
+    {
+      "bytes": 8376,
+      "path": "compiled_library/names/epithets/naming_seed_valdoth_content_0_2_0.jsonl",
+      "sha256": "9cc543d882313301d1e1be0f745eea8719477e38704e9bde99631b897d1c2d01"
+    },
+    {
+      "bytes": 66708,
+      "path": "compiled_library/names/given_names/naming_seed_valdoth_content_0_2_0.jsonl",
+      "sha256": "88350ce3ae9e5eee7bb9b221b83a3d09b2651d1d954e7622805f36d6c1d5e0be"
+    },
+    {
+      "bytes": 10237483,
+      "path": "compiled_library/names/pass_03_culture_names_valdoth_content_0_4_0.jsonl",
+      "sha256": "cf4e98e7433c8b5bd5bbf3b00adfb6a31b22b5836e5be3cc0d7b7c8804499d20"
+    },
+    {
+      "bytes": 42128,
+      "path": "compiled_library/names/surnames/naming_seed_valdoth_content_0_2_0.jsonl",
+      "sha256": "bf14fcca4e7ea8c783e2cc811ea7cfad1ec1812dffb5cafef1e9e40c71bad2c2"
+    },
+    {
+      "bytes": 8140,
+      "path": "compiled_library/names/titles/naming_seed_valdoth_content_0_2_0.jsonl",
+      "sha256": "5f965afdc4e2d810fe3f5d113e14cfe43d3465fa643012569e1787c7fd4ebd37"
+    },
+    {
+      "bytes": 10597,
+      "path": "compiled_library/names/toponyms/naming_seed_valdoth_content_0_2_0.jsonl",
+      "sha256": "7ff376e9c95199273347de312cd592c34ea33529a8461f876424fbc5800a7b65"
+    },
+    {
+      "bytes": 4099608,
+      "path": "compiled_library/npc/pass_03_npc_components_valdoth_content_0_4_0.jsonl",
+      "sha256": "452125923e268d314342b059ac2516b4de6103ff172d34ef4eaca6101d2db4eb"
+    },
+    {
+      "bytes": 18131553,
+      "path": "compiled_library/npc/pass_07_people_society_valdoth_content_0_8_0.jsonl",
+      "sha256": "f53c661618a5842a51d00ab61cb9a8081d588201e2901adf33b875d9fee7330e"
+    },
+    {
+      "bytes": 4273790,
+      "path": "compiled_library/presentation/pass_08_presentation_semantics_valdoth_content_0_9_0.jsonl",
+      "sha256": "bed9d43b5da29714a856e14b8a2aee1e8f6c255e9c4022979059d42ea404d682"
+    },
+    {
+      "bytes": 5154800,
+      "path": "compiled_library/quest/pass_03_causal_stages_valdoth_content_0_4_0.jsonl",
+      "sha256": "6413e1517d7665adc13e2897e4c7075a2fcc765de1cdf195e2ec47763683ab00"
+    },
+    {
+      "bytes": 3450961,
+      "path": "compiled_library/quest/pass_08_consequence_chains_valdoth_content_0_9_0.jsonl",
+      "sha256": "f008b388d9456bd8a326394c97ff3feaac3c473b14d5f574065248c45da7c1c9"
+    },
+    {
+      "bytes": 55786,
+      "path": "compiled_library/quest/premises/dungeon_01_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "b289a3df13e772368e8d1fadcfde1d9195f2a120eb0dfd219d8d4248031ca476"
+    },
+    {
+      "bytes": 55641,
+      "path": "compiled_library/quest/premises/dungeon_02_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "b009228cde39ef280492040bdaec798a1bf85235566ad54ef95519c71e2973ed"
+    },
+    {
+      "bytes": 55582,
+      "path": "compiled_library/quest/premises/dungeon_03_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "c1cdc47e8aa1bda61fbaad1aa1127e63a4bee939dbda371a3a16943b8b23fb71"
+    },
+    {
+      "bytes": 55734,
+      "path": "compiled_library/quest/premises/dungeon_04_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "13df1175cf8db846ffcdecaefbc038da37cb9e4f5292cbaf9dacfdb65e38002b"
+    },
+    {
+      "bytes": 55634,
+      "path": "compiled_library/quest/premises/dungeon_05_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "cd38775398a155d82215bda1621d7296d667feeca0dc6cc7d713f2cd987b6c49"
+    },
+    {
+      "bytes": 55686,
+      "path": "compiled_library/quest/premises/dungeon_06_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "af15eb0f05a88f94f600798825a9c511913447d426bb23d058e71e76156abcb2"
+    },
+    {
+      "bytes": 55637,
+      "path": "compiled_library/quest/premises/dungeon_07_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "9ce4d08fc85545b7a7c76531b024ce69fad1962cce7546c4c19023f661c394e0"
+    },
+    {
+      "bytes": 55593,
+      "path": "compiled_library/quest/premises/dungeon_08_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "f07f322eca9c809c822f24ad194730481a68f4187409d23871632f6d2c823be7"
+    },
+    {
+      "bytes": 55705,
+      "path": "compiled_library/quest/premises/dungeon_09_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "539c33efaba45bb8d572b4cd64f96323808e644803d1ee4dfd7a2936f344feea"
+    },
+    {
+      "bytes": 55492,
+      "path": "compiled_library/quest/premises/dungeon_10_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "1e5a32e2285728d2567715a37ddfe3d15b5107a34433b1c890a7ff6f5188df1f"
+    },
+    {
+      "bytes": 55631,
+      "path": "compiled_library/quest/premises/dungeon_11_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "d7f3e24968416347e2ba8f4a9ee87419c8247bad976fc52fc5a1821456577e62"
+    },
+    {
+      "bytes": 55672,
+      "path": "compiled_library/quest/premises/dungeon_12_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "4e9c4c4d83e30767810ae82336293b15018237db7217ed9861e6a343228d2a65"
+    },
+    {
+      "bytes": 55472,
+      "path": "compiled_library/quest/premises/dungeon_13_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "ebade71b62d2a93783bc1bb50a92a067d140be283d152cbba1e2ae25e8e2dd3f"
+    },
+    {
+      "bytes": 55565,
+      "path": "compiled_library/quest/premises/dungeon_14_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "007de22da0a8506f95f845cc2b7bc27f76eedfda0eb539da997defb7ccec60a4"
+    },
+    {
+      "bytes": 55628,
+      "path": "compiled_library/quest/premises/dungeon_15_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "2ef6a0c23e67a3f649ef005691b6ca51e804410400594c64c92460a4e60e6eff"
+    },
+    {
+      "bytes": 55495,
+      "path": "compiled_library/quest/premises/dungeon_16_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "a3c2a7e7736efd21332b8d17d75a0dc1a414be5ea97f7808bbf87cfb0b856ac6"
+    },
+    {
+      "bytes": 55594,
+      "path": "compiled_library/quest/premises/dungeon_17_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "20a4edf0789775e8490a0c4a97958cf4dd1dbc670cedf3e59db8d9dc75151760"
+    },
+    {
+      "bytes": 55418,
+      "path": "compiled_library/quest/premises/dungeon_18_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "a9458bea73d2be1b1ab40e3a5595d7df945a5b676f0e82e12747b59c57853603"
+    },
+    {
+      "bytes": 55481,
+      "path": "compiled_library/quest/premises/dungeon_19_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "caae534aaa1e4a6b10c5f399f5a66d88a3031e6f6f50e1c021318de0b778506f"
+    },
+    {
+      "bytes": 55479,
+      "path": "compiled_library/quest/premises/dungeon_20_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "ae87838ae39b88343ce682a883a857176976002dfb58bd1f4892f70005f75c10"
+    },
+    {
+      "bytes": 55450,
+      "path": "compiled_library/quest/premises/dungeon_21_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "15c429b194db0e9408ce6745893b048343b89696e896fdb071c716b7a8427453"
+    },
+    {
+      "bytes": 55695,
+      "path": "compiled_library/quest/premises/dungeon_22_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "589ed949c90e27290f3372e6f6e5a5dfdedfef323973b9f88dd7c024d817c03c"
+    },
+    {
+      "bytes": 55771,
+      "path": "compiled_library/quest/premises/dungeon_23_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "a2584e55fba59be24cca0860644874495fa94f02fab75c58de84e66e403269fd"
+    },
+    {
+      "bytes": 55407,
+      "path": "compiled_library/quest/premises/dungeon_24_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "bfd895f3ad0a4d1b27bebf0db9d685f281c0614bbd930e64992544f7eb066f6b"
+    },
+    {
+      "bytes": 55783,
+      "path": "compiled_library/quest/premises/dungeon_25_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "5760a787218d49eb2584a1b7507329bc277226d15ddb321b592c764d9c1e020f"
+    },
+    {
+      "bytes": 54715,
+      "path": "compiled_library/quest/premises/town_01_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "20eb977b633a712de90ff968112604c2cf6199e66fd5c9d0202ff10f6c514d28"
+    },
+    {
+      "bytes": 54595,
+      "path": "compiled_library/quest/premises/town_02_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "56db448201e7f82e179553421269fe636d5bff2cfde83ed7600f58321c5b1144"
+    },
+    {
+      "bytes": 54567,
+      "path": "compiled_library/quest/premises/town_03_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "9a3869ba09bacfb6bbd26881873372262ad96a8ede1958f50bd0f6a7cb9e98eb"
+    },
+    {
+      "bytes": 54654,
+      "path": "compiled_library/quest/premises/town_04_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "5f854c1718b1eece2bbcbac3c5184c1a0d40154e27d05114d5057a0acedde9f9"
+    },
+    {
+      "bytes": 54584,
+      "path": "compiled_library/quest/premises/town_05_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "eac1ccdd24c0899eea73ec1cc7f9b95f52484a1ff6df94051cf6daacfc2d8a51"
+    },
+    {
+      "bytes": 54631,
+      "path": "compiled_library/quest/premises/town_06_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "728f93d5eafbf16584b21ed554e7ec6de0a7697b5add1d15e213e1dbb7057d9d"
+    },
+    {
+      "bytes": 54507,
+      "path": "compiled_library/quest/premises/town_07_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "9624711270f7ccd2d8771f72568c271bcee095e409cd3906ccdc2ff73071314f"
+    },
+    {
+      "bytes": 54490,
+      "path": "compiled_library/quest/premises/town_08_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "1e03f31abc046de37290f9394fa92101d51f2a5a128360f4652df9c051eac58e"
+    },
+    {
+      "bytes": 54608,
+      "path": "compiled_library/quest/premises/town_09_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "e4b357e8f514bc8c85bdbaac426c27a462f9419a2520c6f813beebfad9c0b599"
+    },
+    {
+      "bytes": 54402,
+      "path": "compiled_library/quest/premises/town_10_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "fb93b27c6d28843bf681fc7768d01d50145d99c5e21017fa0a5eeb4004162446"
+    },
+    {
+      "bytes": 54573,
+      "path": "compiled_library/quest/premises/town_11_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "b41734350065c8c1f4dfac23c8d45d40fa519b7e7d4a2f537f2333e07595de84"
+    },
+    {
+      "bytes": 54566,
+      "path": "compiled_library/quest/premises/town_12_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "47e282533cfc590af7ccd80cd9bddd4d6d683fdaec554933eb24e8a9ee24e034"
+    },
+    {
+      "bytes": 54364,
+      "path": "compiled_library/quest/premises/town_13_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "413dc47f7378ef0dfe55da148a3ea12c0f49e62bb18773b2c2515ed6aaf0a4e6"
+    },
+    {
+      "bytes": 54489,
+      "path": "compiled_library/quest/premises/town_14_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "110c4500831a6cc05d7138149d9e964c6da0f0b26d6ba59c1e6d21a2080d35d6"
+    },
+    {
+      "bytes": 54510,
+      "path": "compiled_library/quest/premises/town_15_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "da26483ba1c64a38b9a0e1a76fc6b1abdcb7f98bee569b0710cb200f1461c863"
+    },
+    {
+      "bytes": 54387,
+      "path": "compiled_library/quest/premises/town_16_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "a2e5692912c8818f8d2394990c09bdcaa93f368822a983c42fa41ad99d90cf6a"
+    },
+    {
+      "bytes": 54496,
+      "path": "compiled_library/quest/premises/town_17_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "e069b1814d54d646a7c4b98f8f00562dff7671f36f72c7c0404a3b1329af686f"
+    },
+    {
+      "bytes": 54301,
+      "path": "compiled_library/quest/premises/town_18_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "9466cb8c923d19d5786693d52a4063714ffd6ce547c1089068685edc9db885e7"
+    },
+    {
+      "bytes": 54408,
+      "path": "compiled_library/quest/premises/town_19_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "c4064acab21f6863d9c91e8a0093f5a0e136232c29b93adc189b56f6ae7f3fa8"
+    },
+    {
+      "bytes": 54394,
+      "path": "compiled_library/quest/premises/town_20_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "f9ded6a98db2a5ea53d2e2d37916056345226c7f2a40d9efcf954b5c9616d363"
+    },
+    {
+      "bytes": 54369,
+      "path": "compiled_library/quest/premises/town_21_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "6e30af02a4aa00d19292fe8708d735eecd77d0c1a5636aa3da5b9aa6c32d9958"
+    },
+    {
+      "bytes": 54614,
+      "path": "compiled_library/quest/premises/town_22_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "cac5362c5606ed06227169bfd5477a8a34e85c7b229dca94ff6be335fc9b727e"
+    },
+    {
+      "bytes": 54669,
+      "path": "compiled_library/quest/premises/town_23_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "abccb97a8cef620766007d14ca88fbebe559bc8f996e79fcb6eaaeba5da7951d"
+    },
+    {
+      "bytes": 54319,
+      "path": "compiled_library/quest/premises/town_24_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "9ef05371d001e4544bb83b6f765ba94cfc95a5bd57ec1951957d33f92ab7b875"
+    },
+    {
+      "bytes": 54779,
+      "path": "compiled_library/quest/premises/town_25_quest_chains_valdoth_content_0_2_0.jsonl",
+      "sha256": "97843e2246e9b28683ff1b4eb76aec408becd30ff17c87a03b872ac8de1af4a1"
+    },
+    {
+      "bytes": 26139,
+      "path": "compiled_library/regions/region_01/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "00acf1a52b7fb1bdf1f614107955f2856ac8edd9b7d148171d9eb0d8212b3129"
+    },
+    {
+      "bytes": 25856,
+      "path": "compiled_library/regions/region_02/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "d9e02232b073766de75587cee06ab229ce6bbfeebde181cd4a0ebae5ad734000"
+    },
+    {
+      "bytes": 25646,
+      "path": "compiled_library/regions/region_03/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "40136122845c0653bd1fe5d6c6c2d2d7fdde8c8e2624e4d49ea44ad47aedd040"
+    },
+    {
+      "bytes": 25208,
+      "path": "compiled_library/regions/region_04/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "494343036d689432c8cfef307b7b86d416807462caa33de4c565de5a0ce23904"
+    },
+    {
+      "bytes": 25830,
+      "path": "compiled_library/regions/region_05/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "58fbf4dcdcc2f731d6065d36b7c49bac1694d1ed211f192300064aa7ce421878"
+    },
+    {
+      "bytes": 25228,
+      "path": "compiled_library/regions/region_06/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "62bb9a80e909047e8f4c3d8e0e9c5108b7df085f9c39e684f9138ce77973f56e"
+    },
+    {
+      "bytes": 26206,
+      "path": "compiled_library/regions/region_07/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "f9d41cadf83c7a1816f34d0d3f79082d4773d0eb2e009fae509265b011d6e50f"
+    },
+    {
+      "bytes": 25960,
+      "path": "compiled_library/regions/region_08/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "19caab25acb1f85625c68c0110fcc47c45b40d91e334f1c284ab2af234759332"
+    },
+    {
+      "bytes": 25502,
+      "path": "compiled_library/regions/region_09/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "be7b275b317284f6e090696471dde3963371749938882c55c5c3c0e4c3529067"
+    },
+    {
+      "bytes": 25146,
+      "path": "compiled_library/regions/region_10/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "a5fcf23b9f6b163684607d4f92c87926b822a4f3b577ee7b276c305961c5036b"
+    },
+    {
+      "bytes": 25147,
+      "path": "compiled_library/regions/region_11/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "caa8da1fbca505e10fdf38c4ee7e7538806ebb7f4017e324f103167101f01382"
+    },
+    {
+      "bytes": 26009,
+      "path": "compiled_library/regions/region_12/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "fb859acf79d1fd60bad04b1d0ee4fe87aa59d089366d7ed2e8e1fdd35e5bde4b"
+    },
+    {
+      "bytes": 25095,
+      "path": "compiled_library/regions/region_13/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c0148a428078054edd933c8ee6ed33457d12ae934a9b84f67b4edb9d8a233947"
+    },
+    {
+      "bytes": 24992,
+      "path": "compiled_library/regions/region_14/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "374ae148be9b09815cd8b13cc26c853061c9e93c361662edd221520df57c46fb"
+    },
+    {
+      "bytes": 25310,
+      "path": "compiled_library/regions/region_15/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "90e8f26da1259eeb6fd073cef9ab30b9ba47418b1e3fd3267e9a6f93e03e9039"
+    },
+    {
+      "bytes": 25211,
+      "path": "compiled_library/regions/region_16/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "b02aab73d7b5f38d9a5eebb7c06e98e4a945b38df0286014d2589dcf3dc14f0e"
+    },
+    {
+      "bytes": 25303,
+      "path": "compiled_library/regions/region_17/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c192cc829a6d6f95d9652cad681a4e54f15300958e8ba459a243a3eaf0c0384d"
+    },
+    {
+      "bytes": 24938,
+      "path": "compiled_library/regions/region_18/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "0263ebbb8241a9308609dcf274f3b79e168e898debbc94a3737a23258f17a24d"
+    },
+    {
+      "bytes": 24896,
+      "path": "compiled_library/regions/region_19/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "6d9cea9a0f07da6b117cad51309261a313bc17ee44d1f7beb17beffa81bc3ee7"
+    },
+    {
+      "bytes": 26168,
+      "path": "compiled_library/regions/region_20/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "5afb66922f2f894c31f0b223620381d5d15950396738ba479c3e264df27904f1"
+    },
+    {
+      "bytes": 25513,
+      "path": "compiled_library/regions/region_21/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "2de0ca557d96cb494ae66da8d952cdbffab838d2a64fca16e098dff46b85501f"
+    },
+    {
+      "bytes": 25413,
+      "path": "compiled_library/regions/region_22/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "58e9f490e2e108f12b8eed8d57a1c4e3528c7f8234d38753b2b24d4bfcdf71d3"
+    },
+    {
+      "bytes": 26381,
+      "path": "compiled_library/regions/region_23/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "eff70b015f23f0fadf4e609fd9dff18798def408f51230d037d8d398cd3d3a17"
+    },
+    {
+      "bytes": 25152,
+      "path": "compiled_library/regions/region_24/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "084d26ca068780a2cd61f5e9a71d684da4f536e87062454cc90519ebfd562428"
+    },
+    {
+      "bytes": 28122,
+      "path": "compiled_library/regions/region_25/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "ebaef8657005c72f21da69c3ff9d9c33197f2feded14c7557f877558584a3344"
+    },
+    {
+      "bytes": 725912,
+      "path": "compiled_library/secret/activation_rules/pass_05s_activation_rules_valdoth_content_0_6_0.jsonl",
+      "sha256": "20923f8f3e80bf980f8f5d0cc40f01752fb1702ff2fa00c2919279656799c2f8"
+    },
+    {
+      "bytes": 1510618,
+      "path": "compiled_library/secret/clue_chains/pass_05s_clue_chains_valdoth_content_0_6_0.jsonl",
+      "sha256": "191302cb2df56639d1b3065751ce04c825965b40eb5c3abff258859bc24d0582"
+    },
+    {
+      "bytes": 2527370,
+      "path": "compiled_library/secret/clues/pass_05s_clues_valdoth_content_0_6_0.jsonl",
+      "sha256": "d5546317ff69f71b86f40bbe756aa2593f8a64f794719058435ec644972be7f7"
+    },
+    {
+      "bytes": 1823035,
+      "path": "compiled_library/secret/hidden_spaces/pass_05s_hidden_spaces_valdoth_content_0_6_0.jsonl",
+      "sha256": "ae6483190170e9a399cc8aa203b50185588c05852e95933b9e1ab5f53b8ef03e"
+    },
+    {
+      "bytes": 832641,
+      "path": "compiled_library/secret/mechanisms/local_secret_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c92a4e3f6c92aaf0d6a7180734dffbba23e40bc3d032bc644089baaa4dc2782c"
+    },
+    {
+      "bytes": 2072906,
+      "path": "compiled_library/secret/mechanisms/pass_05s_mechanisms_valdoth_content_0_6_0.jsonl",
+      "sha256": "b9dfaa3430ba6e18364ffb0a28a403c206c7c0454486dff767d42eba13e5008e"
+    },
+    {
+      "bytes": 1320295,
+      "path": "compiled_library/secret/multi_floor_secrets/pass_05s_multi_floor_valdoth_content_0_6_0.jsonl",
+      "sha256": "da467b4fcd1ea1030beca1f0d98247c1c282df788e30d9f3c5d383b8dffb0029"
+    },
+    {
+      "bytes": 714745,
+      "path": "compiled_library/secret/prerequisites/pass_05s_prerequisites_valdoth_content_0_6_0.jsonl",
+      "sha256": "83bc903d2d096d613e31b75c456f523ac60645023e7b546223e529dc4f11b0a3"
+    },
+    {
+      "bytes": 746098,
+      "path": "compiled_library/secret/rewards/pass_05s_rewards_valdoth_content_0_6_0.jsonl",
+      "sha256": "adf2cd64c74aa6f1cd3528fa6d36ef394d3b02f0c65958a84fb10704f1b4afb7"
+    },
+    {
+      "bytes": 1843122,
+      "path": "compiled_library/secret/town_dungeon_secrets/pass_05s_town_dungeon_valdoth_content_0_6_0.jsonl",
+      "sha256": "596f2c9a3d1bdd1d2755401a11042507ed3d7c2a65c17eb05c508e36455c91b4"
+    },
+    {
+      "bytes": 720926,
+      "path": "compiled_library/secret/validation_rules/pass_05s_validation_rules_valdoth_content_0_6_0.jsonl",
+      "sha256": "e93a4b37adcef5217faed60256f10d4dd031d331d12b0181650ff2c0cca913ab"
+    },
+    {
+      "bytes": 155389,
+      "path": "compiled_library/towns/town_01/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "9beb419f4e4ea8fbfb3b20f311af2ce2b9bd4dcfa0c4244a155588ea5735439c"
+    },
+    {
+      "bytes": 60209,
+      "path": "compiled_library/towns/town_01/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "cd625e5ca132117571036eea401e7876ef8aa4ba181380c0a2256a1bbfadf8c0"
+    },
+    {
+      "bytes": 171975,
+      "path": "compiled_library/towns/town_01/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "9a5208f942668a67497b444ad9f62b8b667cecff161ff8867230ee3b0768eeef"
+    },
+    {
+      "bytes": 42757,
+      "path": "compiled_library/towns/town_01/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "a005e05736cc8ffe9ff1185c84fcf8e059ea18832cded822cde033d574ffd2ec"
+    },
+    {
+      "bytes": 153902,
+      "path": "compiled_library/towns/town_02/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "2b091771bf982d644d2e13312051d6a852694bf50aa7cca784d8b31a6a51d1fd"
+    },
+    {
+      "bytes": 59632,
+      "path": "compiled_library/towns/town_02/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "39f1ace12628971ee4ca9aa8cd1e2ba6f003afa9bc9e7973fa57adc5a5ab4341"
+    },
+    {
+      "bytes": 169593,
+      "path": "compiled_library/towns/town_02/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "67cb784b06c1ca4d005c3b0ab920b59790335f763abc17396f0b25d6ccd2ce51"
+    },
+    {
+      "bytes": 42414,
+      "path": "compiled_library/towns/town_02/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "0ddf36c7f46171e9727252d7d822580e0650a4a5612e4ff932e8a3c3837eb2ac"
+    },
+    {
+      "bytes": 153983,
+      "path": "compiled_library/towns/town_03/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "29867f47b25aa53952450899366213dd88ead14aadacab4cb1db6354bf1f43fc"
+    },
+    {
+      "bytes": 58944,
+      "path": "compiled_library/towns/town_03/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "dd546984b7689551c825c84406973035245d78b06da46d160e9d4bb2b0cd7c9a"
+    },
+    {
+      "bytes": 168961,
+      "path": "compiled_library/towns/town_03/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ab5302942591dffeeeff7ddf14b921d8f18fefac9edfd3ac77458623b93d6051"
+    },
+    {
+      "bytes": 42354,
+      "path": "compiled_library/towns/town_03/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "32b7ee177817c7cf772c7979daad54fc69669236f8ca2b3e8689c0079bbda828"
+    },
+    {
+      "bytes": 153178,
+      "path": "compiled_library/towns/town_04/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "65e4d27be566c01ce0636cc0b367b9319996920a996bb20bcc85637a71156181"
+    },
+    {
+      "bytes": 58313,
+      "path": "compiled_library/towns/town_04/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "d70105e851e6744707467213761c04358dc49926cf7a0683a436edf26d2df56a"
+    },
+    {
+      "bytes": 167350,
+      "path": "compiled_library/towns/town_04/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "50b38c237aadedaf3b0c57967375ca3ea844a3e166779c9bd1bd811a937bcfc0"
+    },
+    {
+      "bytes": 42543,
+      "path": "compiled_library/towns/town_04/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "a658b315ede74b28b99d8debf9370afe62d2dc8aab332d5b3a1385deabecc440"
+    },
+    {
+      "bytes": 153589,
+      "path": "compiled_library/towns/town_05/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "2ef5973b86bcb3f3dec1e86fe292bcf08132c2f1a44748db3f1379451a1a661b"
+    },
+    {
+      "bytes": 59583,
+      "path": "compiled_library/towns/town_05/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "8d91ff1cd79c7a2a33f64dfe0365e608ad201e718aabd99d49645fd2cbaf1b20"
+    },
+    {
+      "bytes": 168203,
+      "path": "compiled_library/towns/town_05/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ff1263dfdb850c302627e059fc43474a9cf33e67f9ad994c928e9f8116da417e"
+    },
+    {
+      "bytes": 42804,
+      "path": "compiled_library/towns/town_05/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c4f4dd38aa6a6b3d4e748c89a337893765c4543b037fb8ea9c92ecbecd9cfc9b"
+    },
+    {
+      "bytes": 152068,
+      "path": "compiled_library/towns/town_06/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "65aa1a5ad2c4b52941906644034b638abd74aaf1692f73e0f94b0e8aff608b39"
+    },
+    {
+      "bytes": 58120,
+      "path": "compiled_library/towns/town_06/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "24d9767164e5092f18c6bffcd7f2bbdd5eda707c9a88fbde415d130da9374d72"
+    },
+    {
+      "bytes": 166670,
+      "path": "compiled_library/towns/town_06/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "a68f03aac0123ca4289a0d8ce23ee04f21b73782484e9b40439e1b346b9beb64"
+    },
+    {
+      "bytes": 42014,
+      "path": "compiled_library/towns/town_06/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ca176bcf46df6655c3b06240ba7e1f2b59a13b0d51ba9ca38ea91a73c4ae2309"
+    },
+    {
+      "bytes": 152570,
+      "path": "compiled_library/towns/town_07/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "05f4c4d510e2997fe9fc84ee3da447dd5f438571fab7a921d9259c1e0b3921f5"
+    },
+    {
+      "bytes": 60590,
+      "path": "compiled_library/towns/town_07/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "f312d47bcbae57df2551f87abe298a751ec143e0894b5f974505a79bb7074c31"
+    },
+    {
+      "bytes": 166400,
+      "path": "compiled_library/towns/town_07/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "fb331f45125940baee8b36f0a76bf71bb4b908452433fdb13a82348ef0a0f744"
+    },
+    {
+      "bytes": 42286,
+      "path": "compiled_library/towns/town_07/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c4635bcf50c4414264de58192e0c9fea67d253b6a13899fa25f9313be1db65a7"
+    },
+    {
+      "bytes": 152126,
+      "path": "compiled_library/towns/town_08/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "25174b551dfe012ca7bea86187e39fb32f403c9d0bb7586bfc1abdd0eed36c55"
+    },
+    {
+      "bytes": 59933,
+      "path": "compiled_library/towns/town_08/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "501793f5b50b205dd6c5e0c39de6b3d3c3042e4f1862f8b513fd09fed8f457d0"
+    },
+    {
+      "bytes": 166599,
+      "path": "compiled_library/towns/town_08/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "3d281aa9d715a837f58a5328d45e9e12745104a0315deda6cb458f264326d863"
+    },
+    {
+      "bytes": 42011,
+      "path": "compiled_library/towns/town_08/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "0ed653857fc601c013b3fd75db130cbeba27549ab3fec2a2556389b3d94e401f"
+    },
+    {
+      "bytes": 153146,
+      "path": "compiled_library/towns/town_09/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "4bc9d621abc2600edbecea24e3c5693e84616f7669cc0fdb12b50f095db6f390"
+    },
+    {
+      "bytes": 59178,
+      "path": "compiled_library/towns/town_09/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "035fba1e01559e1ad264e7124f335d24720dca926173cfa15075ec221afd98f3"
+    },
+    {
+      "bytes": 167077,
+      "path": "compiled_library/towns/town_09/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "f1dce668d925e4c7ee66b6f56c6e83414fcabd47ac51f852e075367573a07526"
+    },
+    {
+      "bytes": 42480,
+      "path": "compiled_library/towns/town_09/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "be3dad1815fc1d77ad549aa43018808640159e68f8795983bc5bc5a2288f742f"
+    },
+    {
+      "bytes": 152818,
+      "path": "compiled_library/towns/town_10/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "fb26b706ca7f89fff4c7eb7ea4fdbe39f81f19965c8c3f5b0d7f013b980c41df"
+    },
+    {
+      "bytes": 57944,
+      "path": "compiled_library/towns/town_10/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "5a4f7b1dfdc83d02fbf8df657e147b1f1011bfffca20f23494dfec26d66bb394"
+    },
+    {
+      "bytes": 166004,
+      "path": "compiled_library/towns/town_10/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "92bc85daaf0bd6b0a67add4673aae5eebfb39d836b0e5e2d12ded686a5b8230a"
+    },
+    {
+      "bytes": 41951,
+      "path": "compiled_library/towns/town_10/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "91f6d352c483ef20e375b11c64fe016f41a385964dd7bb4f1637090a23150c5e"
+    },
+    {
+      "bytes": 153202,
+      "path": "compiled_library/towns/town_11/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "5322c551ec3da11edd166d3395cedffaa77898daa07cac8858b112879e7fa8e8"
+    },
+    {
+      "bytes": 58234,
+      "path": "compiled_library/towns/town_11/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "9cbb3096072efeec476cd8fcdba42a2236b32da7d9c6684fd39d60d2296bb8ff"
+    },
+    {
+      "bytes": 166473,
+      "path": "compiled_library/towns/town_11/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ae90a2b2018234f193e7b16062d25d0c52b3aab61b1101fa855cd17c4c1d4f6a"
+    },
+    {
+      "bytes": 42058,
+      "path": "compiled_library/towns/town_11/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "40fe1a018bb2bf9ef30e1e6668d2343ecf64448ba77c28ad1735375f8bb0d8e8"
+    },
+    {
+      "bytes": 152755,
+      "path": "compiled_library/towns/town_12/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "6743dea1f926abe9a609d403c389283c35fd7bc60aab1c8e067e31e6f37645e7"
+    },
+    {
+      "bytes": 59959,
+      "path": "compiled_library/towns/town_12/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "fee83235b59d868403420ab72c97de899eec6d97c187b2018fd0918fdf51e7cd"
+    },
+    {
+      "bytes": 166981,
+      "path": "compiled_library/towns/town_12/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "0e2ad4c5b2b4b6b8e16a0cfb4243bcd6252902f89cbd64a0fe7e6f2f87bcc9eb"
+    },
+    {
+      "bytes": 42773,
+      "path": "compiled_library/towns/town_12/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "3d0e22f4faf34ce31f14fc71fed6d5beef876a6f69f1785838c76aa003e32737"
+    },
+    {
+      "bytes": 151969,
+      "path": "compiled_library/towns/town_13/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "929f6bac5c09c01bba07f42694fc4bde358bfcbc7e8d168587c65076e2396bff"
+    },
+    {
+      "bytes": 58033,
+      "path": "compiled_library/towns/town_13/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "99055aa2941cd5d3ad2acfcbcab66da7a64904c29cbcaa3da82700db971456fb"
+    },
+    {
+      "bytes": 165739,
+      "path": "compiled_library/towns/town_13/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c43ff20496e5761e0b51c1595ab85bd35686627a4b5473226f09864915c41d44"
+    },
+    {
+      "bytes": 42087,
+      "path": "compiled_library/towns/town_13/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "936c498a5188d7e78cb152c2f24615e5e119f1af4d30fc5b577a180c7b7ab098"
+    },
+    {
+      "bytes": 152284,
+      "path": "compiled_library/towns/town_14/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "a75f9f64d028dfc6012968c33b8b03ea83385ecbda1439af57a76eb419e58777"
+    },
+    {
+      "bytes": 57761,
+      "path": "compiled_library/towns/town_14/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "0d59f24d71049539a79f427944174ec3dcb64ed1be90a14446ca1e7af57c5f03"
+    },
+    {
+      "bytes": 166478,
+      "path": "compiled_library/towns/town_14/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "1603b3e24150092e9f583036abf6c379bfec04f91da88cdae355003739714020"
+    },
+    {
+      "bytes": 42175,
+      "path": "compiled_library/towns/town_14/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "5bfc143fab2924bad85c9077efd6fe495cdc7b77b2559139661718b74b246cf2"
+    },
+    {
+      "bytes": 152629,
+      "path": "compiled_library/towns/town_15/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "aef8ea5790cc99fa45a321b9a3b7e4a82c2f0ca6b907778b6453cf7e2e0b0ace"
+    },
+    {
+      "bytes": 58536,
+      "path": "compiled_library/towns/town_15/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "4483346ac336fb38ba869496bda9dc7445b14908ba0b408b24848c984c773762"
+    },
+    {
+      "bytes": 166768,
+      "path": "compiled_library/towns/town_15/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "ab3a86eb764265fff34cc22b09400acc7a132d92b425a1f0e327b1adc0c29a48"
+    },
+    {
+      "bytes": 42447,
+      "path": "compiled_library/towns/town_15/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "878ea4f4568d78bf2f31f94e6e2acc45052917b63f1eb5f69807e77c839f3aae"
+    },
+    {
+      "bytes": 151178,
+      "path": "compiled_library/towns/town_16/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "5d1d94efb6198015757e80237f8f75d9bb1af97911bf225433714de593731cf6"
+    },
+    {
+      "bytes": 58413,
+      "path": "compiled_library/towns/town_16/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "c2ec8cf03003271b5d74a9b789bf1a3e43a33feac5079ea0b30d65be37e1e257"
+    },
+    {
+      "bytes": 164882,
+      "path": "compiled_library/towns/town_16/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "fdcb455c5b234892ed1639ad5725223f721ec11776947fce78fc87a2e72ba935"
+    },
+    {
+      "bytes": 41944,
+      "path": "compiled_library/towns/town_16/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "d653d5848beaaa190ec1a55bb3dcfa07f9a2ece1f716c0b2a3b86db65d3f6251"
+    },
+    {
+      "bytes": 151749,
+      "path": "compiled_library/towns/town_17/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "3ceee8cd38e6f2cfe1ce08ba228e7160c3ae8d24ec57c01e245a2c78fec14e92"
+    },
+    {
+      "bytes": 58481,
+      "path": "compiled_library/towns/town_17/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "506c29c3db698606bbe9b607834338cf372f95b0b780fd30109609e4fd6c4b39"
+    },
+    {
+      "bytes": 165015,
+      "path": "compiled_library/towns/town_17/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "bbd234810626aaee3dcd26faea8749005dce8fb43eddd52decf57274748377f2"
+    },
+    {
+      "bytes": 42328,
+      "path": "compiled_library/towns/town_17/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "819cd05bd06d05e3bfb0787ae7a78c2e03fa3fbf572693d8bd97b81a942b64ee"
+    },
+    {
+      "bytes": 151974,
+      "path": "compiled_library/towns/town_18/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "10143705a8b1584c68a51ca85790239681b751813abc58fc10add13becc97664"
+    },
+    {
+      "bytes": 56665,
+      "path": "compiled_library/towns/town_18/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "129136dbfda67672464439932dfa2f22a28ff1c0822db33b524c9600233463cf"
+    },
+    {
+      "bytes": 165277,
+      "path": "compiled_library/towns/town_18/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "eb0d5a91829c151f312e370252f1363ca6737456149a309be3adef29ee56ff08"
+    },
+    {
+      "bytes": 41741,
+      "path": "compiled_library/towns/town_18/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "1b187dc6e2f50d489999e0461ed244095a1117276916edd4ed185a5aa505f027"
+    },
+    {
+      "bytes": 151434,
+      "path": "compiled_library/towns/town_19/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "7772c93957a2ff261beb67421db273677d76d6768923f4c694103b8b76af4220"
+    },
+    {
+      "bytes": 57388,
+      "path": "compiled_library/towns/town_19/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "304912b4b20af42064e5aeb57d83f196b3d690f436f351c0716e8bbe61fe540e"
+    },
+    {
+      "bytes": 164973,
+      "path": "compiled_library/towns/town_19/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "284cd54abe20e6546e8ff65b551958b0eff61db382fc8d7dd77a3ff2cf284a0b"
+    },
+    {
+      "bytes": 42197,
+      "path": "compiled_library/towns/town_19/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "22c598a980cc12a5b6e1b69e2050d5658e6c46676763bdf88ed4f52d5c683c12"
+    },
+    {
+      "bytes": 152544,
+      "path": "compiled_library/towns/town_20/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "bd8586b6631db90600a564e845a6a7803753d88cabf32e8097dd835b41f59fc5"
+    },
+    {
+      "bytes": 60161,
+      "path": "compiled_library/towns/town_20/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "2f2fce1844aaa3e59f70ed605506a7c364516edd7a512e9ab62cb7b73fce18ea"
+    },
+    {
+      "bytes": 166882,
+      "path": "compiled_library/towns/town_20/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "e91b9d02d63b1fb6f7a38ab31ed010d809eb8f9c452c7ec92615c3b6c31c34ae"
+    },
+    {
+      "bytes": 42249,
+      "path": "compiled_library/towns/town_20/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "b4c96ef244d9aad67c8d73089abcbb8d2cb7757ff95ef21cf598aeb130d3886b"
+    },
+    {
+      "bytes": 152577,
+      "path": "compiled_library/towns/town_21/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "b9b333b857dd72138e0a03c5d8b1ffc3ac38ae86fd2c169e0a0879d8156e09f1"
+    },
+    {
+      "bytes": 59197,
+      "path": "compiled_library/towns/town_21/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "ae0aeced85a97fe91c36676e45ff83f7a9bd6daf83c1b12504ce59eaacd9975a"
+    },
+    {
+      "bytes": 165886,
+      "path": "compiled_library/towns/town_21/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "044310c4de93961aede898cf1db7d5c2241ab20d605b6714b20e742ac9943aed"
+    },
+    {
+      "bytes": 41726,
+      "path": "compiled_library/towns/town_21/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "50fd8a19203b28a0ebe237b4302564ec20393b592707b24f6d2ea2f69131b5a0"
+    },
+    {
+      "bytes": 152581,
+      "path": "compiled_library/towns/town_22/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "ae33bbc4d2110ea8bc354bb0c5e718846e1a99ed5cb8564356ae0f06e3502539"
+    },
+    {
+      "bytes": 58856,
+      "path": "compiled_library/towns/town_22/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "e8a5d5f9c8b638a27922541e93db3d39c1c0a53455884383cfb8ad98a72377d6"
+    },
+    {
+      "bytes": 166474,
+      "path": "compiled_library/towns/town_22/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "4f20258e8b95f3b0e7ef09c6354df4e0c4f8ba5fa7e28dbc064fafb57db6b635"
+    },
+    {
+      "bytes": 42367,
+      "path": "compiled_library/towns/town_22/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "18836820cb8313c6cbf56942607b0116f3ddf2e07f63085bbe4ec4f39403c37d"
+    },
+    {
+      "bytes": 152525,
+      "path": "compiled_library/towns/town_23/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "9c5ab006af322ec29aa3daa2606bece61f5c1e552b4a13701ea406bd6f45b2a8"
+    },
+    {
+      "bytes": 60516,
+      "path": "compiled_library/towns/town_23/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "8e8354bf1a7d1f26fd77a363f1ad2f6bad03acf63d42120b26dc929f8883c051"
+    },
+    {
+      "bytes": 167183,
+      "path": "compiled_library/towns/town_23/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "8e5ec61c5820a99be70a043d931bf64dd1c37611b6b272d8963899d9151fb41c"
+    },
+    {
+      "bytes": 42703,
+      "path": "compiled_library/towns/town_23/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "4c2f8da197dbb85a8d97160ab6a54b7d71b3a2416339c031efe9c34f4c8468b2"
+    },
+    {
+      "bytes": 152328,
+      "path": "compiled_library/towns/town_24/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "bcc9bf2c3be6defe214dad4c343e261c4ce4c6383d07f9ac320adc7c3c8841cd"
+    },
+    {
+      "bytes": 57853,
+      "path": "compiled_library/towns/town_24/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "aa7369a8ab875c765199bd4c290276a27a9c9d30cff6565339a0a94dd9fa7fa7"
+    },
+    {
+      "bytes": 166993,
+      "path": "compiled_library/towns/town_24/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "267855f385fbc30ee5e3603efd07f5f7abbb0b4c215fa2962290e38970e6dc20"
+    },
+    {
+      "bytes": 42100,
+      "path": "compiled_library/towns/town_24/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "f6f2db11eac16ecc3c42f2d80e9123119ad395c717320e06bd25724a9e336c0c"
+    },
+    {
+      "bytes": 154438,
+      "path": "compiled_library/towns/town_25/definitions/building_detail_pack_valdoth_content_0_3_0.jsonl",
+      "sha256": "85aa77302bed2e8aee0821691665df9a91ff1ec79ec9df2921aee03500c1d8a4"
+    },
+    {
+      "bytes": 64447,
+      "path": "compiled_library/towns/town_25/definitions/core_components_valdoth_content_0_2_0.jsonl",
+      "sha256": "e007d1e57d9d4886d23a0821d376859112496ad60413624a6b7f741072e89289"
+    },
+    {
+      "bytes": 169450,
+      "path": "compiled_library/towns/town_25/definitions/npc_roster_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "9031a10db0da659ba5b13aa7b5c3635a917efd05aec30fcb076f9accdea1a335"
+    },
+    {
+      "bytes": 42625,
+      "path": "compiled_library/towns/town_25/local_vocabulary/expansion_batch_01_valdoth_content_0_2_0.jsonl",
+      "sha256": "c675b1097ab22749bf1edcab2f999954353c551159f6f890eaf7c6da6313fd83"
+    },
+    {
+      "bytes": 16135,
+      "path": "compiled_library/world/cultures/culture_identity_valdoth_content_0_2_0.jsonl",
+      "sha256": "160b96790d31c330f78b903f97a336ca4517951d0e8166df31dd60583cb9bb45"
+    },
+    {
+      "bytes": 10277,
+      "path": "compiled_library/world/factions/faction_identity_valdoth_content_0_2_0.jsonl",
+      "sha256": "0b2696e323f840e3da23d6c8d5e2e855d3d7f0a9a7b4c047740e9047895380e2"
+    },
+    {
+      "bytes": 12362,
+      "path": "compiled_library/world/history_events/historical_epoch_identity_valdoth_content_0_2_0.jsonl",
+      "sha256": "f2136e83d22e1823e480c7b32f20df0d60a4e8c63e85de627e8391e5404fec60"
+    },
+    {
+      "bytes": 2763143,
+      "path": "compiled_library/world/pass_03_world_components_valdoth_content_0_4_0.jsonl",
+      "sha256": "92737c1286dfd06434cc49913f162a372a5f03be0250a74785c7c34ea0f8d955"
+    },
+    {
+      "bytes": 7392426,
+      "path": "compiled_library/world/pass_08_world_depth_valdoth_content_0_9_0.jsonl",
+      "sha256": "2a50f1f817e8623fcf1d65efe11927ddfe9d18a5a542b64011dfd6ac0671fe03"
+    },
+    {
+      "bytes": 9060,
+      "path": "compiled_library/world/religions_myths/religion_identity_valdoth_content_0_2_0.jsonl",
+      "sha256": "0ea76ae6ee269765101911aba69d14aed6765d0e262cf8eb2db0d887ec8539e5"
+    },
+    {
+      "bytes": 564,
+      "path": "examples/jsonl/asset_binding_skeletal_guard_0001.jsonl",
+      "sha256": "e991bb8acfe89f9113308f771089f58b5655cb3470fefadb82b422e3c27a1326"
+    },
+    {
+      "bytes": 689,
+      "path": "examples/jsonl/enemy_archetype_skeletal_guard_0001.jsonl",
+      "sha256": "1d95d4b9caa9fd939d31cf0c05c17c813dc987675257c33cfdb8662d4aae8250"
+    },
+    {
+      "bytes": 280,
+      "path": "examples/jsonl/item_affix_emberwake_0001.jsonl",
+      "sha256": "1289a4cfeb7f3d828f0f0472a66a1cfad31ffdc22385e92814678343b4cfc48f"
+    },
+    {
+      "bytes": 457,
+      "path": "examples/jsonl/npc_backstory_debt_family_0017.jsonl",
+      "sha256": "c431ae5ddd6197e33698cb9e85608dd13c1ab8b9ff00e7c2688c50921440e547"
+    },
+    {
+      "bytes": 428,
+      "path": "examples/jsonl/presentation_enemy_humanoid_skeleton_guard_0001.jsonl",
+      "sha256": "c3446fdb1ad28089364c45b2628ee92e27b486f3a66fa701a0b46b0732dce2cd"
+    },
+    {
+      "bytes": 395,
+      "path": "examples/jsonl/quest_complication_witness_recants_0001.jsonl",
+      "sha256": "42ebff77e1212672aeea01645e90bb1b753d6adccffdcfac420a2d5e25d687cd"
+    },
+    {
+      "bytes": 364,
+      "path": "examples/jsonl/secret_wall_echo_hollow_0001.jsonl",
+      "sha256": "c51d7496ca44379ee8de2c6f7c995d6355c214886d4a30b3b28c461e42ae6269"
+    }
+  ],
+  "package_id": "valdoth.content.0_9_0",
+  "payload_directory": "valdoth_payload",
+  "record_summary": {
+    "content_versions": {
+      "assets_v1": 1,
+      "enemies_v1": 1,
+      "items_v1": 1,
+      "npc_backstories_v1": 1,
+      "presentation_v1": 1,
+      "quest_v1": 1,
+      "secrets_v1": 1,
+      "valdoth.content.0_2_0": 18479,
+      "valdoth.content.0_3_0": 26375,
+      "valdoth.content.0_4_0": 30134,
+      "valdoth.content.0_5_0": 10251,
+      "valdoth.content.0_6_0": 6250,
+      "valdoth.content.0_7_0": 26950,
+      "valdoth.content.0_8_0": 9000,
+      "valdoth.content.0_9_0": 10000
+    },
+    "jsonl_records": 137446,
+    "record_types": {
+      "dialogue_component": 22000,
+      "dungeon_component": 27650,
+      "enemy_archetype": 2751,
+      "enemy_behavior": 1625,
+      "enemy_difficulty_profile": 250,
+      "enemy_modifier": 1150,
+      "enemy_spawn_rule": 800,
+      "item_component": 8286,
+      "item_definition": 3000,
+      "name_component": 18000,
+      "npc_component": 15001,
+      "presentation_requirement": 3001,
+      "quest_component": 10001,
+      "region_component": 901,
+      "secret_component": 7001,
+      "semantic_asset_binding": 1,
+      "town_component": 8028,
+      "world_component": 8000
+    },
+    "unique_stable_ids": 137446
+  },
+  "schema_version": 1,
+  "selection": {
+    "excluded": [
+      "source workspace Russian Doll navigation tree",
+      "authoring source prose, schemas, tools, evidence, and release scaffolding",
+      "raw third-party assets"
+    ],
+    "included": [
+      "all authoritative JSONL records, including retained examples"
+    ]
+  },
+  "source_archive": {
+    "filename": "Valdoth_Content_Workspace_Pass_08_World_Presentation.zip",
+    "sha256": "2ce1333c668e292a103422c392c10273979f6e78de9d17481130a5c4cdb1969c",
+    "workspace_root": "Rich_Roguelite_Content_Russian_Doll_V1_2"
+  }
+}

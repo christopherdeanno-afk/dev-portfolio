@@ -1,0 +1,118 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+\title{Zero-Excitation Cosmology: A Torsion Flux Tate Obstruction, Pass 04}
+\author{Research workspace}
+\date{24 August 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We define a restricted integral residual target for time-symmetric spin
+Einstein--Maxwell backgrounds: the first Chern class of a $U(1)$ bundle. On
+$\mathbb R\times\mathbb{RP}^3$, a nontrivial flat order-two line bundle is
+self-mirror under time reflection plus dualization and determines a nonzero
+zeroth Tate class. This is a necessary obstruction conditional on an additive,
+equivariant extension of the residual map to complete physical histories.
+\end{abstract}
+
+\section{Residual target}
+Let $M=\mathbb R\times\Sigma$ carry the time reflection $r(t,x)=(-t,x)$.
+For a $U(1)$ bundle $P\to M$, define the mirror bundle by
+\[
+\Theta(P)=(r^{-1})^*(P^*).
+\]
+Thus on
+\[
+A_{\rm flux}(M):=H^2(M;\mathbb Z)
+\]
+the action is
+\[
+\Theta_{\rm flux}c_1(P)=-r^*c_1(P).
+\]
+
+\begin{proposition}[Necessary-obstruction principle]
+Let $\Phi:A_{\rm hist}\to A_{\rm flux}(M)$ be additive and equivariant. If
+$R\in\operatorname{im}(1+\Theta_{\rm hist})$, then
+\[
+\Phi(R)\in\operatorname{im}(1+\Theta_{\rm flux}).
+\]
+Hence a nonzero class of $\Phi(R)$ in
+\[
+\widehat H^0(C_2,A_{\rm flux})
+\]
+obstructs norm-exactness of $R$.
+\end{proposition}
+\begin{proof}
+If $R=U+\Theta_{\rm hist}U$, equivariance and additivity give
+\[
+\Phi(R)=\Phi(U)+\Theta_{\rm flux}\Phi(U).
+\]
+\end{proof}
+
+\section{The $\mathbb{RP}^3$ calculation}
+The cellular chain complex of $\mathbb{RP}^3$ has one copy of $\mathbb Z$ in
+each degree $0,1,2,3$, with
+\[
+\partial_3=0,\qquad\partial_2=2,\qquad\partial_1=0.
+\]
+Therefore
+\[
+H^2(\mathbb{RP}^3;\mathbb Z)\cong\mathbb Z/2.
+\]
+Let $x$ be its nonzero class. Since the reflection is trivial on the spatial
+factor,
+\[
+\Theta_{\rm flux}x=-x=x.
+\]
+
+\begin{theorem}[Torsion flux obstruction]
+For
+\[
+A_{\rm flux}=\mathbb Z/2\langle x\rangle,
+\qquad\Theta_{\rm flux}=1,
+\]
+one has
+\[
+\widehat H^0(C_2,A_{\rm flux})\cong\mathbb Z/2.
+\]
+The nonzero class $x$ is invariant and is not norm-exact.
+\end{theorem}
+\begin{proof}
+Here $D=1-\Theta=0$ and $N=1+\Theta=2=0$. Hence
+\[
+\widehat H^0(C_2,A_{\rm flux})
+=\frac{\ker D}{\operatorname{im}N}
+=\frac{\mathbb Z/2}{0}
+\cong\mathbb Z/2.
+\]
+\end{proof}
+
+\begin{proposition}[Flat realization]
+The nontrivial character
+\[
+\pi_1(\mathbb{RP}^3)=\mathbb Z/2\to U(1),\qquad 1\mapsto-1,
+\]
+defines a flat line bundle with Chern class $x$.
+\end{proposition}
+\begin{proof}
+The Bockstein sequence for
+\[
+0\to\mathbb Z\to\mathbb R\to\mathbb R/\mathbb Z\to0
+\]
+identifies $H^1(\mathbb{RP}^3;\mathbb R/\mathbb Z)$ with
+$H^2(\mathbb{RP}^3;\mathbb Z)$ because the neighboring real cohomology groups
+vanish. The nontrivial holonomy character maps to $x$.
+\end{proof}
+
+\begin{remark}
+The result is not a full physical Tate computation. It becomes a ZEC selection
+rule only if the stated residual target extends to an additive, equivariant map
+from the complete physical history object.
+\end{remark}
+\end{document}

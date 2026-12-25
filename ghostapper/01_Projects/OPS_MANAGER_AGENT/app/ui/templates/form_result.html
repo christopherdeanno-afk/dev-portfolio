@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<h1>{{title}}</h1><form method="post" action="{{action}}"><label>{{field}}</label><input name="value" class="wideinput"><button>Run</button></form>{% if result %}<h2>Result: {{result.status}}</h2><pre>{{result.model_dump_json(indent=2)}}</pre>{% endif %}{% endblock %}

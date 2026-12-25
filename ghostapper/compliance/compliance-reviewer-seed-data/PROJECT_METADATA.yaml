@@ -1,0 +1,9 @@
+module: compliance-reviewer-seed-data
+title: "Reviewer Seed Data"
+slug: reviewer-seed-data
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/reviewer-seed-data.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-reviewer-seed-data/app_scaffold
+primary_table: reviewer_seed_runs

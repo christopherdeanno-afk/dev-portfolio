@@ -1,0 +1,11 @@
+services:
+  ops-manager:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8011:8011"
+    volumes:
+      - ../:/workspace/OPS_MANAGER_AGENT
+    env_file:
+      - ../config/local_auth.env

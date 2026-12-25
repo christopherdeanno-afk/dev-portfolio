@@ -1,0 +1,38 @@
+openapi: 3.0.3
+info:
+  title: Privacy Policy Compliance API
+  version: 0.1.0
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/compliance/privacy-policy/records:
+    get:
+      summary: List module records
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create module record
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/compliance/privacy-policy/records/{id}/status:
+    patch:
+      summary: Update module record status
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Updated
+        '404':
+          description: Not found

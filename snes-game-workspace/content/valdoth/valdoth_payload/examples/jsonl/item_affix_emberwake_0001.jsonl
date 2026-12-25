@@ -1,0 +1,1 @@
+{"id":"item.affix.emberwake.0001","record_type":"item_component","schema_version":1,"content_version":"items_v1","tags":["fire","weapon"],"weight":0.4,"component_kind":"affix","power_cost":8.0,"compatible_with":["weapon.melee","weapon.ranged"],"provenance":{"source":"authored"}}

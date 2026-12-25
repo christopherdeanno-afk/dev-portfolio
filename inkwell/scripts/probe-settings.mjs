@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
+p.on('console', m => m.type()==='error' && console.log('[console.error]', m.text().slice(0, 400)));
+p.on('pageerror', e => console.log('[pageerror]', e.message, (e.stack||'').split('\n').slice(0,3).join(' | ')));
+await p.goto('http://127.0.0.1:4747/', { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+const gear = await p.$('a[title="Settings"], button[title="Settings"], a[href="/settings"]');
+console.log('gear found:', !!gear, gear && await gear.evaluate(e => e.outerHTML.slice(0,200)));
+if (gear) await gear.click();
+await p.waitForTimeout(2500);
+console.log('url:', p.url());
+console.log('text:', (await p.evaluate(() => document.body.innerText)).slice(0, 500).replace(/\n+/g,' | '));
+await p.goto('http://127.0.0.1:4747/settings', { waitUntil: 'networkidle' }); await p.waitForTimeout(2500);
+console.log('direct text:', (await p.evaluate(() => document.body.innerText)).slice(0, 300).replace(/\n+/g,' | '));
+await p.screenshot({ path: '/tmp/inkwell-shot.png' }); await b.close();

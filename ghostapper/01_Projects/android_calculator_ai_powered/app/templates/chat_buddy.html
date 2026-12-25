@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Chat Buddy</title>
+  <link rel="stylesheet" href="/static/chat_buddy.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  
+  <div id="login-screen" class="screen active">
+    <div class="login-container">
+      <div class="app-logo">
+        <span class="material-icons" style="font-size: 64px;">chat</span>
+      </div>
+      <h2>Chat Buddy</h2>
+      <p class="subtitle">Log in to chat with your AI friend</p>
+      
+      <div class="pricing-stub">
+        <p>Subscribe to unlock the full potential!</p>
+        <div class="price-tier"><span>Basic</span> $9.99/mo (with ads)</div>
+        <div class="price-tier"><span>Pro</span> $19.99/mo (ad-free)</div>
+      </div>
+
+      <form id="login-form" class="stack">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="PIN / Password" required />
+        <button type="submit" class="primary-btn">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="main-app" class="screen">
+    
+    <div class="ad-banner top-banner">
+      <a href="#">Check out my other Apps & Kindle Books!</a>
+    </div>
+    
+    <div id="view-chat" class="view active">
+      <div class="chat-header">
+        <h2>Chat Buddy</h2>
+        <span class="material-icons header-icon" id="settings-icon">settings</span>
+      </div>
+      
+      <div id="settings-panel" class="settings-panel hidden">
+        <h3>Model & Modes</h3>
+        <div class="toggle-row">
+          <label class="toggle"><input type="checkbox" id="help-mode-toggle" checked /> App Brain</label>
+          <label class="toggle"><input type="checkbox" id="library-mode-toggle" checked /> Context Memory</label>
+          <label class="toggle"><input type="checkbox" id="sandbox-mode-toggle" checked /> Sandbox Mode</label>
+        </div>
+        <button class="primary-btn" id="open-tip-jar" type="button" style="margin-top:10px; width:100%;">☕ Tip Jar</button>
+        <button class="ghost-btn" id="app-reindex" type="button" style="margin-top:10px; width:100%;">Reindex App Brain</button>
+        <button class="ghost-btn" id="close-settings" type="button" style="margin-top:10px; width:100%;">Close Settings</button>
+      </div>
+
+      <div class="chat-log" id="chat-log">
+        <div class="chat-bubble assistant">Hello! I am your AI Chat Buddy. How is your day going?</div>
+      </div>
+      
+      <form id="chat-form" class="chat-input">
+        <button type="button" class="icon-btn voice-btn"><span class="material-icons">mic</span></button>
+        <textarea id="chat-input" name="message" placeholder="Say anything..."></textarea>
+        <button type="submit" class="icon-btn"><span class="material-icons">send</span></button>
+      </form>
+    </div>
+
+    <div class="ad-banner bottom-banner">
+      <span class="material-icons">ads_click</span> Google Ads Banner Space
+    </div>
+
+    <div id="tip-jar-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3>Support a Solo Dev!</h3>
+        <p class="modal-sub">Building AI tools takes time and lots of coffee. Any support is deeply appreciated!</p>
+        
+        <div class="tip-options">
+          <button class="tip-btn" data-amount="1"><strong>$1</strong> "You appreciate me"</button>
+          <button class="tip-btn" data-amount="5"><strong>$5</strong> "Buy me some coffee"</button>
+          <button class="tip-btn" data-amount="10"><strong>$10</strong> "Help keep the lights on!!"</button>
+        </div>
+        <input type="number" id="custom-tip" placeholder="Custom Amount $" />
+        <button class="primary-btn tip-submit-btn">Send Tip</button>
+        <button class="ghost-btn close-modal-btn">Maybe Later</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/chat_buddy.js"></script>
+</body>
+</html>

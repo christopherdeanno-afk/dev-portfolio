@@ -1,0 +1,59 @@
+{
+  "$id": "urn:ais:gui-contract:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "control_order": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "layout": {
+      "const": "sectioned_single_operation_form"
+    },
+    "relationships": {
+      "items": {
+        "$ref": "urn:ais:relationship:2"
+      },
+      "type": "array"
+    },
+    "runtime": {
+      "const": "tkinter_standard_library"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "sections": {
+      "items": {
+        "required": [
+          "section_id",
+          "title",
+          "description",
+          "argument_names"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "validation_policy": {
+      "const": "adapter_is_authoritative_before_preview_or_execution"
+    },
+    "visual_verification_status": {
+      "const": "NOT_PERFORMED"
+    }
+  },
+  "required": [
+    "schema_version",
+    "runtime",
+    "layout",
+    "sections",
+    "relationships",
+    "control_order",
+    "validation_policy",
+    "visual_verification_status"
+  ],
+  "title": "AIS GUI Contract",
+  "type": "object"
+}

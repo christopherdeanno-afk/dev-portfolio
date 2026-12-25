@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "FastAPI Service Starter",
+    "package": "fastapi_service_starter",
+    "description": "Configuration placeholder for a typed local API.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "record",
+      "label": "Record",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "rest_api": true,
+    "openapi": true,
+    "request_ids": true
+  }
+}

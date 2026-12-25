@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">RowFoundry product cover</title>
+  <desc id="desc">Local Python and SQLite CRUD application generator.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12182c"/>
+      <stop offset="55%" stop-color="#213f55"/>
+      <stop offset="100%" stop-color="#0c0f1b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#53d6c6"/>
+      <stop offset="100%" stop-color="#86b7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1360" cy="170" r="310" fill="#53d6c6" opacity=".07"/>
+  <circle cx="1450" cy="760" r="420" fill="#86b7ff" opacity=".08"/>
+  <rect x="112" y="112" width="86" height="86" rx="20" fill="url(#accent)"/>
+  <path d="M139 139h21c13 0 21 7 21 18 0 8-4 14-11 17l13 18h-15l-10-16h-7v16h-12zm12 10v17h8c6 0 10-3 10-9s-4-8-10-8z" fill="#12182c"/>
+  <text x="112" y="325" font-family="system-ui, sans-serif" font-size="126" font-weight="800" fill="#f8fbff">RowFoundry</text>
+  <text x="118" y="394" font-family="system-ui, sans-serif" font-size="38" font-weight="500" fill="#c7d7e6">Local Python &amp; SQLite CRUD Application Generator</text>
+  <rect x="112" y="468" width="260" height="64" rx="32" fill="#173448" stroke="#53d6c6" stroke-width="2"/>
+  <text x="153" y="510" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#8df0e2">Python 3.11+</text>
+  <rect x="393" y="468" width="214" height="64" rx="32" fill="#173448" stroke="#53d6c6" stroke-width="2"/>
+  <text x="432" y="510" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#8df0e2">SQLite</text>
+  <rect x="628" y="468" width="287" height="64" rx="32" fill="#173448" stroke="#53d6c6" stroke-width="2"/>
+  <text x="666" y="510" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#8df0e2">Local-first</text>
+  <line x1="112" y1="626" x2="1488" y2="626" stroke="#59768d" stroke-opacity=".55"/>
+  <text x="112" y="700" font-family="system-ui, sans-serif" font-size="34" fill="#f8fbff">Relationships · Attachments · Browser UI · Verified backup/restore</text>
+  <text x="112" y="773" font-family="system-ui, sans-serif" font-size="29" fill="#a9bfce">Single-developer commercial source license · Linux verified</text>
+</svg>

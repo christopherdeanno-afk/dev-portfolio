@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\newtheorem{axiom}{Axiom}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+\title{Zero-Excitation Cosmology: Formal Research Skeleton}
+\author{Working draft}
+\date{24 August 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a speculative formalization of the claim that complete reality may contain nontrivial local histories while possessing no global ontic residual. The mathematical core uses an involution on an additive history object, norm-exactness under $N=1+\Theta$, Tate cohomological obstructions, and possible geometric realization by decorated bordism. No claim is made here that the selected equivalence relation is physically established.
+\end{abstract}
+
+\section{Ontology-to-mathematics interface}
+The symbol $0$ is not interpreted as a primordial physical object. It denotes the neutral/residual-zero class of the chosen mathematical representation. No external time, space, observer, information carrier, or preexisting law is inferred from the notation.
+
+\section{History algebra}
+\begin{axiom}
+There exists an additive mathematical representation $A$ of complete admissible histories after the appropriate group-completion/equivalence construction.
+\end{axiom}
+
+\begin{axiom}
+There exists an involution $\Theta:A\to A$ satisfying $\Theta^2=1$.
+\end{axiom}
+
+Define
+\[
+N=1+\Theta,\qquad D=1-\Theta.
+\]
+Since $DN=ND=0$, $A$ carries the two-periodic complex
+\[
+\cdots\to A\xrightarrow{N}A\xrightarrow{D}A\xrightarrow{N}A\xrightarrow{D}A\to\cdots.
+\]
+
+\begin{definition}
+A totality $R$ is mirror-invariant if $DR=0$.
+\end{definition}
+
+\begin{definition}
+A totality $R$ is norm-exact if $R\in\operatorname{im}N$.
+\end{definition}
+
+\begin{definition}
+The symmetric ontic obstruction group is
+\[
+\mathcal O_0=\ker D/\operatorname{im}N=\widehat H^0(C_2,A).
+\]
+\end{definition}
+
+\begin{axiom}[Candidate ZEC axiom]
+The complete physical totality $R$ is norm-exact:
+\[
+R\in\operatorname{im}(1+\Theta).
+\]
+\end{axiom}
+
+\section{Fixed sectors}
+If $e$ is fixed by $\Theta$, then $N(e)=2e$. For a free fixed generator,
+\[
+\ker D/\operatorname{im}N\cong\mathbb Z/2.
+\]
+Thus exact mirror symmetry does not imply ontic nullity; a self-mirror primitive can carry a mod-$2$ obstruction.
+
+\section{Geometric realization}
+A candidate realization takes $A$ to be a decorated bordism group $\Omega_4^{\mathcal S}$. Orientation reversal gives the inverse in ordinary oriented bordism, suggesting
+\[
+[U]+[-U]=0.
+\]
+The final decoration $\mathcal S$ must encode enough causal, spin, gauge, boundary, and field structure to be physically meaningful.
+
+\section{Relational-time dynamics}
+For a doubled phase space use
+\[
+C=H_+-H_-=0.
+\]
+On the ordinary product symplectic structure this generates
+\[
+z_+'=X_{H_+},\qquad z_-'=-X_{H_-}.
+\]
+With $t_+=\lambda$ and $t_-=-\lambda$, both branches satisfy locally forward Hamiltonian equations.
+
+\section{Research criterion}
+The construction is physically meaningful only if $A$, $\Theta$, and the exactness requirement are independently motivated and if nonzero obstruction classes correspond to excluded physical possibilities. Formal introduction of an inverse for every history is not sufficient.
+
+\end{document}

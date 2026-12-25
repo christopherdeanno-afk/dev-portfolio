@@ -1,0 +1,1882 @@
+Working name: **Conversation Foundry**
+
+```text
+Conversation_Foundry/
+│
+├── README.md
+├── START_HERE.md
+├── PROJECT_TRUTH.md
+├── PROJECT_VISION.md
+├── PRODUCT_DEFINITION.md
+├── SYSTEM_BOUNDARIES.md
+├── CURRENT_STATUS.md
+├── ACCEPTANCE_CRITERIA.md
+├── ROADMAP.md
+├── VERSION
+├── CHANGELOG.md
+├── LICENSE.md
+├── THIRD_PARTY_LICENSES.md
+├── SUPPORT_MATRIX.md
+├── KNOWN_LIMITATIONS.md
+├── OFFLINE_FIRST_POLICY.md
+├── NO_AI_RUNTIME_POLICY.md
+├── LOCAL_ONLY_DEFAULT_POLICY.md
+├── USER_DATA_OWNERSHIP_POLICY.md
+├── SOURCE_EXPORT_IMMUTABILITY_POLICY.md
+├── PRIVACY_MODEL.md
+├── DATA_PORTABILITY_POLICY.md
+├── FAIL_CLOSED_POLICY.md
+├── CUSTOMER_PACKAGE_BOUNDARY.md
+├── INTERNAL_MATERIAL_DO_NOT_SHIP.md
+│
+├── 00_PROJECT_CONTROL/
+│   ├── README.md
+│   ├── project_identity.json
+│   ├── project_state.json
+│   ├── current_pass.json
+│   ├── current_workspace_pointer.txt
+│   ├── current_product_scope.json
+│   ├── supported_scope.json
+│   ├── unsupported_scope.json
+│   ├── planned_scope.json
+│   ├── deferred_scope.json
+│   ├── active_risks.json
+│   ├── active_experiments.json
+│   ├── unresolved_questions.json
+│   ├── architectural_constraints.json
+│   ├── architecture_decisions/
+│   │   ├── README.md
+│   │   ├── decision_template.md
+│   │   ├── proposed/
+│   │   ├── accepted/
+│   │   ├── rejected/
+│   │   └── superseded/
+│   ├── requirements/
+│   │   ├── product_requirements.md
+│   │   ├── functional_requirements.md
+│   │   ├── nonfunctional_requirements.md
+│   │   ├── import_requirements.md
+│   │   ├── search_requirements.md
+│   │   ├── organization_requirements.md
+│   │   ├── export_requirements.md
+│   │   ├── privacy_requirements.md
+│   │   ├── security_requirements.md
+│   │   ├── offline_requirements.md
+│   │   ├── portability_requirements.md
+│   │   ├── recovery_requirements.md
+│   │   ├── accessibility_requirements.md
+│   │   ├── packaging_requirements.md
+│   │   └── evidence_requirements.md
+│   ├── truth_register/
+│   │   ├── verified_claims.json
+│   │   ├── unverified_claims.json
+│   │   ├── disproven_claims.json
+│   │   ├── restricted_claims.json
+│   │   └── claim_evidence_map.json
+│   └── checklists/
+│       ├── new_pass_checklist.md
+│       ├── importer_checklist.md
+│       ├── schema_change_checklist.md
+│       ├── migration_checklist.md
+│       ├── verification_checklist.md
+│       ├── performance_checklist.md
+│       ├── privacy_checklist.md
+│       ├── package_checklist.md
+│       ├── release_checklist.md
+│       └── closure_checklist.md
+│
+├── 01_PRODUCT_MODEL/
+│   ├── README.md
+│   ├── PRODUCT_PRINCIPLES.md
+│   ├── USER_JOBS_TO_BE_DONE.md
+│   ├── CORE_WORKFLOWS.md
+│   ├── PRODUCT_BOUNDARIES.md
+│   ├── NON_GOALS.md
+│   ├── personas/
+│   │   ├── heavy_ai_user.md
+│   │   ├── developer.md
+│   │   ├── researcher.md
+│   │   ├── writer.md
+│   │   ├── student.md
+│   │   ├── privacy_sensitive_user.md
+│   │   └── archive_power_user.md
+│   ├── workflows/
+│   │   ├── first_launch.md
+│   │   ├── first_import.md
+│   │   ├── repeat_import.md
+│   │   ├── search_and_retrieve.md
+│   │   ├── organize_library.md
+│   │   ├── inspect_conversation.md
+│   │   ├── extract_code.md
+│   │   ├── export_content.md
+│   │   ├── backup_library.md
+│   │   ├── restore_library.md
+│   │   └── migrate_computer.md
+│   ├── feature_catalog/
+│   │   ├── required/
+│   │   ├── planned/
+│   │   ├── experimental/
+│   │   ├── deferred/
+│   │   └── rejected/
+│   └── product_state_model/
+│
+├── 02_INTAKE/
+│   ├── README.md
+│   ├── DROP_EXPORTS_HERE/
+│   ├── pending/
+│   ├── detected/
+│   ├── accepted/
+│   ├── rejected/
+│   ├── ambiguous/
+│   ├── duplicate/
+│   ├── unsupported/
+│   ├── malformed/
+│   ├── oversized/
+│   ├── processing/
+│   ├── completed/
+│   ├── failed/
+│   ├── intake_receipts/
+│   ├── intake_manifests/
+│   ├── intake_hashes/
+│   ├── intake_logs/
+│   ├── intake_errors/
+│   ├── intake_warnings/
+│   ├── intake_policies/
+│   │   ├── allowed_formats.json
+│   │   ├── prohibited_formats.json
+│   │   ├── archive_handling.json
+│   │   ├── directory_handling.json
+│   │   ├── symlink_handling.json
+│   │   ├── duplicate_handling.json
+│   │   ├── size_limits.json
+│   │   ├── recursion_limits.json
+│   │   └── corruption_handling.json
+│   └── intake_schemas/
+│       ├── intake_manifest.schema.json
+│       ├── intake_receipt.schema.json
+│       ├── intake_rejection.schema.json
+│       ├── intake_warning.schema.json
+│       └── intake_failure.schema.json
+│
+├── 03_IMMUTABLE_SOURCE_EXPORTS/
+│   ├── README.md
+│   ├── ORIGINALS_ARE_NEVER_MODIFIED.md
+│   ├── originals/
+│   │   └── _IMPORT_ID_/
+│   │       ├── original_payload/
+│   │       ├── source_manifest.json
+│   │       ├── source_hashes.sha256
+│   │       ├── source_metadata.json
+│   │       ├── source_tree.txt
+│   │       ├── detected_provider.json
+│   │       ├── detected_format.json
+│   │       ├── import_timestamp.json
+│   │       └── DO_NOT_MODIFY.md
+│   ├── safe_working_copies/
+│   ├── extraction_workspaces/
+│   ├── source_hash_index/
+│   ├── corruption_reports/
+│   ├── duplicate_source_reports/
+│   └── chain_of_custody/
+│       ├── receipt_log.jsonl
+│       ├── copy_log.jsonl
+│       ├── hash_log.jsonl
+│       └── processing_log.jsonl
+│
+├── 04_IMPORT_ORCHESTRATION/
+│   ├── README.md
+│   ├── import_orchestrator/
+│   ├── import_planner/
+│   ├── import_jobs/
+│   ├── import_queue/
+│   ├── import_state/
+│   ├── import_history/
+│   ├── source_inventory/
+│   ├── provider_detection/
+│   ├── format_detection/
+│   ├── version_detection/
+│   ├── encoding_detection/
+│   ├── archive_extraction/
+│   ├── file_enumeration/
+│   ├── import_validation/
+│   ├── import_deduplication/
+│   ├── import_resume/
+│   ├── import_rollback/
+│   ├── partial_import_handling/
+│   ├── interrupted_import_recovery/
+│   ├── import_statistics/
+│   ├── import_reports/
+│   └── import_schemas/
+│
+├── 05_PROVIDER_IMPORTERS/
+│   ├── README.md
+│   ├── PROVIDER_IMPORTER_CONTRACT.md
+│   ├── importer_registry.json
+│   ├── shared_importer_contract/
+│   ├── chatgpt/
+│   │   ├── README.md
+│   │   ├── format_detection/
+│   │   ├── export_versions/
+│   │   ├── conversation_parser/
+│   │   ├── message_parser/
+│   │   ├── branch_parser/
+│   │   ├── attachment_parser/
+│   │   ├── metadata_parser/
+│   │   ├── account_metadata_parser/
+│   │   ├── timestamp_parser/
+│   │   ├── identifier_parser/
+│   │   ├── content_parser/
+│   │   ├── code_block_parser/
+│   │   ├── citation_parser/
+│   │   ├── malformed_export_handling/
+│   │   ├── compatibility/
+│   │   ├── fixtures/
+│   │   └── tests/
+│   ├── claude/
+│   │   ├── README.md
+│   │   ├── format_detection/
+│   │   ├── export_versions/
+│   │   ├── conversation_parser/
+│   │   ├── message_parser/
+│   │   ├── attachment_parser/
+│   │   ├── metadata_parser/
+│   │   ├── timestamp_parser/
+│   │   ├── identifier_parser/
+│   │   ├── content_parser/
+│   │   ├── code_block_parser/
+│   │   ├── malformed_export_handling/
+│   │   ├── compatibility/
+│   │   ├── fixtures/
+│   │   └── tests/
+│   ├── gemini/
+│   │   ├── README.md
+│   │   ├── format_detection/
+│   │   ├── export_versions/
+│   │   ├── conversation_parser/
+│   │   ├── message_parser/
+│   │   ├── attachment_parser/
+│   │   ├── metadata_parser/
+│   │   ├── timestamp_parser/
+│   │   ├── identifier_parser/
+│   │   ├── content_parser/
+│   │   ├── malformed_export_handling/
+│   │   ├── compatibility/
+│   │   ├── fixtures/
+│   │   └── tests/
+│   ├── generic_json/
+│   │   ├── schema_discovery/
+│   │   ├── mapping_profiles/
+│   │   ├── structural_inference/
+│   │   ├── field_mapping/
+│   │   ├── fixtures/
+│   │   └── tests/
+│   ├── generic_jsonl/
+│   ├── generic_html/
+│   ├── generic_markdown/
+│   ├── generic_text/
+│   ├── generic_csv/
+│   ├── custom_mapping_profiles/
+│   ├── community_importers/
+│   ├── experimental_importers/
+│   ├── disabled_importers/
+│   └── future_providers/
+│       ├── provider_A/
+│       ├── provider_B/
+│       ├── provider_C/
+│       ├── provider_D/
+│       ├── provider_E/
+│       ├── provider_F/
+│       ├── provider_G/
+│       ├── provider_H/
+│       ├── provider_I/
+│       ├── provider_J/
+│       ├── provider_K/
+│       └── provider_L/
+│
+├── 06_FORMAT_AND_VERSION_COMPATIBILITY/
+│   ├── README.md
+│   ├── format_registry.json
+│   ├── version_registry.json
+│   ├── compatibility_matrix/
+│   ├── format_signatures/
+│   ├── schema_fingerprints/
+│   ├── provider_fingerprints/
+│   ├── historical_formats/
+│   ├── current_formats/
+│   ├── unknown_formats/
+│   ├── partially_supported_formats/
+│   ├── deprecated_formats/
+│   ├── format_diff_engine/
+│   ├── format_regression_detection/
+│   ├── compatibility_tests/
+│   └── compatibility_reports/
+│
+├── 07_NORMALIZATION_PIPELINE/
+│   ├── README.md
+│   ├── NORMALIZATION_CONTRACT.md
+│   ├── normalization_orchestrator/
+│   ├── source_record_ingestion/
+│   ├── provider_field_mapping/
+│   ├── identifier_normalization/
+│   ├── timestamp_normalization/
+│   ├── timezone_normalization/
+│   ├── role_normalization/
+│   ├── speaker_normalization/
+│   ├── content_normalization/
+│   ├── whitespace_preservation/
+│   ├── markdown_preservation/
+│   ├── code_preservation/
+│   ├── citation_preservation/
+│   ├── link_preservation/
+│   ├── attachment_reference_normalization/
+│   ├── branch_normalization/
+│   ├── parent_child_normalization/
+│   ├── ordering_normalization/
+│   ├── metadata_normalization/
+│   ├── title_normalization/
+│   ├── provider_metadata_preservation/
+│   ├── unknown_field_preservation/
+│   ├── loss_detection/
+│   ├── normalization_validation/
+│   ├── normalization_diff/
+│   ├── normalization_reports/
+│   └── rejected_normalizations/
+│
+├── 08_CANONICAL_DATA_MODEL/
+│   ├── README.md
+│   ├── DATA_MODEL_TRUTH.md
+│   ├── CANONICAL_FORMAT_VERSION
+│   ├── library.schema.json
+│   ├── provider.schema.json
+│   ├── import.schema.json
+│   ├── conversation.schema.json
+│   ├── conversation_branch.schema.json
+│   ├── message.schema.json
+│   ├── message_content.schema.json
+│   ├── message_role.schema.json
+│   ├── attachment.schema.json
+│   ├── code_block.schema.json
+│   ├── link.schema.json
+│   ├── citation.schema.json
+│   ├── tag.schema.json
+│   ├── folder.schema.json
+│   ├── collection.schema.json
+│   ├── bookmark.schema.json
+│   ├── note.schema.json
+│   ├── favorite.schema.json
+│   ├── search_query.schema.json
+│   ├── saved_search.schema.json
+│   ├── filter.schema.json
+│   ├── export_profile.schema.json
+│   ├── backup_manifest.schema.json
+│   ├── source_reference.schema.json
+│   ├── provenance.schema.json
+│   ├── integrity_record.schema.json
+│   ├── models/
+│   ├── relationships/
+│   ├── constraints/
+│   ├── enumerations/
+│   ├── validators/
+│   ├── versioning/
+│   ├── migrations/
+│   ├── backwards_compatibility/
+│   └── model_tests/
+│
+├── 09_LIBRARY_STORAGE/
+│   ├── README.md
+│   ├── STORAGE_BOUNDARY.md
+│   ├── storage_engine/
+│   ├── storage_abstraction/
+│   ├── database/
+│   │   ├── schemas/
+│   │   ├── tables/
+│   │   ├── indexes/
+│   │   ├── constraints/
+│   │   ├── triggers/
+│   │   ├── views/
+│   │   ├── migrations/
+│   │   ├── migration_history/
+│   │   ├── migration_verification/
+│   │   ├── integrity_checks/
+│   │   ├── repair/
+│   │   └── optimization/
+│   ├── conversation_store/
+│   ├── message_store/
+│   ├── metadata_store/
+│   ├── attachment_store/
+│   ├── extracted_content_store/
+│   ├── organization_store/
+│   ├── settings_store/
+│   ├── search_state_store/
+│   ├── history_store/
+│   ├── provenance_store/
+│   ├── integrity_store/
+│   ├── storage_transactions/
+│   ├── write_ahead_recovery/
+│   ├── atomic_operations/
+│   ├── corruption_detection/
+│   ├── corruption_repair/
+│   ├── storage_compaction/
+│   ├── storage_statistics/
+│   └── storage_tests/
+│
+├── 10_SEARCH_INDEXING/
+│   ├── README.md
+│   ├── SEARCH_INDEX_TRUTH.md
+│   ├── indexing_orchestrator/
+│   ├── indexing_queue/
+│   ├── full_text_index/
+│   │   ├── conversation_titles/
+│   │   ├── user_messages/
+│   │   ├── assistant_messages/
+│   │   ├── all_messages/
+│   │   ├── code_blocks/
+│   │   ├── links/
+│   │   ├── attachment_names/
+│   │   ├── notes/
+│   │   └── tags/
+│   ├── metadata_indexes/
+│   │   ├── provider/
+│   │   ├── dates/
+│   │   ├── roles/
+│   │   ├── models/
+│   │   ├── tags/
+│   │   ├── folders/
+│   │   ├── collections/
+│   │   ├── favorites/
+│   │   ├── attachments/
+│   │   └── import_batches/
+│   ├── tokenization/
+│   ├── normalization/
+│   ├── stemming/
+│   ├── punctuation_handling/
+│   ├── unicode_handling/
+│   ├── case_handling/
+│   ├── phrase_indexing/
+│   ├── prefix_indexing/
+│   ├── exact_match_indexing/
+│   ├── code_aware_indexing/
+│   ├── incremental_indexing/
+│   ├── index_rebuild/
+│   ├── index_repair/
+│   ├── index_integrity/
+│   ├── index_versioning/
+│   ├── stale_index_detection/
+│   ├── indexing_progress/
+│   ├── indexing_reports/
+│   └── indexing_tests/
+│
+├── 11_QUERY_ENGINE/
+│   ├── README.md
+│   ├── query_parser/
+│   ├── query_planner/
+│   ├── query_executor/
+│   ├── query_optimizer/
+│   ├── plain_text_search/
+│   ├── exact_phrase_search/
+│   ├── boolean_search/
+│   ├── prefix_search/
+│   ├── wildcard_search/
+│   ├── field_search/
+│   ├── title_search/
+│   ├── message_search/
+│   ├── user_message_search/
+│   ├── assistant_message_search/
+│   ├── code_search/
+│   ├── link_search/
+│   ├── attachment_search/
+│   ├── tag_search/
+│   ├── note_search/
+│   ├── date_search/
+│   ├── provider_search/
+│   ├── model_search/
+│   ├── conversation_length_search/
+│   ├── combined_filters/
+│   ├── exclusions/
+│   ├── result_ranking/
+│   ├── result_highlighting/
+│   ├── result_snippets/
+│   ├── result_grouping/
+│   ├── result_sorting/
+│   ├── result_pagination/
+│   ├── search_history/
+│   ├── saved_queries/
+│   ├── query_explain/
+│   ├── malformed_query_handling/
+│   ├── query_performance/
+│   └── query_tests/
+│
+├── 12_LIBRARY_ORGANIZATION/
+│   ├── README.md
+│   ├── tags/
+│   │   ├── tag_creation/
+│   │   ├── tag_assignment/
+│   │   ├── tag_removal/
+│   │   ├── tag_rename/
+│   │   ├── tag_merge/
+│   │   ├── tag_delete/
+│   │   └── tag_statistics/
+│   ├── folders/
+│   │   ├── folder_creation/
+│   │   ├── folder_assignment/
+│   │   ├── nested_folders/
+│   │   ├── folder_move/
+│   │   ├── folder_rename/
+│   │   └── folder_delete/
+│   ├── collections/
+│   │   ├── manual_collections/
+│   │   ├── smart_collections/
+│   │   ├── dynamic_collections/
+│   │   └── collection_rules/
+│   ├── favorites/
+│   ├── bookmarks/
+│   ├── pinned_conversations/
+│   ├── archived_conversations/
+│   ├── hidden_conversations/
+│   ├── custom_titles/
+│   ├── conversation_notes/
+│   ├── message_notes/
+│   ├── manual_metadata/
+│   ├── saved_filters/
+│   ├── saved_searches/
+│   ├── recently_viewed/
+│   ├── recently_imported/
+│   ├── organization_history/
+│   ├── undo_redo/
+│   └── organization_tests/
+│
+├── 13_CONVERSATION_IDENTITY_AND_DEDUPLICATION/
+│   ├── README.md
+│   ├── identity_engine/
+│   ├── provider_identity/
+│   ├── source_identifier_matching/
+│   ├── content_fingerprint/
+│   ├── message_fingerprint/
+│   ├── conversation_fingerprint/
+│   ├── exact_duplicate_detection/
+│   ├── partial_duplicate_detection/
+│   ├── repeated_export_detection/
+│   ├── overlapping_export_detection/
+│   ├── changed_conversation_detection/
+│   ├── branch_identity/
+│   ├── attachment_identity/
+│   ├── collision_detection/
+│   ├── merge_planning/
+│   ├── merge_execution/
+│   ├── merge_history/
+│   ├── merge_rollback/
+│   ├── duplicate_review_queue/
+│   ├── rejected_matches/
+│   ├── identity_reports/
+│   └── identity_tests/
+│
+├── 14_MESSAGE_CONTENT_PROCESSING/
+│   ├── README.md
+│   ├── message_parser/
+│   ├── content_block_parser/
+│   ├── plain_text/
+│   ├── markdown/
+│   ├── headings/
+│   ├── lists/
+│   ├── tables/
+│   ├── blockquotes/
+│   ├── inline_code/
+│   ├── code_blocks/
+│   ├── links/
+│   ├── citations/
+│   ├── mathematical_notation/
+│   ├── structured_data/
+│   ├── embedded_metadata/
+│   ├── unsupported_content/
+│   ├── content_preservation/
+│   ├── content_rendering_model/
+│   ├── content_integrity/
+│   └── content_tests/
+│
+├── 15_CODE_AND_TECHNICAL_CONTENT/
+│   ├── README.md
+│   ├── code_block_detection/
+│   ├── language_hint_detection/
+│   ├── fenced_code_parser/
+│   ├── inline_code_parser/
+│   ├── command_detection/
+│   ├── filesystem_path_detection/
+│   ├── filename_detection/
+│   ├── configuration_fragment_detection/
+│   ├── diff_detection/
+│   ├── stack_trace_detection/
+│   ├── log_fragment_detection/
+│   ├── code_block_index/
+│   ├── code_block_search/
+│   ├── code_block_viewer/
+│   ├── code_copy/
+│   ├── code_export/
+│   ├── conversation_code_inventory/
+│   ├── technical_content_statistics/
+│   └── technical_content_tests/
+│
+├── 16_LINKS_CITATIONS_AND_REFERENCES/
+│   ├── README.md
+│   ├── url_detection/
+│   ├── url_normalization/
+│   ├── url_index/
+│   ├── citation_detection/
+│   ├── citation_preservation/
+│   ├── reference_detection/
+│   ├── file_reference_detection/
+│   ├── cross_message_references/
+│   ├── link_inventory/
+│   ├── broken_reference_marking/
+│   ├── duplicate_link_detection/
+│   ├── domain_statistics/
+│   ├── conversation_reference_map/
+│   └── reference_tests/
+│
+├── 17_ATTACHMENTS_AND_EMBEDDED_FILES/
+│   ├── README.md
+│   ├── attachment_registry/
+│   ├── source_attachment_references/
+│   ├── attachment_import/
+│   ├── attachment_hashing/
+│   ├── attachment_deduplication/
+│   ├── attachment_metadata/
+│   ├── attachment_type_detection/
+│   ├── attachment_storage/
+│   ├── attachment_missing_state/
+│   ├── attachment_corruption_detection/
+│   ├── attachment_preview/
+│   ├── attachment_open/
+│   ├── attachment_export/
+│   ├── attachment_search/
+│   ├── orphan_attachment_detection/
+│   ├── unreferenced_attachment_detection/
+│   ├── attachment_statistics/
+│   └── attachment_tests/
+│
+├── 18_METADATA_AND_STATISTICS/
+│   ├── README.md
+│   ├── metadata_engine/
+│   ├── conversation_metadata/
+│   ├── message_metadata/
+│   ├── provider_metadata/
+│   ├── import_metadata/
+│   ├── temporal_statistics/
+│   │   ├── conversations_by_day/
+│   │   ├── conversations_by_week/
+│   │   ├── conversations_by_month/
+│   │   ├── messages_by_day/
+│   │   └── activity_timeline/
+│   ├── provider_statistics/
+│   ├── conversation_statistics/
+│   ├── message_statistics/
+│   ├── role_statistics/
+│   ├── code_statistics/
+│   ├── attachment_statistics/
+│   ├── tag_statistics/
+│   ├── collection_statistics/
+│   ├── storage_statistics/
+│   ├── library_statistics/
+│   ├── statistics_cache/
+│   ├── statistics_rebuild/
+│   └── statistics_tests/
+│
+├── 19_CONVERSATION_VIEW_MODEL/
+│   ├── README.md
+│   ├── conversation_loader/
+│   ├── conversation_navigation/
+│   ├── message_navigation/
+│   ├── branch_navigation/
+│   ├── message_anchor/
+│   ├── search_result_jump/
+│   ├── collapsed_messages/
+│   ├── expanded_messages/
+│   ├── message_role_display/
+│   ├── timestamp_display/
+│   ├── metadata_display/
+│   ├── code_display/
+│   ├── attachment_display/
+│   ├── citation_display/
+│   ├── link_display/
+│   ├── message_selection/
+│   ├── multi_message_selection/
+│   ├── copy_selection/
+│   ├── export_selection/
+│   ├── bookmark_selection/
+│   ├── note_selection/
+│   └── conversation_view_tests/
+│
+├── 20_DESKTOP_APPLICATION/
+│   ├── README.md
+│   ├── application_shell/
+│   │   ├── startup/
+│   │   ├── first_run/
+│   │   ├── library_open/
+│   │   ├── library_create/
+│   │   ├── main_window/
+│   │   ├── navigation/
+│   │   ├── status_bar/
+│   │   ├── notification_area/
+│   │   ├── error_area/
+│   │   ├── background_activity/
+│   │   └── shutdown/
+│   ├── screens/
+│   │   ├── welcome/
+│   │   ├── import/
+│   │   ├── library/
+│   │   ├── search/
+│   │   ├── conversation/
+│   │   ├── tags/
+│   │   ├── folders/
+│   │   ├── collections/
+│   │   ├── bookmarks/
+│   │   ├── code_browser/
+│   │   ├── attachment_browser/
+│   │   ├── statistics/
+│   │   ├── backup/
+│   │   ├── export/
+│   │   ├── diagnostics/
+│   │   ├── settings/
+│   │   └── about/
+│   ├── panels/
+│   │   ├── provider_filter/
+│   │   ├── date_filter/
+│   │   ├── tag_filter/
+│   │   ├── folder_tree/
+│   │   ├── collection_list/
+│   │   ├── search_results/
+│   │   ├── conversation_list/
+│   │   ├── conversation_metadata/
+│   │   └── import_progress/
+│   ├── dialogs/
+│   │   ├── import_source/
+│   │   ├── duplicate_review/
+│   │   ├── export/
+│   │   ├── backup/
+│   │   ├── restore/
+│   │   ├── delete_confirmation/
+│   │   ├── database_repair/
+│   │   └── migration/
+│   ├── commands/
+│   ├── keyboard_shortcuts/
+│   ├── drag_and_drop/
+│   ├── clipboard/
+│   ├── undo_redo/
+│   ├── recent_items/
+│   ├── window_state/
+│   ├── accessibility/
+│   │   ├── keyboard_navigation/
+│   │   ├── focus_management/
+│   │   ├── screen_reader_labels/
+│   │   ├── scalable_text/
+│   │   ├── reduced_motion/
+│   │   ├── high_contrast/
+│   │   └── readable_errors/
+│   ├── localization/
+│   │   ├── locales/
+│   │   ├── message_catalog/
+│   │   ├── date_formats/
+│   │   └── number_formats/
+│   ├── themes/
+│   │   ├── system/
+│   │   ├── light/
+│   │   ├── dark/
+│   │   └── high_contrast/
+│   └── desktop_application_tests/
+│
+├── 21_SEARCH_INTERFACE/
+│   ├── README.md
+│   ├── search_bar/
+│   ├── advanced_search/
+│   ├── search_syntax_help/
+│   ├── filter_builder/
+│   ├── active_filter_display/
+│   ├── result_list/
+│   ├── result_snippets/
+│   ├── match_highlighting/
+│   ├── conversation_grouping/
+│   ├── message_grouping/
+│   ├── provider_grouping/
+│   ├── result_sorting/
+│   ├── result_navigation/
+│   ├── saved_search_manager/
+│   ├── search_history_view/
+│   ├── empty_results/
+│   ├── large_result_sets/
+│   ├── search_performance_feedback/
+│   └── search_interface_tests/
+│
+├── 22_IMPORT_INTERFACE/
+│   ├── README.md
+│   ├── drop_zone/
+│   ├── file_picker/
+│   ├── directory_picker/
+│   ├── provider_detection_display/
+│   ├── format_detection_display/
+│   ├── import_preview/
+│   ├── duplicate_preview/
+│   ├── import_options/
+│   ├── import_progress/
+│   ├── import_statistics/
+│   ├── import_warnings/
+│   ├── import_failures/
+│   ├── import_completion/
+│   ├── retry_failed_import/
+│   ├── cancel_import/
+│   ├── resume_import/
+│   └── import_interface_tests/
+│
+├── 23_EXPORT_ENGINE/
+│   ├── README.md
+│   ├── EXPORT_TRUTH.md
+│   ├── export_orchestrator/
+│   ├── export_planner/
+│   ├── export_selection/
+│   ├── export_profiles/
+│   ├── full_conversation_export/
+│   ├── selected_message_export/
+│   ├── search_result_export/
+│   ├── collection_export/
+│   ├── folder_export/
+│   ├── tag_export/
+│   ├── code_export/
+│   ├── attachment_export/
+│   ├── library_export/
+│   ├── formats/
+│   │   ├── plaintext/
+│   │   ├── markdown/
+│   │   ├── json/
+│   │   ├── jsonl/
+│   │   ├── csv/
+│   │   ├── html/
+│   │   ├── printable_document/
+│   │   └── canonical_archive/
+│   ├── filename_generation/
+│   ├── directory_layout_generation/
+│   ├── metadata_inclusion/
+│   ├── attachment_inclusion/
+│   ├── source_metadata_inclusion/
+│   ├── export_redaction/
+│   ├── export_validation/
+│   ├── export_checksums/
+│   ├── export_manifests/
+│   ├── export_reports/
+│   └── export_tests/
+│
+├── 24_BACKUP_AND_RESTORE/
+│   ├── README.md
+│   ├── BACKUP_FORMAT.md
+│   ├── backup_orchestrator/
+│   ├── full_backup/
+│   ├── incremental_backup/
+│   ├── differential_backup/
+│   ├── library_backup/
+│   ├── database_backup/
+│   ├── attachment_backup/
+│   ├── settings_backup/
+│   ├── organization_backup/
+│   ├── backup_manifest/
+│   ├── backup_checksums/
+│   ├── backup_verification/
+│   ├── backup_rotation/
+│   ├── backup_retention/
+│   ├── restore_orchestrator/
+│   ├── full_restore/
+│   ├── selective_restore/
+│   ├── restore_validation/
+│   ├── restore_conflict_handling/
+│   ├── restore_rollback/
+│   ├── damaged_backup_detection/
+│   ├── interrupted_restore_recovery/
+│   ├── migration_to_new_machine/
+│   ├── portable_library_copy/
+│   ├── backup_reports/
+│   └── backup_restore_tests/
+│
+├── 25_DATA_INTEGRITY/
+│   ├── README.md
+│   ├── INTEGRITY_MODEL.md
+│   ├── database_integrity/
+│   ├── message_count_integrity/
+│   ├── conversation_integrity/
+│   ├── relationship_integrity/
+│   ├── attachment_integrity/
+│   ├── source_reference_integrity/
+│   ├── search_index_integrity/
+│   ├── organization_integrity/
+│   ├── hash_verification/
+│   ├── orphan_detection/
+│   ├── missing_record_detection/
+│   ├── inconsistent_record_detection/
+│   ├── duplicate_record_detection/
+│   ├── integrity_scan/
+│   ├── repair_planner/
+│   ├── safe_repair/
+│   ├── repair_rollback/
+│   ├── repair_reports/
+│   └── integrity_tests/
+│
+├── 26_PRIVACY_AND_SECURITY/
+│   ├── README.md
+│   ├── THREAT_MODEL.md
+│   ├── TRUST_BOUNDARY_MAP.md
+│   ├── LOCAL_DATA_POLICY.md
+│   ├── NETWORK_POLICY.md
+│   ├── SECRET_HANDLING_POLICY.md
+│   ├── FILESYSTEM_POLICY.md
+│   ├── UPDATE_PRIVACY_POLICY.md
+│   ├── no_telemetry/
+│   ├── network_default_deny/
+│   ├── outbound_connection_detection/
+│   ├── local_data_boundary/
+│   ├── filesystem_permissions/
+│   ├── sensitive_path_detection/
+│   ├── temporary_file_handling/
+│   ├── clipboard_privacy/
+│   ├── diagnostic_redaction/
+│   ├── export_redaction/
+│   ├── metadata_redaction/
+│   ├── secret_detection/
+│   ├── encryption_boundary/
+│   │   ├── optional_library_encryption/
+│   │   ├── key_management/
+│   │   ├── key_recovery/
+│   │   └── encrypted_backup/
+│   ├── secure_deletion_boundary/
+│   ├── privacy_audit/
+│   ├── security_audit/
+│   ├── privacy_tests/
+│   └── security_tests/
+│
+├── 27_SETTINGS_AND_CONFIGURATION/
+│   ├── README.md
+│   ├── settings.schema.json
+│   ├── default_settings/
+│   ├── user_settings/
+│   ├── library_settings/
+│   ├── import_settings/
+│   ├── search_settings/
+│   ├── viewer_settings/
+│   ├── export_settings/
+│   ├── backup_settings/
+│   ├── appearance_settings/
+│   ├── accessibility_settings/
+│   ├── privacy_settings/
+│   ├── advanced_settings/
+│   ├── settings_migrations/
+│   ├── settings_validation/
+│   ├── settings_reset/
+│   ├── settings_import/
+│   ├── settings_export/
+│   └── settings_tests/
+│
+├── 28_DIAGNOSTICS_AND_OBSERVABILITY/
+│   ├── README.md
+│   ├── DIAGNOSTICS_PRIVACY_BOUNDARY.md
+│   ├── local_diagnostics/
+│   ├── structured_logging/
+│   ├── human_readable_logging/
+│   ├── application_logs/
+│   ├── startup_logs/
+│   ├── shutdown_logs/
+│   ├── import_logs/
+│   ├── parser_logs/
+│   ├── normalization_logs/
+│   ├── database_logs/
+│   ├── indexing_logs/
+│   ├── search_logs/
+│   ├── export_logs/
+│   ├── backup_logs/
+│   ├── restore_logs/
+│   ├── migration_logs/
+│   ├── integrity_logs/
+│   ├── packaging_logs/
+│   ├── crash_reports/
+│   ├── full_tracebacks/
+│   ├── event_timeline/
+│   ├── performance_metrics/
+│   ├── memory_metrics/
+│   ├── storage_metrics/
+│   ├── indexing_metrics/
+│   ├── query_metrics/
+│   ├── diagnostic_bundle_builder/
+│   ├── diagnostic_redaction/
+│   ├── log_rotation/
+│   ├── log_retention/
+│   └── diagnostics_tests/
+│
+├── 29_ERROR_AND_FAILURE_HANDLING/
+│   ├── README.md
+│   ├── ERROR_MODEL.md
+│   ├── error_catalog/
+│   ├── error_codes/
+│   ├── user_visible_errors/
+│   ├── internal_errors/
+│   ├── recoverable_errors/
+│   ├── unrecoverable_errors/
+│   ├── import_failures/
+│   ├── parser_failures/
+│   ├── normalization_failures/
+│   ├── storage_failures/
+│   ├── indexing_failures/
+│   ├── query_failures/
+│   ├── export_failures/
+│   ├── backup_failures/
+│   ├── restore_failures/
+│   ├── migration_failures/
+│   ├── integrity_failures/
+│   ├── attachment_failures/
+│   ├── graceful_degradation/
+│   ├── safe_mode/
+│   ├── recovery_mode/
+│   ├── crash_recovery/
+│   ├── failure_evidence/
+│   ├── failure_reports/
+│   └── failure_tests/
+│
+├── 30_DATABASE_MIGRATION_AND_EVOLUTION/
+│   ├── README.md
+│   ├── MIGRATION_POLICY.md
+│   ├── schema_versions/
+│   ├── migration_registry/
+│   ├── migration_planner/
+│   ├── forward_migrations/
+│   ├── rollback_migrations/
+│   ├── data_transformations/
+│   ├── compatibility_migrations/
+│   ├── large_library_migrations/
+│   ├── interrupted_migration_recovery/
+│   ├── migration_snapshots/
+│   ├── pre_migration_checks/
+│   ├── post_migration_checks/
+│   ├── migration_verification/
+│   ├── migration_benchmarks/
+│   ├── migration_reports/
+│   └── migration_tests/
+│
+├── 31_TESTS/
+│   ├── README.md
+│   ├── unit/
+│   │   ├── intake/
+│   │   ├── provider_detection/
+│   │   ├── format_detection/
+│   │   ├── importers/
+│   │   ├── normalization/
+│   │   ├── canonical_model/
+│   │   ├── storage/
+│   │   ├── indexing/
+│   │   ├── queries/
+│   │   ├── organization/
+│   │   ├── deduplication/
+│   │   ├── content_processing/
+│   │   ├── code_extraction/
+│   │   ├── links/
+│   │   ├── attachments/
+│   │   ├── statistics/
+│   │   ├── conversation_view/
+│   │   ├── export/
+│   │   ├── backup/
+│   │   ├── restore/
+│   │   ├── integrity/
+│   │   ├── privacy/
+│   │   ├── security/
+│   │   ├── settings/
+│   │   └── diagnostics/
+│   ├── integration/
+│   │   ├── intake_to_detection/
+│   │   ├── detection_to_importer/
+│   │   ├── importer_to_normalization/
+│   │   ├── normalization_to_storage/
+│   │   ├── storage_to_index/
+│   │   ├── index_to_query/
+│   │   ├── query_to_viewer/
+│   │   ├── organization_to_storage/
+│   │   ├── export_pipeline/
+│   │   ├── backup_pipeline/
+│   │   ├── restore_pipeline/
+│   │   └── full_pipeline/
+│   ├── end_to_end/
+│   │   ├── empty_library/
+│   │   ├── first_import/
+│   │   ├── repeated_import/
+│   │   ├── multi_provider_import/
+│   │   ├── search_large_library/
+│   │   ├── organize_library/
+│   │   ├── export_conversation/
+│   │   ├── backup_restore/
+│   │   ├── computer_migration/
+│   │   └── damaged_library_recovery/
+│   ├── regression/
+│   │   ├── provider_formats/
+│   │   ├── parser_behavior/
+│   │   ├── normalization/
+│   │   ├── search_results/
+│   │   ├── migrations/
+│   │   ├── exports/
+│   │   └── backups/
+│   ├── boundary/
+│   │   ├── empty_exports/
+│   │   ├── huge_conversations/
+│   │   ├── huge_messages/
+│   │   ├── huge_code_blocks/
+│   │   ├── huge_attachments/
+│   │   ├── huge_libraries/
+│   │   ├── extreme_dates/
+│   │   ├── malformed_unicode/
+│   │   ├── deeply_nested_data/
+│   │   └── maximum_path_lengths/
+│   ├── adversarial/
+│   │   ├── malformed_archives/
+│   │   ├── zip_bombs/
+│   │   ├── path_traversal/
+│   │   ├── symlink_escape/
+│   │   ├── malicious_filenames/
+│   │   ├── hostile_json/
+│   │   ├── hostile_html/
+│   │   ├── hostile_markdown/
+│   │   └── resource_exhaustion/
+│   ├── corruption/
+│   ├── recovery/
+│   ├── migration/
+│   ├── accessibility/
+│   ├── usability/
+│   ├── performance/
+│   ├── memory/
+│   ├── storage/
+│   ├── packaging/
+│   ├── release/
+│   ├── privacy/
+│   ├── security/
+│   ├── offline_operation/
+│   ├── no_ai_runtime/
+│   ├── fixtures/
+│   ├── golden_results/
+│   ├── expected_failures/
+│   ├── test_manifests/
+│   ├── test_reports/
+│   └── test_evidence/
+│
+├── 32_FIXTURES_AND_SYNTHETIC_DATA/
+│   ├── README.md
+│   ├── synthetic_chatgpt_exports/
+│   │   ├── minimal/
+│   │   ├── normal/
+│   │   ├── branching/
+│   │   ├── code_heavy/
+│   │   ├── attachment_heavy/
+│   │   ├── long_conversation/
+│   │   ├── huge_library/
+│   │   ├── malformed/
+│   │   ├── duplicated/
+│   │   └── historical_versions/
+│   ├── synthetic_claude_exports/
+│   │   ├── minimal/
+│   │   ├── normal/
+│   │   ├── code_heavy/
+│   │   ├── attachment_heavy/
+│   │   ├── long_conversation/
+│   │   ├── huge_library/
+│   │   ├── malformed/
+│   │   ├── duplicated/
+│   │   └── historical_versions/
+│   ├── synthetic_gemini_exports/
+│   │   ├── minimal/
+│   │   ├── normal/
+│   │   ├── code_heavy/
+│   │   ├── attachment_heavy/
+│   │   ├── long_conversation/
+│   │   ├── huge_library/
+│   │   ├── malformed/
+│   │   ├── duplicated/
+│   │   └── historical_versions/
+│   ├── generic_json_exports/
+│   ├── generic_jsonl_exports/
+│   ├── generic_html_exports/
+│   ├── generic_markdown_exports/
+│   ├── generic_text_exports/
+│   ├── encoding_edge_cases/
+│   ├── unicode_edge_cases/
+│   ├── timestamp_edge_cases/
+│   ├── code_samples/
+│   ├── attachment_samples/
+│   ├── duplicate_samples/
+│   ├── corrupted_samples/
+│   ├── hostile_samples/
+│   ├── performance_datasets/
+│   └── fixture_manifests/
+│
+├── 33_GOLDEN_CORPUS/
+│   ├── README.md
+│   ├── CORPUS_TRUTH.md
+│   ├── source_exports/
+│   ├── expected_normalized_records/
+│   ├── expected_conversation_counts/
+│   ├── expected_message_counts/
+│   ├── expected_attachments/
+│   ├── expected_code_blocks/
+│   ├── expected_links/
+│   ├── expected_search_results/
+│   ├── expected_duplicate_matches/
+│   ├── expected_exports/
+│   ├── expected_statistics/
+│   ├── expected_integrity_results/
+│   ├── provider_version_snapshots/
+│   ├── corpus_hashes/
+│   ├── corpus_provenance/
+│   └── corpus_validation/
+│
+├── 34_BENCHMARKS/
+│   ├── README.md
+│   ├── benchmark_registry.json
+│   ├── import_speed/
+│   ├── normalization_speed/
+│   ├── database_write_speed/
+│   ├── indexing_speed/
+│   ├── search_latency/
+│   ├── search_throughput/
+│   ├── result_ranking/
+│   ├── startup_time/
+│   ├── library_open_time/
+│   ├── conversation_open_time/
+│   ├── scrolling_performance/
+│   ├── code_rendering_performance/
+│   ├── attachment_loading/
+│   ├── duplicate_detection_speed/
+│   ├── export_speed/
+│   ├── backup_speed/
+│   ├── restore_speed/
+│   ├── migration_speed/
+│   ├── integrity_scan_speed/
+│   ├── memory_usage/
+│   ├── idle_memory/
+│   ├── peak_memory/
+│   ├── storage_overhead/
+│   ├── index_size/
+│   ├── database_size/
+│   ├── package_size/
+│   ├── large_library/
+│   │   ├── 1k_conversations/
+│   │   ├── 10k_conversations/
+│   │   ├── 100k_conversations/
+│   │   └── million_message_scale/
+│   ├── benchmark_inputs/
+│   ├── benchmark_results/
+│   └── benchmark_reports/
+│
+├── 35_EXPERIMENTS/
+│   ├── README.md
+│   ├── experiment_registry.json
+│   ├── experiment_template/
+│   │   ├── hypothesis.md
+│   │   ├── scope.json
+│   │   ├── inputs/
+│   │   ├── procedure.md
+│   │   ├── expected_results.json
+│   │   ├── actual_results.json
+│   │   ├── evidence/
+│   │   ├── analysis.md
+│   │   ├── conclusion.md
+│   │   └── limitations.md
+│   ├── active/
+│   ├── completed/
+│   ├── failed/
+│   ├── inconclusive/
+│   ├── abandoned/
+│   ├── importer_experiments/
+│   ├── parser_experiments/
+│   ├── search_experiments/
+│   ├── indexing_experiments/
+│   ├── ranking_experiments/
+│   ├── deduplication_experiments/
+│   ├── storage_experiments/
+│   ├── performance_experiments/
+│   ├── compression_experiments/
+│   ├── interface_experiments/
+│   └── experiment_reports/
+│
+├── 36_EVIDENCE_AND_AUDIT/
+│   ├── README.md
+│   ├── EVIDENCE_STANDARD.md
+│   ├── AUDIT_STANDARD.md
+│   ├── evidence_store/
+│   │   ├── importer_evidence/
+│   │   ├── parser_evidence/
+│   │   ├── normalization_evidence/
+│   │   ├── storage_evidence/
+│   │   ├── search_evidence/
+│   │   ├── duplicate_detection_evidence/
+│   │   ├── export_evidence/
+│   │   ├── backup_evidence/
+│   │   ├── restore_evidence/
+│   │   ├── migration_evidence/
+│   │   ├── integrity_evidence/
+│   │   ├── privacy_evidence/
+│   │   ├── performance_evidence/
+│   │   ├── packaging_evidence/
+│   │   └── release_evidence/
+│   ├── evidence_manifests/
+│   ├── evidence_hashes/
+│   ├── evidence_provenance/
+│   ├── evidence_relationships/
+│   ├── evidence_index/
+│   ├── evidence_validation/
+│   ├── audit_engine/
+│   │   ├── project_truth_audit/
+│   │   ├── import_accuracy_audit/
+│   │   ├── normalization_loss_audit/
+│   │   ├── database_integrity_audit/
+│   │   ├── search_accuracy_audit/
+│   │   ├── export_fidelity_audit/
+│   │   ├── backup_restore_audit/
+│   │   ├── privacy_audit/
+│   │   ├── offline_operation_audit/
+│   │   ├── no_ai_runtime_audit/
+│   │   ├── package_audit/
+│   │   └── release_audit/
+│   ├── audit_findings/
+│   ├── audit_exceptions/
+│   ├── audit_reports/
+│   └── audit_tests/
+│
+├── 37_RECOVERY_AND_ROLLBACK/
+│   ├── README.md
+│   ├── recovery_points/
+│   ├── workspace_snapshots/
+│   ├── database_snapshots/
+│   ├── index_snapshots/
+│   ├── settings_snapshots/
+│   ├── pre_import_snapshots/
+│   ├── post_import_snapshots/
+│   ├── pre_migration_snapshots/
+│   ├── post_migration_snapshots/
+│   ├── pre_repair_snapshots/
+│   ├── failed_state_capture/
+│   ├── crash_recovery/
+│   ├── interrupted_import_recovery/
+│   ├── interrupted_index_recovery/
+│   ├── interrupted_export_recovery/
+│   ├── interrupted_backup_recovery/
+│   ├── interrupted_restore_recovery/
+│   ├── corrupted_library_recovery/
+│   ├── rollback_plans/
+│   ├── rollback_execution/
+│   ├── recovery_verification/
+│   └── recovery_reports/
+│
+├── 38_DEVELOPER_TOOLS/
+│   ├── README.md
+│   ├── workspace_creator/
+│   ├── project_tree_generator/
+│   ├── fixture_generator/
+│   ├── export_fixture_builder/
+│   ├── provider_format_inspector/
+│   ├── importer_inspector/
+│   ├── parser_inspector/
+│   ├── normalized_record_inspector/
+│   ├── database_browser/
+│   ├── database_integrity_checker/
+│   ├── search_index_inspector/
+│   ├── query_explainer/
+│   ├── duplicate_inspector/
+│   ├── attachment_inspector/
+│   ├── migration_runner/
+│   ├── migration_verifier/
+│   ├── benchmark_runner/
+│   ├── test_runner/
+│   ├── evidence_browser/
+│   ├── audit_runner/
+│   ├── package_builder/
+│   ├── release_verifier/
+│   ├── forbidden_artifact_scanner/
+│   ├── network_activity_checker/
+│   ├── no_ai_dependency_checker/
+│   ├── privacy_boundary_checker/
+│   ├── project_truth_checker/
+│   ├── workspace_diff/
+│   ├── snapshot_creator/
+│   ├── archive_manager/
+│   └── diagnostic_bundle_creator/
+│
+├── 39_AUTOMATION/
+│   ├── README.md
+│   ├── full_verification_pipeline/
+│   ├── importer_test_pipeline/
+│   ├── normalization_test_pipeline/
+│   ├── search_test_pipeline/
+│   ├── migration_test_pipeline/
+│   ├── benchmark_pipeline/
+│   ├── privacy_test_pipeline/
+│   ├── offline_test_pipeline/
+│   ├── no_ai_runtime_test_pipeline/
+│   ├── packaging_pipeline/
+│   ├── release_pipeline/
+│   ├── regression_pipeline/
+│   ├── compatibility_pipeline/
+│   ├── nightly_local_checks/
+│   ├── long_running_benchmarks/
+│   ├── unattended_fixture_campaigns/
+│   ├── checkpoint_manager/
+│   ├── resume_manager/
+│   ├── failure_collector/
+│   ├── report_compiler/
+│   └── automation_logs/
+│
+├── 40_DOCUMENTATION/
+│   ├── README.md
+│   ├── architecture/
+│   │   ├── system_overview.md
+│   │   ├── end_to_end_data_flow.md
+│   │   ├── import_architecture.md
+│   │   ├── provider_adapter_architecture.md
+│   │   ├── normalization_architecture.md
+│   │   ├── canonical_model_architecture.md
+│   │   ├── storage_architecture.md
+│   │   ├── indexing_architecture.md
+│   │   ├── query_architecture.md
+│   │   ├── deduplication_architecture.md
+│   │   ├── organization_architecture.md
+│   │   ├── export_architecture.md
+│   │   ├── backup_architecture.md
+│   │   ├── recovery_architecture.md
+│   │   ├── privacy_architecture.md
+│   │   ├── trust_boundaries.md
+│   │   ├── packaging_architecture.md
+│   │   └── evidence_architecture.md
+│   ├── concepts/
+│   │   ├── local_conversation_library.md
+│   │   ├── immutable_source_exports.md
+│   │   ├── canonical_conversation_model.md
+│   │   ├── provider_independent_storage.md
+│   │   ├── full_text_search.md
+│   │   ├── duplicate_export_detection.md
+│   │   ├── lossless_normalization.md
+│   │   ├── data_provenance.md
+│   │   ├── offline_first_operation.md
+│   │   └── no_ai_runtime.md
+│   ├── user_manual/
+│   │   ├── beginner_guide.md
+│   │   ├── creating_a_library.md
+│   │   ├── importing_chatgpt.md
+│   │   ├── importing_claude.md
+│   │   ├── importing_gemini.md
+│   │   ├── searching.md
+│   │   ├── advanced_search.md
+│   │   ├── tags_and_folders.md
+│   │   ├── collections.md
+│   │   ├── bookmarks.md
+│   │   ├── code_browser.md
+│   │   ├── attachments.md
+│   │   ├── exporting.md
+│   │   ├── backups.md
+│   │   ├── restoring.md
+│   │   ├── moving_to_another_computer.md
+│   │   ├── privacy.md
+│   │   └── troubleshooting.md
+│   ├── operator_manual/
+│   ├── developer_manual/
+│   ├── importer_authoring_manual/
+│   ├── schema_reference/
+│   ├── search_reference/
+│   ├── diagnostic_reference/
+│   ├── error_catalog/
+│   ├── limitation_catalog/
+│   ├── diagrams/
+│   ├── screenshots/
+│   └── glossary.md
+│
+├── 41_REPORTS/
+│   ├── README.md
+│   ├── project_status/
+│   ├── import_reports/
+│   ├── compatibility_reports/
+│   ├── normalization_reports/
+│   ├── data_integrity_reports/
+│   ├── search_reports/
+│   ├── duplicate_detection_reports/
+│   ├── storage_reports/
+│   ├── performance_reports/
+│   ├── migration_reports/
+│   ├── privacy_reports/
+│   ├── security_reports/
+│   ├── offline_operation_reports/
+│   ├── no_ai_runtime_reports/
+│   ├── packaging_reports/
+│   ├── release_reports/
+│   ├── experiment_reports/
+│   ├── benchmark_reports/
+│   ├── failure_reports/
+│   └── closure_reports/
+│
+├── 42_PACKAGING_AND_EXPORT/
+│   ├── README.md
+│   ├── PACKAGE_BOUNDARY.md
+│   ├── package_model.schema.json
+│   ├── package_planner/
+│   ├── runtime_dependency_collector/
+│   ├── application_binding/
+│   ├── importer_binding/
+│   ├── database_binding/
+│   ├── search_binding/
+│   ├── documentation_binding/
+│   ├── launcher_generation/
+│   ├── desktop_integration/
+│   ├── application_icons/
+│   ├── version_metadata/
+│   ├── package_manifest/
+│   ├── checksums/
+│   ├── clean_copy_builder/
+│   ├── internal_material_stripper/
+│   ├── forbidden_artifact_scanner/
+│   ├── private_prompt_scanner/
+│   ├── russian_doll_scanner/
+│   ├── development_evidence_scanner/
+│   ├── experiment_material_scanner/
+│   ├── secret_scanner/
+│   ├── credential_scanner/
+│   ├── cache_scanner/
+│   ├── absolute_path_scanner/
+│   ├── host_specific_data_scanner/
+│   ├── test_fixture_scanner/
+│   ├── source_export_scanner/
+│   ├── user_conversation_scanner/
+│   ├── network_dependency_scanner/
+│   ├── ai_dependency_scanner/
+│   ├── reproducible_package_builder/
+│   ├── isolated_install_verifier/
+│   ├── package_smoke_tests/
+│   ├── package_acceptance_tests/
+│   ├── package_privacy_tests/
+│   ├── package_offline_tests/
+│   ├── package_no_ai_tests/
+│   ├── generated_packages/
+│   ├── rejected_packages/
+│   └── packaging_reports/
+│
+├── 43_CUSTOMER_DELIVERABLE_TEMPLATE/
+│   ├── README_FIRST.md
+│   ├── LICENSE.md
+│   ├── VERSION
+│   ├── CHANGELOG.md
+│   ├── SUPPORTED_IMPORTS.md
+│   ├── SUPPORTED_EXPORTS.md
+│   ├── PRIVACY.md
+│   ├── OFFLINE_OPERATION.md
+│   ├── NO_AI_RUNTIME.md
+│   ├── KNOWN_LIMITATIONS.md
+│   ├── TROUBLESHOOTING.md
+│   ├── UNINSTALL.md
+│   ├── START_CONVERSATION_FOUNDRY/
+│   ├── application/
+│   │   ├── runtime/
+│   │   ├── provider_importers/
+│   │   ├── normalization/
+│   │   ├── storage/
+│   │   ├── search/
+│   │   ├── interface/
+│   │   ├── export/
+│   │   ├── backup/
+│   │   ├── recovery/
+│   │   ├── launchers/
+│   │   └── runtime_resources/
+│   ├── documentation/
+│   │   ├── beginner_guide.md
+│   │   ├── importing_conversations.md
+│   │   ├── searching_your_library.md
+│   │   ├── organizing_conversations.md
+│   │   ├── exporting.md
+│   │   ├── backup_and_restore.md
+│   │   ├── privacy_and_offline_operation.md
+│   │   └── support_information.md
+│   ├── verification/
+│   │   ├── release_manifest.json
+│   │   ├── checksums.sha256
+│   │   ├── verification_instructions.md
+│   │   └── supported_test_results.txt
+│   └── CUSTOMER_PACKAGE_MUST_NOT_CONTAIN/
+│       ├── no_russian_doll_infrastructure.txt
+│       ├── no_private_development_notes.txt
+│       ├── no_private_prompts.txt
+│       ├── no_internal_evidence.txt
+│       ├── no_experimental_material.txt
+│       ├── no_credentials.txt
+│       ├── no_secrets.txt
+│       ├── no_host_paths.txt
+│       ├── no_build_caches.txt
+│       ├── no_test_conversation_exports.txt
+│       ├── no_real_user_conversation_data.txt
+│       ├── no_network_runtime_dependencies.txt
+│       └── no_ai_runtime_dependencies.txt
+│
+├── 44_RELEASE_ENGINEERING/
+│   ├── README.md
+│   ├── release_policy.md
+│   ├── version_policy.md
+│   ├── compatibility_policy.md
+│   ├── release_manifest.schema.json
+│   ├── release_profiles/
+│   │   ├── internal_development/
+│   │   ├── research_preview/
+│   │   ├── alpha/
+│   │   ├── beta/
+│   │   ├── release_candidate/
+│   │   └── stable/
+│   ├── release_inputs/
+│   ├── release_staging/
+│   ├── release_builder/
+│   ├── release_manifest_generator/
+│   ├── checksum_generator/
+│   ├── release_truth_audit/
+│   ├── clean_environment_test/
+│   ├── isolated_install_test/
+│   ├── first_launch_test/
+│   ├── first_import_test/
+│   ├── search_smoke_test/
+│   ├── export_smoke_test/
+│   ├── backup_restore_smoke_test/
+│   ├── offline_operation_test/
+│   ├── no_ai_runtime_test/
+│   ├── no_telemetry_test/
+│   ├── forbidden_content_test/
+│   ├── privacy_boundary_test/
+│   ├── reproducibility_test/
+│   ├── upgrade_test/
+│   ├── rollback_test/
+│   ├── release_candidates/
+│   ├── rejected_releases/
+│   ├── approved_releases/
+│   ├── published_releases/
+│   └── release_closure/
+│
+├── 45_PLUGIN_AND_EXTENSION_SYSTEM/
+│   ├── README.md
+│   ├── EXTENSION_BOUNDARY.md
+│   ├── plugin_contract.schema.json
+│   ├── plugin_registry/
+│   ├── plugin_loader/
+│   ├── plugin_validator/
+│   ├── plugin_isolation/
+│   ├── plugin_failure_handling/
+│   ├── provider_importer_plugins/
+│   ├── format_parser_plugins/
+│   ├── metadata_extractor_plugins/
+│   ├── search_filter_plugins/
+│   ├── export_format_plugins/
+│   ├── attachment_handler_plugins/
+│   ├── viewer_plugins/
+│   ├── statistics_plugins/
+│   ├── organization_plugins/
+│   ├── storage_plugins/
+│   ├── disabled_plugins/
+│   ├── experimental_plugins/
+│   ├── community_plugins/
+│   ├── plugin_tests/
+│   └── future_expansion_stubs/
+│       ├── expansion_A/
+│       ├── expansion_B/
+│       ├── expansion_C/
+│       ├── expansion_D/
+│       ├── expansion_E/
+│       ├── expansion_F/
+│       ├── expansion_G/
+│       ├── expansion_H/
+│       ├── expansion_I/
+│       ├── expansion_J/
+│       ├── expansion_K/
+│       ├── expansion_L/
+│       ├── expansion_M/
+│       ├── expansion_N/
+│       ├── expansion_O/
+│       ├── expansion_P/
+│       ├── expansion_Q/
+│       ├── expansion_R/
+│       ├── expansion_S/
+│       ├── expansion_T/
+│       ├── expansion_U/
+│       ├── expansion_V/
+│       ├── expansion_W/
+│       └── expansion_X/
+│
+├── 46_PLATFORM_SUPPORT/
+│   ├── README.md
+│   ├── platform_contracts/
+│   ├── linux/
+│   │   ├── filesystem/
+│   │   ├── paths/
+│   │   ├── permissions/
+│   │   ├── desktop_integration/
+│   │   ├── launchers/
+│   │   ├── packaging/
+│   │   └── tests/
+│   ├── windows/
+│   │   ├── filesystem/
+│   │   ├── paths/
+│   │   ├── permissions/
+│   │   ├── desktop_integration/
+│   │   ├── launchers/
+│   │   ├── packaging/
+│   │   └── tests/
+│   ├── macos/
+│   │   ├── filesystem/
+│   │   ├── paths/
+│   │   ├── permissions/
+│   │   ├── desktop_integration/
+│   │   ├── launchers/
+│   │   ├── packaging/
+│   │   └── tests/
+│   ├── portable_mode/
+│   ├── platform_detection/
+│   ├── platform_capabilities/
+│   ├── platform_limitations/
+│   └── cross_platform_tests/
+│
+├── 47_UPDATE_SYSTEM/
+│   ├── README.md
+│   ├── UPDATE_BOUNDARY.md
+│   ├── update_policy/
+│   ├── update_manifest.schema.json
+│   ├── update_checker/
+│   ├── manual_update/
+│   ├── optional_update_check/
+│   ├── offline_update_packages/
+│   ├── update_download_boundary/
+│   ├── signature_verification/
+│   ├── checksum_verification/
+│   ├── update_staging/
+│   ├── pre_update_backup/
+│   ├── update_installation/
+│   ├── update_migrations/
+│   ├── update_rollback/
+│   ├── failed_update_recovery/
+│   ├── update_history/
+│   └── update_tests/
+│
+├── 48_INTERNAL_PRIVATE_DEVELOPMENT/
+│   ├── DO_NOT_SHIP.md
+│   ├── PRIVATE_BOUNDARY.md
+│   ├── russian_doll_system/
+│   │   ├── README_INTERNAL.md
+│   │   ├── zero_context_truth/
+│   │   ├── continuation_prompts/
+│   │   ├── breadcrumb_documents/
+│   │   ├── workspace_maps/
+│   │   ├── pass_state/
+│   │   ├── recovery_documents/
+│   │   ├── evidence_indexes/
+│   │   ├── closure_packages/
+│   │   ├── private_scripts/
+│   │   └── private_templates/
+│   ├── design_conversations/
+│   ├── raw_brainstorming/
+│   ├── private_architecture_notes/
+│   ├── competitor_research/
+│   ├── market_research/
+│   ├── pricing_research/
+│   ├── product_positioning_research/
+│   ├── proprietary_import_research/
+│   ├── proprietary_format_notes/
+│   ├── internal_datasets/
+│   ├── internal_evidence/
+│   ├── internal_audits/
+│   ├── internal_pass_reports/
+│   ├── internal_failure_reports/
+│   ├── experimental_code/
+│   ├── discarded_approaches/
+│   ├── private_prompts/
+│   ├── model_outputs/
+│   ├── customer_private_material/
+│   ├── real_world_private_test_exports/
+│   ├── credentials_NEVER_STORE_HERE.md
+│   └── release_exclusion_tests/
+│
+├── 49_ARCHIVE/
+│   ├── README.md
+│   ├── full_workspace_snapshots/
+│   │   ├── pass_001/
+│   │   ├── pass_002/
+│   │   ├── pass_003/
+│   │   └── future_passes/
+│   ├── completed_importer_versions/
+│   ├── superseded_importers/
+│   ├── superseded_schemas/
+│   ├── superseded_normalizers/
+│   ├── superseded_database_models/
+│   ├── superseded_indexes/
+│   ├── superseded_query_engines/
+│   ├── old_experiments/
+│   ├── old_benchmarks/
+│   ├── old_reports/
+│   ├── old_packages/
+│   ├── old_releases/
+│   ├── recovery_snapshots/
+│   ├── historical_provider_formats/
+│   └── archive_manifests/
+│
+└── 50_FUTURE_RESEARCH/
+    ├── README.md
+    ├── additional_ai_provider_exports/
+    ├── universal_conversation_format_detection/
+    ├── automatic_unknown_export_mapping/
+    ├── browser_history_import/
+    ├── browser_extension_capture/
+    ├── live_conversation_capture/
+    ├── local_api_import/
+    ├── email_conversation_import/
+    ├── messaging_platform_import/
+    ├── coding_agent_session_import/
+    ├── terminal_session_import/
+    ├── IDE_conversation_import/
+    ├── voice_transcript_import/
+    ├── meeting_transcript_import/
+    ├── conversation_relationship_graphs/
+    ├── cross_provider_conversation_linking/
+    ├── project_reconstruction_from_conversations/
+    ├── manual_conversation_linking/
+    ├── conversation_timeline_reconstruction/
+    ├── source_file_relationship_mapping/
+    ├── project_file_reference_mapping/
+    ├── advanced_exact_search/
+    ├── fuzzy_search_without_ai/
+    ├── phonetic_search/
+    ├── typo_tolerant_search/
+    ├── regular_expression_search/
+    ├── structured_query_language/
+    ├── search_query_macros/
+    ├── deterministic_keyword_extraction/
+    ├── deterministic_topic_rules/
+    ├── deterministic_auto_tagging/
+    ├── user_defined_tag_rules/
+    ├── user_defined_import_rules/
+    ├── user_defined_organization_rules/
+    ├── duplicate_conversation_merging/
+    ├── conversation_version_history/
+    ├── archival_compression/
+    ├── content_addressed_storage/
+    ├── removable_drive_libraries/
+    ├── read_only_archive_mode/
+    ├── multi_library_support/
+    ├── library_merge/
+    ├── library_split/
+    ├── shared_read_only_library/
+    ├── encrypted_portable_library/
+    ├── deterministic_document_generation/
+    ├── static_html_archive_generation/
+    ├── personal_knowledge_export/
+    ├── offline_mobile_companion/
+    ├── local_network_read_only_viewer/
+    ├── accessibility_research/
+    ├── extremely_large_library_scaling/
+    ├── billion_message_index_research/
+    ├── alternative_storage_engines/
+    ├── alternative_index_engines/
+    ├── importer_self_diagnostics/
+    ├── provider_format_change_detection/
+    ├── automatic_compatibility_repair/
+    ├── deterministic_importer_generation/
+    ├── deterministic_schema_mapping/
+    ├── plugin_marketplace_boundary/
+    ├── enterprise_offline_deployment/
+    ├── institutional_archive_mode/
+    ├── legal_discovery_export_mode/
+    ├── research_corpus_export_mode/
+    ├── long_term_digital_preservation/
+    └── research_reports/
+```

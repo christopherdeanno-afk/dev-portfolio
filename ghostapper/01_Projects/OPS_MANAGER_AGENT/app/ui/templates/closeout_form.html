@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block body %}
+<h2>Write Session Closeout</h2>
+<p>No work session is complete without this. It writes memory/SESSION_CLOSEOUTS.md and updates NEXT_ACTION.md.</p>
+<form method="post">
+<label>What happened</label><textarea name="summary" required></textarea>
+<label>Files touched</label><textarea name="files_touched">none recorded</textarea>
+<label>Tools used</label><textarea name="tools_used">none recorded</textarea>
+<label>Commands run</label><textarea name="commands_run">none recorded</textarea>
+<label>Errors</label><textarea name="errors">none recorded</textarea>
+<label>State files updated</label><textarea name="state_files_updated">unknown</textarea>
+<label>Index updated?</label><input name="index_updated" value="unknown">
+<label>Verification performed</label><textarea name="verification_performed">unknown</textarea>
+<label>What remains broken</label><textarea name="remains_broken">unknown</textarea>
+<label>Next safe action</label><textarea name="next_safe_action">Review this closeout and update NEXT_ACTION.md if needed.</textarea>
+<label>Do-not-touch warnings</label><textarea name="do_not_touch_warnings">none recorded</textarea>
+<button>Save closeout</button>
+</form>
+{% if result %}<h3>Result</h3><pre>{{ result.model_dump_json(indent=2) }}</pre>{% endif %}
+{% endblock %}

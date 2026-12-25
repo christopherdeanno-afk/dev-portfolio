@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Zero-Excitation Cosmology: Algebraic and Modular Structure, Pass 02}
+\author{Research workspace}
+\date{24 August 2026}
+\begin{document}
+\maketitle
+
+\section{Classical involutive algebra}
+Let $A$ be an abelian group with involution $\Theta^2=1$. Define
+\[
+N=1+\Theta,\qquad D=1-\Theta.
+\]
+Then
+\[
+DN=ND=0.
+\]
+The two basic Tate groups are
+\[
+\widehat H^0(C_2,A)=\frac{\ker D}{\operatorname{im}N},
+\qquad
+\widehat H^{-1}(C_2,A)=\frac{\ker N}{\operatorname{im}D}.
+\]
+
+\begin{proposition}[Two-primary residual]
+Every class in the two displayed Tate groups is annihilated by $2$.
+\end{proposition}
+\begin{proof}
+If $a\in\ker D$, then $\Theta a=a$ and $2a=N(a)$. If $a\in\ker N$, then $\Theta a=-a$ and $2a=D(a)$.
+\end{proof}
+
+\begin{corollary}
+If multiplication by two is invertible on $A$, then the displayed Tate groups vanish.
+\end{corollary}
+
+\section{Tate-spectrum lift}
+Let $X$ be a spectrum with $C_2$-action. There is a norm map
+\[
+N_X:X_{hC_2}\longrightarrow X^{hC_2}.
+\]
+Define
+\[
+\boxed{\mathbb T_{\rm ZEC}(X):=X^{tC_2}:=\operatorname{cofib}(N_X).}
+\]
+For an Eilenberg--Mac Lane spectrum $HA$,
+\[
+\pi_n((HA)^{tC_2})\cong\widehat H^{-n}(C_2,A).
+\]
+Thus the Pass-01 obstruction is
+\[
+\widehat H^0(C_2,A)\cong\pi_0((HA)^{tC_2}).
+\]
+A candidate strong ZEC condition is
+\[
+\boxed{X_{\rm phys}^{tC_2}\simeq0.}
+\]
+
+\section{Tomita modular mirror}
+Let $(\mathcal A,\Omega)$ be a standard von Neumann algebra/vector pair, with Tomita polar decomposition
+\[
+S=J\Delta^{1/2}.
+\]
+Standard modular theory yields
+\[
+J\mathcal AJ=\mathcal A',\qquad
+J\Delta J=\Delta^{-1},\qquad
+J^2=1.
+\]
+Define
+\[
+K_\Omega=-\ln\Delta.
+\]
+
+\begin{proposition}[Mirror oddness]
+\[
+JK_\Omega J=-K_\Omega.
+\]
+\end{proposition}
+\begin{proof}
+By functional calculus,
+\[
+J(\ln\Delta)J=\ln(J\Delta J)=\ln(\Delta^{-1})=-\ln\Delta.
+\]
+The claim follows from $K_\Omega=-\ln\Delta$.
+\end{proof}
+
+Since $\Delta\Omega=\Omega$,
+\[
+\boxed{K_\Omega\Omega=0.}
+\]
+
+\section{Bipartite difference form}
+For a faithful Schmidt purification
+\[
+|\Omega\rangle=\sum_i\sqrt{p_i}\,|i\rangle|\tilde i\rangle,
+\]
+with reduced density matrices $\rho_U$ and $\rho_{\Theta U}$,
+\[
+\Delta=\rho_U\otimes\rho_{\Theta U}^{-1}.
+\]
+Thus
+\[
+K_\Omega=(-\ln\rho_U)\otimes I-I\otimes(-\ln\rho_{\Theta U}).
+\]
+Writing $K_U=-\ln\rho_U$ and $K_{\Theta U}=-\ln\rho_{\Theta U}$ gives
+\[
+\boxed{K_\Omega=K_U-K_{\Theta U}}
+\]
+with tensor identities understood.
+
+\section{Spectral pairing}
+\begin{proposition}
+Let $K$ be self-adjoint, $J$ antiunitary, $J^2=1$, and $JKJ=-K$. Then the nonzero spectrum is symmetric under $\kappa\mapsto-\kappa$.
+\end{proposition}
+\begin{proof}
+If $K\psi=\kappa\psi$, then
+\[
+KJ\psi=-JK\psi=-\kappa J\psi.
+\]
+\end{proof}
+
+In finite dimension, choose a $J$-real basis, so $J$ is complex conjugation. Then
+\[
+\overline K=-K.
+\]
+Writing $K=iA$ gives $A$ real. Hermiticity implies
+\[
+A^T=-A.
+\]
+Hence $\operatorname{rank}A$ is even and
+\[
+\dim\ker K\equiv\dim\mathcal H\pmod2.
+\]
+
+\section{Open bridge problem}
+The similarity between Tate fixed-sector parity and modular zero-mode parity is not yet an identification. A genuine ZEC bridge requires a natural construction inducing something of the form
+\[
+\chi_{\rm mod}:\widehat H^0(C_2,A_{\rm ontic})\longrightarrow\mathbb Z_2,
+\]
+or, more strongly, a map from a physically selected Tate spectrum to Real modular/Fredholm index data.
+
+\end{document}

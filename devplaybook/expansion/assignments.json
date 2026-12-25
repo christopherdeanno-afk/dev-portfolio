@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "assignments": {
+    "module_b": {
+      "component_id": "expansion_b_database",
+      "display_name": "Expansion Bay B Database",
+      "role": "database",
+      "status": "AVAILABLE",
+      "entry_points": ["validate", "connect", "execute", "disconnect"],
+      "depends_on": ["file_lock"],
+      "calls": [],
+      "resolves": [],
+      "replaces": "legacy_database",
+      "replaced_by": null,
+      "config_keys": [],
+      "contract": "database",
+      "notes": "JSON-backed database implementation assigned to expansion bay B.",
+      "editable": true
+    }
+  }
+}

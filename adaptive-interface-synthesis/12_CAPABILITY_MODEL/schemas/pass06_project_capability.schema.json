@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "gui": {
+      "type": "object"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "model_version": {
+      "const": "0.6.0-dev6"
+    },
+    "operations": {
+      "minItems": 1,
+      "type": "array"
+    },
+    "program": {
+      "required": [
+        "display_name",
+        "language",
+        "framework",
+        "launch",
+        "source_tree_sha256"
+      ],
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    },
+    "schema_version": {
+      "const": 3
+    }
+  },
+  "required": [
+    "schema_version",
+    "model_version",
+    "program",
+    "operations",
+    "gui",
+    "safety",
+    "limitations"
+  ],
+  "title": "PASS 06 Project Capability Model",
+  "type": "object"
+}

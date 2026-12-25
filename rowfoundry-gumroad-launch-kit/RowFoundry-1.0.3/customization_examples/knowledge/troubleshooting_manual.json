@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Troubleshooting Manual",
+    "package": "troubleshooting_manual",
+    "description": "Placeholder customization pack for Troubleshooting Manual.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "document",
+      "label": "Document",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true
+  }
+}

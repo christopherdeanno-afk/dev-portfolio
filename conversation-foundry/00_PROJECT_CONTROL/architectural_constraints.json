@@ -1,0 +1,14 @@
+{
+  "status": "active",
+  "constraints": [
+    "Russian Doll/private development material never ships",
+    "SQLite remains authoritative over regenerable human Vault projections",
+    "asset identity is independent from storage location",
+    "preservation is independent from extraction/understanding",
+    "remote storage hooks do not imply network connector support",
+    "React presentation does not own domain/storage truth",
+    "Tauri native shell owns native OS integration and sidecar supervision in intended desktop architecture",
+    "Python remains the domain engine unless an explicit future decision supersedes it",
+    "claims require evidence and documentation/control state must be propagated before pass closure"
+  ]
+}

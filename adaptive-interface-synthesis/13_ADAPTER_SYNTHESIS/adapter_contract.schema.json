@@ -1,0 +1,43 @@
+{
+  "$id": "urn:ais:adapter-contract:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "build_only_mode": {
+      "const": true
+    },
+    "default_emission": {
+      "const": "omit_nonrequired_optional_values_equal_to_default"
+    },
+    "input": {
+      "const": "json_object_by_argument_name"
+    },
+    "output": {
+      "const": "json_execution_result"
+    },
+    "relationship_validation": {
+      "const": "before_argv_construction"
+    },
+    "shell": {
+      "const": false
+    },
+    "timeout": {
+      "const": "caller_bounded"
+    },
+    "working_directory": {
+      "const": "original_program_parent"
+    }
+  },
+  "required": [
+    "shell",
+    "input",
+    "output",
+    "timeout",
+    "working_directory",
+    "relationship_validation",
+    "default_emission",
+    "build_only_mode"
+  ],
+  "title": "AIS Generated Adapter Contract v2",
+  "type": "object"
+}

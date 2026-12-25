@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Office Automation",
+    "package": "office_automation",
+    "description": "Placeholder customization pack for Office Automation.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "job",
+      "label": "Job",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true
+  }
+}

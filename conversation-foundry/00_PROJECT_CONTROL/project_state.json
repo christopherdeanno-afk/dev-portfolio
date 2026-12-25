@@ -1,0 +1,27 @@
+{
+  "current_pass": 10,
+  "status": "active_development_release_blocked",
+  "customer_release_ready": false,
+  "product_capability_baseline": "pass_10_shared_gui_development_host",
+  "documentation_contract": "DOCUMENTATION_DISCIPLINE.md",
+  "real_provider_evidence": "one owner-supplied private old ChatGPT export; narrow profile only; richer binary-media dump pending",
+  "verified_capabilities": [
+    "source custody",
+    "streamed observed-profile ChatGPT JSON/ZIP parsing",
+    "canonical SQLite storage and FTS5 search",
+    "stable identity/dedup observations",
+    "tags/folders/favorites",
+    "canonical ownership export/fresh import",
+    "recovery backup/fresh restore",
+    "Foundry Vault human navigation",
+    "universal local asset registry and bounded common-file extraction/search",
+    "storage-provider hooks with remote implementations disabled",
+    "versioned Python desktop sidecar IPC/lifecycle",
+    "documentation consistency audit and per-folder standing reminder",
+    "host-agnostic canonical React GUI contract",
+    "loopback-only lightweight GUI development host with allowlisted Python engine bridge",
+    "Rust long-lived call_engine sidecar-supervisor source present with static contract tests (native build unverified)"
+  ],
+  "current_patch": null,
+  "navigation_integrity_regression": "pass_10_full_mode_pass_after_production_rust_source_46_896_seconds"
+}

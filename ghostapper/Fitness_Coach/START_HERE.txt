@@ -1,0 +1,35 @@
+FITNESS COACH - START HERE (CURRENT)
+Updated: April 29, 2026
+
+1) Read first:
+- README.md
+- QUICKSTART.md
+- LAYMAN_GUIDE.md
+
+2) Setup + run:
+- cd ~/Desktop/Fitness_Coach
+- python3 -m venv .venv
+- source .venv/bin/activate
+- pip install -r requirements.txt
+- cp .env.example .env
+- ./run.sh --index
+- ./run.sh
+
+3) Open:
+- http://127.0.0.1:8000
+
+4) Truth corpus locations:
+- research/
+- scientific_papers/txt/
+
+5) Reindex rule:
+- Any corpus/code/doc changes -> ./run.sh --index
+
+6) Important behavior:
+- Cited answer when evidence is found
+- "Evidence status: UNVERIFIED" when reliable citation validation fails and fallback is enabled
+
+7) Core docs:
+- USER_MANUAL.md
+- TECHNICAL_README.md
+- TESTING_GUIDE.md

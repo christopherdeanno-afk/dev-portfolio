@@ -1,0 +1,9 @@
+module: compliance-user-blocking
+title: "User Blocking"
+slug: user-blocking
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/user-blocking.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-user-blocking/app_scaffold
+primary_table: user_blocks

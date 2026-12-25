@@ -1,0 +1,44 @@
+{
+  "$id": "urn:ais:relationship:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "mutually_exclusive"
+    },
+    "member_names": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 2,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "relationship_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "section_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "user_message": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "relationship_id",
+    "kind",
+    "required",
+    "member_names",
+    "section_id",
+    "user_message"
+  ],
+  "title": "AIS Argument Relationship v2",
+  "type": "object"
+}

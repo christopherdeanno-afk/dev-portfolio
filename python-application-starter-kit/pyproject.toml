@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-application-starter-kit"
+version = "0.3.1"
+description = "Configuration-driven local SQLite application starter kit and project generator"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "PROPRIETARY - LICENSE TERMS MUST BE FINALIZED BEFORE SALE" }
+authors = [{ name = "Christopher" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "ruff>=0.6",
+  "mypy>=1.10",
+  "pre-commit>=3.7",
+]
+
+[project.scripts]
+python-app-kit = "python_application_starter_kit.cli:main"
+python-app-template-builder = "python_application_starter_kit.template_builder.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -p no:cacheprovider"
+strict_markers = true
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["python_application_starter_kit"]

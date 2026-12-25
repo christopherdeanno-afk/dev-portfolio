@@ -1,0 +1,6 @@
+app_name: OPS_MANAGER_AGENT
+http_port: 8011
+strong_model: gpt-4.1
+cheap_model: gpt-4.1-mini
+embedding_model: text-embedding-3-small
+operator_default_level: 1

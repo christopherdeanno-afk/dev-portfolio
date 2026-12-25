@@ -1,0 +1,13 @@
+---
+import { getMailto } from '../lib/config';
+const { config } = Astro.props;
+const supportEmail = config.site.supportEmail;
+---
+<section class="card">
+  <h2>How to Get Support</h2>
+  <p>{config.support.responseNote}</p>
+  <ul>
+    {config.support.contactInstructions.map((item: string) => <li>{item}</li>)}
+  </ul>
+  <a class="button primary" href={getMailto(supportEmail, `${config.site.name} Support Request`)}>Email {supportEmail}</a>
+</section>

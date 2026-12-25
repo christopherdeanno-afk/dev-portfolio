@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+human_secrets_dropbox/
+config/local_auth.env
+*.pem
+*.key
+*.token
+__pycache__/
+*.pyc
+sqlite/*.db
+logs/
+backups/visible_backups/
+backups/exports/

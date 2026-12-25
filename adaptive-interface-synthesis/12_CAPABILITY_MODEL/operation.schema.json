@@ -1,0 +1,91 @@
+{
+  "$id": "urn:ais:operation:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "arguments": {
+      "items": {
+        "$ref": "urn:ais:argument:2"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "description": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "execution": {
+      "additionalProperties": false,
+      "properties": {
+        "argv_order": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "cancellation": {
+          "const": "terminate_then_kill"
+        },
+        "default_emission": {
+          "type": "string"
+        },
+        "exit_code": {
+          "const": "captured_integer"
+        },
+        "kind": {
+          "const": "python_script"
+        },
+        "shell": {
+          "const": false
+        },
+        "stderr": {
+          "const": "captured_text"
+        },
+        "stdout": {
+          "const": "captured_text"
+        },
+        "timeout_seconds_default": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "working_directory": {
+          "const": "original_program"
+        }
+      },
+      "required": [
+        "kind",
+        "argv_order",
+        "shell",
+        "working_directory",
+        "stdout",
+        "stderr",
+        "exit_code",
+        "timeout_seconds_default",
+        "cancellation",
+        "default_emission"
+      ],
+      "type": "object"
+    },
+    "operation_id": {
+      "const": "root"
+    },
+    "relationships": {
+      "items": {
+        "$ref": "urn:ais:relationship:2"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "operation_id",
+    "display_name",
+    "description",
+    "arguments",
+    "relationships",
+    "execution"
+  ],
+  "title": "AIS Operation v2",
+  "type": "object"
+}

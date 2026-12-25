@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactBlock from '../components/ContactBlock.astro';
+import { loadSiteConfig } from '../lib/config';
+const config = loadSiteConfig();
+---
+<BaseLayout title="Contact" description="Contact page">
+  <ContactBlock config={config} />
+  <section class="card">
+    <h2>Contact Form Stub</h2>
+    <p>The future contact form backend is intentionally not active yet. See docs/CONTACT_FORM_STUB.md.</p>
+    <form class="stub-form">
+      <input placeholder="Name (disabled)" disabled />
+      <input placeholder="Email (disabled)" disabled />
+      <textarea placeholder="Message (disabled)" disabled></textarea>
+      <button type="button" disabled>Form Not Configured Yet</button>
+    </form>
+  </section>
+</BaseLayout>

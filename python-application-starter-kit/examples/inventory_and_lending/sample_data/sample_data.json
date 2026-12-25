@@ -1,0 +1,37 @@
+{
+  "item": [
+    {
+      "_id": 100,
+      "name": "Cordless drill",
+      "serial_number": "DRILL-001",
+      "status": "checked_out"
+    },
+    {
+      "_id": 200,
+      "name": "Laptop",
+      "serial_number": "LAPTOP-007",
+      "status": "maintenance"
+    }
+  ],
+  "borrower": [
+    {
+      "_id": 300,
+      "name": "Alex Example",
+      "email": "alex@example.com"
+    },
+    {
+      "_id": 400,
+      "name": "Morgan Example",
+      "email": "morgan@example.com"
+    }
+  ],
+  "loan": [
+    {
+      "item_id": 100,
+      "borrower_id": 300,
+      "checked_out_at": "2026-08-01T12:00:00+00:00",
+      "due_date": "2026-08-15",
+      "notes": "Working relationship sample. Source IDs are remapped during import."
+    }
+  ]
+}

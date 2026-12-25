@@ -1,0 +1,63 @@
+{
+  "$id": "urn:adaptive-interface-synthesis:probe-case:pass05",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "expected_error_tokens": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "expected_stdout": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "exact",
+        "invalid",
+        "metamorphic"
+      ]
+    },
+    "probe_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "relation": {
+      "enum": [
+        "same_output",
+        "line_count_multiplier",
+        "reverse_lines",
+        "json_key_set_equal",
+        null
+      ]
+    },
+    "relation_parameter": {
+      "type": [
+        "integer",
+        "number",
+        "string",
+        "null"
+      ]
+    },
+    "transformed_values": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "values": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "probe_id",
+    "kind",
+    "values"
+  ],
+  "title": "PASS 05 Exact, Invalid, or Metamorphic Probe",
+  "type": "object"
+}

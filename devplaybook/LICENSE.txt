@@ -1,0 +1,230 @@
+DEVPLAYBOOK V4 COMMERCIAL SINGLE-USER LICENSE AGREEMENT
+Version 1.0 — August 1, 2026
+
+IMPORTANT: READ THIS AGREEMENT BEFORE PURCHASING, DOWNLOADING, INSTALLING, COPYING, OR USING DEVPLAYBOOK V4.
+
+This Commercial Single-User License Agreement (the "Agreement") is a binding agreement between the individual or legal entity identified as the seller of DevPlaybook V4 on the applicable Gumroad product page or purchase receipt (the "Licensor") and the person or legal entity that purchases or otherwise lawfully acquires a license to DevPlaybook V4 (the "Licensee").
+
+By purchasing, downloading, installing, copying, accessing, or using the Software, Licensee accepts this Agreement. If Licensee does not accept this Agreement, Licensee must not download, install, copy, access, or use the Software.
+
+1. DEFINITIONS
+
+1.1. "Software" means DevPlaybook V4, version 0.4.x, including its source code, scripts, modules, expansion bays, configuration files, developer tools, tests, documentation, playbooks, examples, updates specifically designated by Licensor as V4 updates, and all copies or modifications of those materials.
+
+1.2. "Authorized User" means one natural person designated by Licensee to access or use the Software. If Licensee is an individual, Licensee is the Authorized User. If Licensee is an organization, it must designate one individual as the Authorized User for each purchased license.
+
+1.3. "Application" means a distinct software product, internal system, client project, service, or other work created by Licensee using the Software that adds substantial original functionality, content, configuration, or business logic beyond the unmodified or lightly modified Software.
+
+1.4. "Framework Product" means any template, scaffold, starter kit, application generator, code-generation system, architecture framework, expansion-bay system, developer toolkit, source-code editor, component-management system, course package, or similar product whose principal value includes providing the Software or substantially similar functionality for use in building additional software.
+
+1.5. "Client" means a third party for whom Licensee creates a specific Application as paid or unpaid work.
+
+2. LICENSE GRANT
+
+Subject to Licensee's payment of the applicable license fee and continued compliance with this Agreement, Licensor grants Licensee a perpetual, worldwide, non-exclusive, revocable upon breach, non-transferable except as expressly permitted below, and non-sublicensable commercial license to:
+
+(a) install and use the Software on any number of computers or storage devices owned or controlled by Licensee, provided that only the Authorized User accesses or uses the Software;
+
+(b) make reasonable archival and backup copies of the Software;
+
+(c) inspect, execute, test, configure, modify, and extend the Software;
+
+(d) create an unlimited number of Applications for Licensee's personal use, internal business use, commercial use, or Client work;
+
+(e) operate, host, sell access to, license, distribute, or otherwise commercially exploit Applications, subject to the restrictions in this Agreement; and
+
+(f) use the Software with private or commercial coding assistants, large-language-model services, static analyzers, compilers, test systems, and other development tools solely to create, maintain, test, or document Licensee's Applications.
+
+No ownership interest in the Software is transferred to Licensee. All rights not expressly granted are reserved by Licensor.
+
+3. SINGLE-USER LIMIT
+
+3.1. One purchase authorizes one Authorized User. Each additional human developer, employee, owner, contractor, consultant, collaborator, or other person who accesses, views, edits, copies, or uses the Software must have a separate valid license.
+
+3.2. Licensee may move the license between Licensee's own devices. Licensee may also permanently reassign an organizational license from one Authorized User to another, provided that the prior Authorized User deletes all copies and permanently stops using the Software before the reassignment.
+
+3.3. Automated tools, build servers, continuous-integration systems, and artificial-intelligence services do not require separate licenses when acting solely on behalf of a properly licensed Authorized User. A human operator who accesses the Software does require a license.
+
+4. COMMERCIAL APPLICATION RIGHTS
+
+4.1. Licensee may create and distribute unlimited Applications without paying royalties to Licensor.
+
+4.2. Licensee may distribute an Application in executable, object-code, hosted-service, container, or source-code form, including when portions of the Software remain embedded in the Application, provided that:
+
+(a) the Application is a genuine, distinct product or Client solution with substantial functionality or business logic beyond the Software itself;
+
+(b) the Software is not marketed, advertised, listed, or delivered as a reusable framework, blank scaffold, starter kit, template, generator, expansion-bay package, developer toolkit, or substitute for purchasing DevPlaybook;
+
+(c) recipients are not granted the right to extract, reuse, redistribute, publish, or employ the Software to create unrelated applications or Framework Products; and
+
+(d) any source-code distribution includes a copy of this Agreement or another written notice that clearly preserves Licensor's ownership of DevPlaybook and limits the recipient's rights to use within that specific Application.
+
+4.3. No attribution to DevPlaybook is required in the user interface, marketing, credits, or documentation of a compiled or hosted Application. Copyright, license, and ownership notices contained in source distributions of the Software must not be removed or falsified.
+
+5. CLIENT WORK
+
+5.1. Licensee may use the Software to create a specific Application for a Client and may deliver that Application to the Client in executable or source-code form.
+
+5.2. The Client may use, operate, maintain, and modify the delivered Application for that Client's own purposes. The Client does not receive a general DevPlaybook license and may not extract or reuse the Software to build a different Application, distribute the Software as a development platform, or create a Framework Product unless the Client separately purchases the required DevPlaybook license or receives written permission from Licensor.
+
+5.3. Any human developer who uses the embedded DevPlaybook framework to perform continuing development beyond maintenance of the specific delivered Application must possess a separate valid license.
+
+6. PROHIBITED USES
+
+Licensee must not, directly or indirectly:
+
+(a) sell, resell, rent, lease, sublicense, share, lend, gift, publish, upload, mirror, torrent, or otherwise distribute the Software as a standalone product or substantially complete copy;
+
+(b) place the Software, a configured clone, or a substantially complete derivative of it in a public source-code repository, public file share, publicly accessible model-training dataset, or other location from which unlicensed persons can obtain it;
+
+(c) create, market, license, distribute, or provide a Framework Product derived from or substantially reproducing the Software;
+
+(d) provide a hosted service whose primary purpose is to expose DevPlaybook's source, cloning system, expansion bays, component manager, atomic editor, playbooks, or substantially equivalent reusable framework functionality to third parties;
+
+(e) strip an Application down and distribute the remaining Software, or use superficial changes, renaming, reformatting, translation, repackaging, added documentation, or minor features to disguise redistribution of the Software;
+
+(f) share one license among multiple human users or allow an unlicensed person to access the Software through a shared account, remote desktop, repository, network drive, development environment, or similar arrangement;
+
+(g) remove, alter, conceal, or falsify copyright, trademark, license, attribution, or ownership notices in the Software;
+
+(h) represent that Licensee owns DevPlaybook, is the original author of DevPlaybook, or is endorsed by or affiliated with Licensor without written permission;
+
+(i) use the Software in violation of applicable law or the rights of another person; or
+
+(j) assist another person in doing anything prohibited by this Agreement.
+
+7. ARTIFICIAL-INTELLIGENCE AND CLOUD DEVELOPMENT TOOLS
+
+7.1. Licensee may submit portions of the Software to an artificial-intelligence coding assistant or cloud development service when reasonably necessary to develop, test, debug, review, or document an Application.
+
+7.2. Licensee is responsible for reviewing the service provider's terms, privacy settings, retention settings, and data-use practices. Licensee must not knowingly authorize the Software to be published as a public dataset or used to train a generally available model when an option exists to prevent that use.
+
+7.3. Use of a third-party tool does not grant that provider or any other person a license to redistribute, sell, publish, or reuse the Software outside the work performed for Licensee.
+
+8. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+8.1. The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrightable source code, documentation, selection, arrangement, and original expression embodied in the Software.
+
+8.2. Licensee owns Licensee's original Application code, business logic, data, content, branding, and other original material created by Licensee, subject to Licensor's continuing ownership of the Software and any third-party rights.
+
+8.3. This Agreement does not grant Licensee any ownership of, or general license to use, Licensor's trade names, product names, logos, service marks, or trademarks, except that Licensee may accurately identify the Software for compatibility, support, or attribution purposes.
+
+8.4. Ideas, methods, systems, processes, concepts, and general programming techniques are not made exclusive by this Agreement. This Agreement protects the Software and Licensor's copyrightable expression, confidential distribution rights, and contractual rights; it does not prohibit independent development that does not copy or derive from the Software.
+
+9. THIRD-PARTY SOFTWARE
+
+9.1. Third-party software, libraries, services, runtimes, tools, or content used with or referenced by the Software remain subject to their own licenses and terms.
+
+9.2. This Agreement does not grant Licensee rights that Licensor does not possess and does not replace the license of any separately identified third-party component.
+
+10. VERSIONS, UPDATES, AND UPGRADES
+
+10.1. This license applies to DevPlaybook V4, version 0.4.x, and to any maintenance release that Licensor expressly identifies as included with the V4 license.
+
+10.2. Purchase of V4 does not include any right to DevPlaybook V5, DevPlaybook Pro, a future major version, paid expansion, subscription, service, custom work, or separately sold product unless the Gumroad product page or a written offer from Licensor expressly states otherwise.
+
+10.3. Licensor may offer updates, upgrades, discounts, or support at Licensor's discretion. Licensor is not obligated to create or provide any update, upgrade, compatibility release, feature, or support service.
+
+10.4. A later version of this Agreement does not retroactively reduce rights already granted for a lawfully purchased copy of V4 unless Licensee affirmatively accepts the later version in exchange for an update, upgrade, or additional service.
+
+11. DELIVERY, REFUNDS, AND LICENSE REVERSAL
+
+11.1. Delivery, payment processing, taxes, refunds, and chargebacks for a Gumroad purchase are also subject to Gumroad's applicable terms and procedures.
+
+11.2. If Licensee receives a refund, chargeback, payment reversal, or cancellation of the purchase price, the license granted under this Agreement immediately terminates. Licensee must stop using the Software and delete all copies, except that independently created Application output already lawfully delivered to an unrelated Client or end user before the reversal does not need to be recalled unless required by law.
+
+11.3. A refund or payment reversal does not authorize Licensee to retain, continue using, publish, share, or redistribute the Software.
+
+12. SUPPORT AND DOCUMENTATION
+
+12.1. The Software is provided with the documentation included in the purchased package. No live support, consulting, installation, customization, training, debugging, response time, service level, or future compatibility is included unless expressly promised on the product page or in a separate written agreement.
+
+12.2. Any examples, tests, reports, benchmarks, conversion evidence, demonstrations, or documentation describe specified environments and use cases. They do not guarantee that every Application, operating system, dependency, modification, or deployment will behave identically.
+
+13. LICENSEE RESPONSIBILITIES
+
+Licensee is solely responsible for:
+
+(a) reviewing and testing the Software and every Application before production use or distribution;
+
+(b) maintaining backups, source control, credentials, data protection, and operational security;
+
+(c) validating third-party dependencies and legal compliance for each Application;
+
+(d) ensuring that Licensee has rights to all code, data, models, media, and content added to an Application;
+
+(e) the design, behavior, claims, deployment, maintenance, support, and consequences of Licensee's Applications; and
+
+(f) compliance with consumer-protection, privacy, data-security, accessibility, export, employment, industry, and other laws applicable to Licensee or an Application.
+
+14. DISCLAIMER OF WARRANTIES
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND. LICENSOR DISCLAIMS ALL EXPRESS, IMPLIED, AND STATUTORY WARRANTIES, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, SECURITY, RELIABILITY, AVAILABILITY, ERROR-FREE OPERATION, AND COMPATIBILITY.
+
+LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET LICENSEE'S REQUIREMENTS, CREATE A SUCCESSFUL OR PROFITABLE APPLICATION, PREVENT DATA LOSS, BE FREE FROM DEFECTS OR VULNERABILITIES, OPERATE WITHOUT INTERRUPTION, OR REMAIN COMPATIBLE WITH FUTURE HARDWARE, OPERATING SYSTEMS, PYTHON RELEASES, LIBRARIES, SERVICES, OR THIRD-PARTY TOOLS.
+
+Nothing in this Agreement excludes a warranty or consumer right that cannot lawfully be excluded.
+
+15. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES; LOSS OF PROFITS, REVENUE, BUSINESS, GOODWILL, OPPORTUNITY, DATA, OR USE; BUSINESS INTERRUPTION; COST OF SUBSTITUTE GOODS OR SERVICES; OR CLAIMS ARISING FROM LICENSEE'S APPLICATIONS, EVEN IF LICENSOR WAS ADVISED THAT SUCH DAMAGES WERE POSSIBLE.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THE SOFTWARE, THE PURCHASE, OR THIS AGREEMENT WILL NOT EXCEED THE AMOUNT ACTUALLY PAID FOR THE LICENSE THAT GAVE RISE TO THE CLAIM.
+
+The exclusions and limits in this section apply regardless of the legal theory and even if a remedy fails of its essential purpose. They do not apply to liability that cannot lawfully be excluded or limited.
+
+16. INDEMNIFICATION
+
+To the maximum extent permitted by law, Licensee will defend, indemnify, and hold Licensor harmless from third-party claims, damages, liabilities, judgments, penalties, costs, and reasonable legal fees arising from:
+
+(a) Licensee's Application, business, content, data, deployment, marketing, promises, or services;
+
+(b) Licensee's violation of this Agreement or applicable law;
+
+(c) Licensee's infringement or misuse of another person's intellectual-property, privacy, publicity, contractual, or other rights; or
+
+(d) an act or omission by a person who obtained the Software through Licensee.
+
+This section does not require Licensee to indemnify Licensor for Licensor's fraud, willful misconduct, or liability that applicable law does not permit Licensor to shift.
+
+17. TERM AND TERMINATION
+
+17.1. This Agreement begins when Licensee first purchases, downloads, accesses, or uses the Software and continues until terminated.
+
+17.2. Licensee may terminate this Agreement at any time by permanently stopping use and deleting all copies of the Software under Licensee's control.
+
+17.3. This Agreement and the license granted under it terminate automatically if Licensee materially breaches Sections 3, 4, 5, 6, 7, or 8. For another material breach capable of correction, the license terminates if Licensee does not correct the breach within fourteen days after receiving written notice from Licensor.
+
+17.4. Upon termination, Licensee must stop using the Software and delete all copies under Licensee's control. Termination does not require Licensee to recall independently branded Applications previously and lawfully distributed in compliance with this Agreement, but Licensee may not continue developing them with the Software unless the license is restored in writing.
+
+17.5. Sections concerning ownership, restrictions, payment reversal, warranty disclaimer, limitation of liability, indemnification, termination effects, and general terms survive termination to the extent necessary to give them effect.
+
+18. ENFORCEMENT
+
+18.1. Unauthorized copying or distribution may cause harm that cannot be fully repaired by money damages. Licensor may seek injunctive or equitable relief, in addition to any other lawful remedy, for actual or threatened unauthorized distribution or infringement.
+
+18.2. Licensor's failure to enforce a provision on one occasion is not a waiver of that provision or the right to enforce it later.
+
+19. GENERAL TERMS
+
+19.1. Entire Agreement. This Agreement, together with any written license terms expressly presented on the applicable Gumroad product page at the time of purchase, is the entire agreement between Licensor and Licensee concerning the Software. It replaces prior or contemporaneous statements concerning licensing of the Software. Product descriptions do not create warranties beyond those expressly stated in writing.
+
+19.2. Conflicts. If a specific written license term on the Gumroad checkout page directly conflicts with this Agreement, the more specific checkout term controls only for that purchase. Gumroad's platform terms govern Licensee's use of Gumroad; this Agreement governs Licensee's rights to the Software.
+
+19.3. Assignment. Licensee may not assign or transfer this Agreement or the Software except as expressly permitted for a specific Client Application under Section 5. Licensor may assign this Agreement together with ownership of the Software or the business responsible for it.
+
+19.4. Severability. If a provision is held invalid or unenforceable, it will be enforced to the maximum lawful extent, and the remaining provisions will remain effective.
+
+19.5. No Agency. This Agreement does not create a partnership, joint venture, employment, fiduciary, franchise, or agency relationship between Licensor and Licensee.
+
+19.6. Headings. Section headings are for convenience and do not limit interpretation.
+
+19.7. Electronic Agreement. Electronic acceptance, purchase records, download records, and electronic copies have the same effect as paper records and handwritten signatures to the extent permitted by law.
+
+19.8. Mandatory Rights. Nothing in this Agreement limits rights or remedies that applicable law does not allow the parties to waive. Where mandatory consumer law applies, this Agreement is interpreted to preserve those mandatory rights while enforcing the remaining terms as fully as permitted.
+
+20. CONTACT
+
+License questions, permission requests, and notices to Licensor may be sent through the contact method shown on the applicable Gumroad product page, purchase receipt, or Gumroad creator profile.
+
+END OF AGREEMENT

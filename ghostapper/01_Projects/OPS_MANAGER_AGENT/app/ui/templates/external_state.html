@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block body %}
+<h2>External Service State Reader</h2>
+<p>This reads visible state files only. It does not pretend to be a live dashboard/API connection.</p>
+<form method="get">
+<select name="tool">
+{% for t in tool_options %}
+<option value="{{t}}" {% if t==tool %}selected{% endif %}>{{t}}</option>
+{% endfor %}
+</select><button>Read</button>
+</form>
+{% if result %}<pre>{{ result.model_dump_json(indent=2) }}</pre>{% endif %}
+{% endblock %}

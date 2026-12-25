@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Life Ops Intake</h1>
+<p>Paste plain-language notes. The app will update <code>memory/LIFE_OPS_CONTROL_PLANE.md</code> and <code>config/service_catalog.yaml</code> for you.</p>
+
+<form method="post" action="/app/life-ops">
+  <label>What changed?</label>
+  <textarea name="note" rows="12" placeholder="Example:
+Service: Porkbun
+Login URL: https://porkbun.com/account
+Secret location: human_secrets_dropbox/porkbun.txt
+State file: PORKBUN_DNS_STATE.md
+Recovery playbook: playbooks/update_porkbun_dns.md
+Verified: 2026-05-02">{{note}}</textarea>
+  <button type="submit">Save note</button>
+</form>
+
+{% if result %}
+<h2>Result</h2>
+<pre>{{ result.model_dump_json(indent=2) }}</pre>
+{% endif %}
+{% endblock %}

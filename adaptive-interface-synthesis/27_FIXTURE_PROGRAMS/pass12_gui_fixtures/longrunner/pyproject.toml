@@ -1,0 +1,7 @@
+[project]
+name = "ais-pass12-longrunner"
+version = "1.0.0"
+requires-python = ">=3.10"
+
+[project.scripts]
+ais-pass12-longrunner = "longrunner.cli:main"

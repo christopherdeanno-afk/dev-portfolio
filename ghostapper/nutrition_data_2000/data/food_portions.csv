@@ -1,0 +1,1950 @@
+portion_id,food_id,portion_name,portion_unit,grams,notes
+100,1,100g,g,100.0,Standard reference
+101,1,1 oz,oz,28.35,
+102,1,4 oz patty,piece,113.4,Standard burger patty
+200,2,100g,g,100.0,Standard reference
+201,2,1 oz,oz,28.35,
+202,2,4 oz patty,piece,113.4,Standard burger patty
+300,3,100g,g,100.0,Standard reference
+301,3,1 oz,oz,28.35,
+302,3,4 oz patty,piece,113.4,Standard burger patty
+400,4,100g,g,100.0,Standard reference
+401,4,1 oz,oz,28.35,
+402,4,4 oz patty,piece,113.4,Standard burger patty
+500,5,100g,g,100.0,Standard reference
+501,5,1 oz,oz,28.35,
+502,5,4 oz patty,piece,113.4,Standard burger patty
+600,6,100g,g,100.0,Standard reference
+601,6,1 oz,oz,28.35,
+602,6,4 oz patty,piece,113.4,Standard burger patty
+700,7,100g,g,100.0,Standard reference
+701,7,1 oz,oz,28.35,
+702,7,4 oz patty,piece,113.4,Standard burger patty
+800,8,100g,g,100.0,Standard reference
+801,8,1 oz,oz,28.35,
+802,8,4 oz patty,piece,113.4,Standard burger patty
+900,9,100g,g,100.0,Standard reference
+901,9,1 oz,oz,28.35,
+902,9,4 oz patty,piece,113.4,Standard burger patty
+1000,10,100g,g,100.0,Standard reference
+1001,10,1 oz,oz,28.35,
+1002,10,4 oz patty,piece,113.4,Standard burger patty
+1100,11,100g,g,100.0,Standard reference
+1101,11,6 oz steak,piece,170.1,Typical restaurant portion
+1102,11,8 oz steak,piece,226.8,Large portion
+1200,12,100g,g,100.0,Standard reference
+1201,12,6 oz steak,piece,170.1,Typical restaurant portion
+1202,12,8 oz steak,piece,226.8,Large portion
+1300,13,100g,g,100.0,Standard reference
+1301,13,6 oz steak,piece,170.1,Typical restaurant portion
+1302,13,8 oz steak,piece,226.8,Large portion
+1400,14,100g,g,100.0,Standard reference
+1401,14,6 oz steak,piece,170.1,Typical restaurant portion
+1402,14,8 oz steak,piece,226.8,Large portion
+1500,15,100g,g,100.0,Standard reference
+1501,15,6 oz steak,piece,170.1,Typical restaurant portion
+1502,15,8 oz steak,piece,226.8,Large portion
+1600,16,100g,g,100.0,Standard reference
+1601,16,6 oz steak,piece,170.1,Typical restaurant portion
+1602,16,8 oz steak,piece,226.8,Large portion
+1700,17,100g,g,100.0,Standard reference
+1701,17,6 oz steak,piece,170.1,Typical restaurant portion
+1702,17,8 oz steak,piece,226.8,Large portion
+1800,18,100g,g,100.0,Standard reference
+1801,18,6 oz steak,piece,170.1,Typical restaurant portion
+1802,18,8 oz steak,piece,226.8,Large portion
+1900,19,100g,g,100.0,Standard reference
+1901,19,6 oz steak,piece,170.1,Typical restaurant portion
+1902,19,8 oz steak,piece,226.8,Large portion
+2000,20,100g,g,100.0,Standard reference
+2001,20,6 oz steak,piece,170.1,Typical restaurant portion
+2002,20,8 oz steak,piece,226.8,Large portion
+2100,21,100g,g,100.0,Standard reference
+2101,21,6 oz steak,piece,170.1,Typical restaurant portion
+2102,21,8 oz steak,piece,226.8,Large portion
+2200,22,100g,g,100.0,Standard reference
+2201,22,6 oz steak,piece,170.1,Typical restaurant portion
+2202,22,8 oz steak,piece,226.8,Large portion
+2300,23,100g,g,100.0,Standard reference
+2301,23,6 oz steak,piece,170.1,Typical restaurant portion
+2302,23,8 oz steak,piece,226.8,Large portion
+2400,24,100g,g,100.0,Standard reference
+2401,24,6 oz steak,piece,170.1,Typical restaurant portion
+2402,24,8 oz steak,piece,226.8,Large portion
+2500,25,100g,g,100.0,Standard reference
+2501,25,6 oz steak,piece,170.1,Typical restaurant portion
+2502,25,8 oz steak,piece,226.8,Large portion
+2600,26,100g,g,100.0,Standard reference
+2601,26,6 oz steak,piece,170.1,Typical restaurant portion
+2602,26,8 oz steak,piece,226.8,Large portion
+2700,27,100g,g,100.0,Standard reference
+2701,27,1 serving,serving,150.0,
+2800,28,100g,g,100.0,Standard reference
+2801,28,1 serving,serving,150.0,
+2900,29,100g,g,100.0,Standard reference
+2901,29,1 serving,serving,150.0,
+3000,30,100g,g,100.0,Standard reference
+3001,30,1 serving,serving,150.0,
+3100,31,100g,g,100.0,Standard reference
+3101,31,1 serving,serving,150.0,
+3200,32,100g,g,100.0,Standard reference
+3201,32,1 serving,serving,150.0,
+3300,33,100g,g,100.0,Standard reference
+3301,33,1 serving,serving,150.0,
+3400,34,100g,g,100.0,Standard reference
+3401,34,1 serving,serving,150.0,
+3500,35,100g,g,100.0,Standard reference
+3501,35,1 serving,serving,150.0,
+3600,36,100g,g,100.0,Standard reference
+3601,36,1 serving,serving,150.0,
+3700,37,100g,g,100.0,Standard reference
+3701,37,1 serving,serving,150.0,
+3800,38,100g,g,100.0,Standard reference
+3801,38,1 serving,serving,150.0,
+3900,39,100g,g,100.0,Standard reference
+3901,39,1 serving,serving,150.0,
+4000,40,100g,g,100.0,Standard reference
+4001,40,1 serving,serving,150.0,
+4100,41,100g,g,100.0,Standard reference
+4101,41,1 serving,serving,150.0,
+4200,42,100g,g,100.0,Standard reference
+4201,42,1 serving,serving,150.0,
+4300,43,100g,g,100.0,Standard reference
+4301,43,1 serving,serving,150.0,
+4400,44,100g,g,100.0,Standard reference
+4401,44,1 serving,serving,150.0,
+4500,45,100g,g,100.0,Standard reference
+4501,45,1 serving,serving,150.0,
+4600,46,100g,g,100.0,Standard reference
+4601,46,1 serving,serving,150.0,
+4700,47,100g,g,100.0,Standard reference
+4701,47,1 serving,serving,150.0,
+4800,48,100g,g,100.0,Standard reference
+4801,48,1 serving,serving,150.0,
+4900,49,100g,g,100.0,Standard reference
+4901,49,1 serving,serving,150.0,
+5000,50,100g,g,100.0,Standard reference
+5001,50,1 serving,serving,150.0,
+5100,51,100g,g,100.0,Standard reference
+5101,51,6 oz steak,piece,170.1,Typical restaurant portion
+5102,51,8 oz steak,piece,226.8,Large portion
+5200,52,100g,g,100.0,Standard reference
+5201,52,6 oz steak,piece,170.1,Typical restaurant portion
+5202,52,8 oz steak,piece,226.8,Large portion
+5300,53,100g,g,100.0,Standard reference
+5301,53,6 oz steak,piece,170.1,Typical restaurant portion
+5302,53,8 oz steak,piece,226.8,Large portion
+5400,54,100g,g,100.0,Standard reference
+5401,54,6 oz steak,piece,170.1,Typical restaurant portion
+5402,54,8 oz steak,piece,226.8,Large portion
+5500,55,100g,g,100.0,Standard reference
+5501,55,6 oz steak,piece,170.1,Typical restaurant portion
+5502,55,8 oz steak,piece,226.8,Large portion
+5600,56,100g,g,100.0,Standard reference
+5601,56,6 oz steak,piece,170.1,Typical restaurant portion
+5602,56,8 oz steak,piece,226.8,Large portion
+5700,57,100g,g,100.0,Standard reference
+5701,57,1 serving,serving,150.0,
+5800,58,100g,g,100.0,Standard reference
+5801,58,1 serving,serving,150.0,
+5900,59,100g,g,100.0,Standard reference
+5901,59,1 serving,serving,150.0,
+6000,60,100g,g,100.0,Standard reference
+6001,60,1 serving,serving,150.0,
+6100,61,100g,g,100.0,Standard reference
+6101,61,1 serving,serving,150.0,
+6200,62,100g,g,100.0,Standard reference
+6201,62,1 serving,serving,150.0,
+6300,63,100g,g,100.0,Standard reference
+6301,63,1 serving,serving,150.0,
+6400,64,100g,g,100.0,Standard reference
+6401,64,1 serving,serving,150.0,
+6500,65,100g,g,100.0,Standard reference
+6501,65,1 slice,slice,8.0,Pan-fried slice
+6502,65,3 slices,slices,24.0,Typical serving
+6600,66,100g,g,100.0,Standard reference
+6601,66,1 slice,slice,8.0,Pan-fried slice
+6602,66,3 slices,slices,24.0,Typical serving
+6700,67,100g,g,100.0,Standard reference
+6701,67,1 slice,slice,8.0,Pan-fried slice
+6702,67,3 slices,slices,24.0,Typical serving
+6800,68,100g,g,100.0,Standard reference
+6801,68,1 serving,serving,150.0,
+6900,69,100g,g,100.0,Standard reference
+6901,69,1 serving,serving,150.0,
+7000,70,100g,g,100.0,Standard reference
+7001,70,1 serving,serving,150.0,
+7100,71,100g,g,100.0,Standard reference
+7101,71,1 link,piece,13.0,Small breakfast link
+7102,71,2 links,pieces,26.0,
+7200,72,100g,g,100.0,Standard reference
+7201,72,1 patty,piece,27.0,Breakfast sausage patty
+7300,73,100g,g,100.0,Standard reference
+7301,73,1 serving,serving,150.0,
+7400,74,100g,g,100.0,Standard reference
+7401,74,1 serving,serving,150.0,
+7500,75,100g,g,100.0,Standard reference
+7501,75,1 serving,serving,150.0,
+7600,76,100g,g,100.0,Standard reference
+7601,76,1 serving,serving,150.0,
+7700,77,100g,g,100.0,Standard reference
+7701,77,1 serving,serving,150.0,
+7800,78,100g,g,100.0,Standard reference
+7801,78,4 oz,oz,113.4,Standard serving
+7802,78,1 breast half,piece,174.0,Medium boneless breast
+7900,79,100g,g,100.0,Standard reference
+7901,79,4 oz,oz,113.4,Standard serving
+7902,79,1 breast half,piece,174.0,Medium boneless breast
+8000,80,100g,g,100.0,Standard reference
+8001,80,4 oz,oz,113.4,Standard serving
+8002,80,1 breast half,piece,174.0,Medium boneless breast
+8100,81,100g,g,100.0,Standard reference
+8101,81,4 oz,oz,113.4,Standard serving
+8102,81,1 breast half,piece,174.0,Medium boneless breast
+8200,82,100g,g,100.0,Standard reference
+8201,82,4 oz,oz,113.4,Standard serving
+8202,82,1 breast half,piece,174.0,Medium boneless breast
+8300,83,100g,g,100.0,Standard reference
+8301,83,1 thigh,piece,52.0,Boneless thigh
+8400,84,100g,g,100.0,Standard reference
+8401,84,1 thigh,piece,52.0,Boneless thigh
+8500,85,100g,g,100.0,Standard reference
+8501,85,1 thigh,piece,52.0,Boneless thigh
+8600,86,100g,g,100.0,Standard reference
+8601,86,1 thigh,piece,52.0,Boneless thigh
+8700,87,100g,g,100.0,Standard reference
+8701,87,1 thigh,piece,52.0,Boneless thigh
+8800,88,100g,g,100.0,Standard reference
+8801,88,1 serving,serving,150.0,
+8900,89,100g,g,100.0,Standard reference
+8901,89,1 serving,serving,150.0,
+9000,90,100g,g,100.0,Standard reference
+9001,90,1 serving,serving,150.0,
+9100,91,100g,g,100.0,Standard reference
+9101,91,1 wing,piece,34.0,
+9102,91,6 wings,pieces,204.0,Typical appetizer
+9200,92,100g,g,100.0,Standard reference
+9201,92,1 wing,piece,34.0,
+9202,92,6 wings,pieces,204.0,Typical appetizer
+9300,93,100g,g,100.0,Standard reference
+9301,93,1 wing,piece,34.0,
+9302,93,6 wings,pieces,204.0,Typical appetizer
+9400,94,100g,g,100.0,Standard reference
+9401,94,1 serving,serving,150.0,
+9500,95,100g,g,100.0,Standard reference
+9501,95,1 serving,serving,150.0,
+9600,96,100g,g,100.0,Standard reference
+9601,96,1 serving,serving,150.0,
+9700,97,100g,g,100.0,Standard reference
+9701,97,1 serving,serving,150.0,
+9800,98,100g,g,100.0,Standard reference
+9801,98,1 serving,serving,150.0,
+9900,99,100g,g,100.0,Standard reference
+9901,99,1 serving,serving,150.0,
+10000,100,100g,g,100.0,Standard reference
+10001,100,1 serving,serving,150.0,
+10100,101,100g,g,100.0,Standard reference
+10101,101,1 serving,serving,150.0,
+10200,102,100g,g,100.0,Standard reference
+10201,102,1 serving,serving,150.0,
+10300,103,100g,g,100.0,Standard reference
+10301,103,1 serving,serving,150.0,
+10400,104,100g,g,100.0,Standard reference
+10401,104,1 serving,serving,150.0,
+10500,105,100g,g,100.0,Standard reference
+10501,105,1 serving,serving,150.0,
+10600,106,100g,g,100.0,Standard reference
+10601,106,1 serving,serving,150.0,
+10700,107,100g,g,100.0,Standard reference
+10701,107,1 serving,serving,150.0,
+10800,108,100g,g,100.0,Standard reference
+10801,108,1 serving,serving,150.0,
+10900,109,100g,g,100.0,Standard reference
+10901,109,1 serving,serving,150.0,
+11000,110,100g,g,100.0,Standard reference
+11001,110,1 serving,serving,150.0,
+11100,111,100g,g,100.0,Standard reference
+11101,111,1 serving,serving,150.0,
+11200,112,100g,g,100.0,Standard reference
+11201,112,3 oz,oz,85.05,Standard serving
+11202,112,6 oz fillet,piece,170.1,Typical dinner portion
+11300,113,100g,g,100.0,Standard reference
+11301,113,3 oz,oz,85.05,Standard serving
+11302,113,6 oz fillet,piece,170.1,Typical dinner portion
+11400,114,100g,g,100.0,Standard reference
+11401,114,3 oz,oz,85.05,Standard serving
+11402,114,6 oz fillet,piece,170.1,Typical dinner portion
+11500,115,100g,g,100.0,Standard reference
+11501,115,3 oz,oz,85.05,Standard serving
+11502,115,6 oz fillet,piece,170.1,Typical dinner portion
+11600,116,100g,g,100.0,Standard reference
+11601,116,3 oz,oz,85.05,Standard serving
+11602,116,6 oz fillet,piece,170.1,Typical dinner portion
+11700,117,100g,g,100.0,Standard reference
+11701,117,3 oz,oz,85.05,Standard serving
+11702,117,6 oz fillet,piece,170.1,Typical dinner portion
+11800,118,100g,g,100.0,Standard reference
+11801,118,3 oz,oz,85.05,Standard serving
+11802,118,6 oz fillet,piece,170.1,Typical dinner portion
+11900,119,100g,g,100.0,Standard reference
+11901,119,3 oz,oz,85.05,Standard serving
+11902,119,6 oz fillet,piece,170.1,Typical dinner portion
+12000,120,100g,g,100.0,Standard reference
+12001,120,3 oz,oz,85.05,Standard serving
+12002,120,6 oz fillet,piece,170.1,Typical dinner portion
+12100,121,100g,g,100.0,Standard reference
+12101,121,3 oz,oz,85.05,Standard serving
+12102,121,6 oz fillet,piece,170.1,Typical dinner portion
+12200,122,100g,g,100.0,Standard reference
+12201,122,3 oz,oz,85.05,Standard serving
+12202,122,6 oz fillet,piece,170.1,Typical dinner portion
+12300,123,100g,g,100.0,Standard reference
+12301,123,3 oz,oz,85.05,Standard serving
+12302,123,6 oz fillet,piece,170.1,Typical dinner portion
+12400,124,100g,g,100.0,Standard reference
+12401,124,3 oz,oz,85.05,Standard serving
+12402,124,6 oz fillet,piece,170.1,Typical dinner portion
+12500,125,100g,g,100.0,Standard reference
+12501,125,1 can,can,92.0,3.75 oz can drained
+12600,126,100g,g,100.0,Standard reference
+12601,126,1 can,can,92.0,3.75 oz can drained
+12700,127,100g,g,100.0,Standard reference
+12701,127,1 serving,serving,150.0,
+12800,128,100g,g,100.0,Standard reference
+12801,128,1 serving,serving,150.0,
+12900,129,100g,g,100.0,Standard reference
+12901,129,1 tbsp,tbsp,13.5,Cooking oil standard
+12902,129,1 tsp,tsp,4.5,
+13000,130,100g,g,100.0,Standard reference
+13001,130,1 serving,serving,150.0,
+13100,131,100g,g,100.0,Standard reference
+13101,131,1 serving,serving,150.0,
+13200,132,100g,g,100.0,Standard reference
+13201,132,1 serving,serving,150.0,
+13300,133,100g,g,100.0,Standard reference
+13301,133,1 serving,serving,150.0,
+13400,134,100g,g,100.0,Standard reference
+13401,134,1 serving,serving,150.0,
+13500,135,100g,g,100.0,Standard reference
+13501,135,1 serving,serving,150.0,
+13600,136,100g,g,100.0,Standard reference
+13601,136,1 serving,serving,150.0,
+13700,137,100g,g,100.0,Standard reference
+13701,137,1 serving,serving,150.0,
+13800,138,100g,g,100.0,Standard reference
+13801,138,1 serving,serving,150.0,
+13900,139,100g,g,100.0,Standard reference
+13901,139,1 serving,serving,150.0,
+14000,140,100g,g,100.0,Standard reference
+14001,140,1 serving,serving,150.0,
+14100,141,100g,g,100.0,Standard reference
+14101,141,1 serving,serving,150.0,
+14200,142,100g,g,100.0,Standard reference
+14201,142,3 oz,oz,85.05,Standard serving
+14202,142,6 oz fillet,piece,170.1,Typical dinner portion
+14300,143,100g,g,100.0,Standard reference
+14301,143,3 oz,oz,85.05,Standard serving
+14302,143,6 oz fillet,piece,170.1,Typical dinner portion
+14400,144,100g,g,100.0,Standard reference
+14401,144,3 oz,oz,85.05,Standard serving
+14402,144,6 oz fillet,piece,170.1,Typical dinner portion
+14500,145,100g,g,100.0,Standard reference
+14501,145,3 oz,oz,85.05,Standard serving
+14502,145,6 oz fillet,piece,170.1,Typical dinner portion
+14600,146,100g,g,100.0,Standard reference
+14601,146,3 oz,oz,85.05,Standard serving
+14602,146,6 oz fillet,piece,170.1,Typical dinner portion
+14700,147,100g,g,100.0,Standard reference
+14701,147,1 serving,serving,150.0,
+14800,148,100g,g,100.0,Standard reference
+14801,148,1 tbsp,tbsp,13.5,Cooking oil standard
+14802,148,1 tsp,tsp,4.5,
+14900,149,100g,g,100.0,Standard reference
+14901,149,1 serving,serving,150.0,
+15000,150,100g,g,100.0,Standard reference
+15001,150,1 serving,serving,150.0,
+15100,151,100g,g,100.0,Standard reference
+15101,151,1 serving,serving,150.0,
+15200,152,100g,g,100.0,Standard reference
+15201,152,1 serving,serving,150.0,
+15300,153,100g,g,100.0,Standard reference
+15301,153,1 serving,serving,150.0,
+15400,154,100g,g,100.0,Standard reference
+15401,154,1 serving,serving,150.0,
+15500,155,100g,g,100.0,Standard reference
+15501,155,1 serving,serving,150.0,
+15600,156,100g,g,100.0,Standard reference
+15601,156,1 serving,serving,150.0,
+15700,157,100g,g,100.0,Standard reference
+15701,157,1 serving,serving,150.0,
+15800,158,100g,g,100.0,Standard reference
+15801,158,1 serving,serving,150.0,
+15900,159,100g,g,100.0,Standard reference
+15901,159,1 cup,cup,244.0,8 fl oz
+15902,159,1 fl oz,fl oz,30.5,
+16000,160,100g,g,100.0,Standard reference
+16001,160,1 cup,cup,244.0,8 fl oz
+16002,160,1 fl oz,fl oz,30.5,
+16100,161,100g,g,100.0,Standard reference
+16101,161,1 cup,cup,244.0,8 fl oz
+16102,161,1 fl oz,fl oz,30.5,
+16200,162,100g,g,100.0,Standard reference
+16201,162,1 cup,cup,244.0,8 fl oz
+16202,162,1 fl oz,fl oz,30.5,
+16300,163,100g,g,100.0,Standard reference
+16301,163,1 serving,serving,150.0,
+16400,164,100g,g,100.0,Standard reference
+16401,164,1 serving,serving,150.0,
+16500,165,100g,g,100.0,Standard reference
+16501,165,1 serving,serving,150.0,
+16600,166,100g,g,100.0,Standard reference
+16601,166,1 serving,serving,150.0,
+16700,167,100g,g,100.0,Standard reference
+16701,167,1 tbsp,tbsp,14.2,
+16702,167,1 stick,piece,113.0,US standard stick
+16800,168,100g,g,100.0,Standard reference
+16801,168,1 tbsp,tbsp,14.2,
+16802,168,1 stick,piece,113.0,US standard stick
+16900,169,100g,g,100.0,Standard reference
+16901,169,1 tbsp,tbsp,14.2,
+16902,169,1 stick,piece,113.0,US standard stick
+17000,170,100g,g,100.0,Standard reference
+17001,170,1 tbsp,tbsp,14.2,
+17002,170,1 stick,piece,113.0,US standard stick
+17100,171,100g,g,100.0,Standard reference
+17101,171,1 oz,oz,28.35,Standard serving
+17102,171,1 slice,slice,21.0,Pre-sliced
+17200,172,100g,g,100.0,Standard reference
+17201,172,1 oz,oz,28.35,Standard serving
+17202,172,1 slice,slice,21.0,Pre-sliced
+17300,173,100g,g,100.0,Standard reference
+17301,173,1 oz,oz,28.35,Standard serving
+17302,173,1 slice,slice,21.0,Pre-sliced
+17400,174,100g,g,100.0,Standard reference
+17401,174,1 oz,oz,28.35,Standard serving
+17402,174,1 slice,slice,21.0,Pre-sliced
+17500,175,100g,g,100.0,Standard reference
+17501,175,1 oz,oz,28.35,Standard serving
+17502,175,1 slice,slice,21.0,Pre-sliced
+17600,176,100g,g,100.0,Standard reference
+17601,176,1 oz,oz,28.35,Standard serving
+17602,176,1 slice,slice,21.0,Pre-sliced
+17700,177,100g,g,100.0,Standard reference
+17701,177,1 oz,oz,28.35,Standard serving
+17702,177,1 slice,slice,21.0,Pre-sliced
+17800,178,100g,g,100.0,Standard reference
+17801,178,1 oz,oz,28.35,Standard serving
+17802,178,1 slice,slice,21.0,Pre-sliced
+17900,179,100g,g,100.0,Standard reference
+17901,179,1 oz,oz,28.35,Standard serving
+17902,179,1 slice,slice,21.0,Pre-sliced
+18000,180,100g,g,100.0,Standard reference
+18001,180,1 oz,oz,28.35,Standard serving
+18002,180,1 slice,slice,21.0,Pre-sliced
+18100,181,100g,g,100.0,Standard reference
+18101,181,1 oz,oz,28.35,Standard serving
+18102,181,1 slice,slice,21.0,Pre-sliced
+18200,182,100g,g,100.0,Standard reference
+18201,182,1 oz,oz,28.35,Standard serving
+18202,182,1 slice,slice,21.0,Pre-sliced
+18300,183,100g,g,100.0,Standard reference
+18301,183,1 oz,oz,28.35,Standard serving
+18302,183,1 slice,slice,21.0,Pre-sliced
+18400,184,100g,g,100.0,Standard reference
+18401,184,1 oz,oz,28.35,Standard serving
+18402,184,1 slice,slice,21.0,Pre-sliced
+18500,185,100g,g,100.0,Standard reference
+18501,185,1 oz,oz,28.35,Standard serving
+18502,185,1 slice,slice,21.0,Pre-sliced
+18600,186,100g,g,100.0,Standard reference
+18601,186,1 oz,oz,28.35,Standard serving
+18602,186,1 slice,slice,21.0,Pre-sliced
+18700,187,100g,g,100.0,Standard reference
+18701,187,1 oz,oz,28.35,Standard serving
+18702,187,1 slice,slice,21.0,Pre-sliced
+18800,188,100g,g,100.0,Standard reference
+18801,188,1 oz,oz,28.35,Standard serving
+18802,188,1 slice,slice,21.0,Pre-sliced
+18900,189,100g,g,100.0,Standard reference
+18901,189,1 oz,oz,28.35,Standard serving
+18902,189,1 slice,slice,21.0,Pre-sliced
+19000,190,100g,g,100.0,Standard reference
+19001,190,1 cup,cup,244.0,8 fl oz
+19002,190,1 fl oz,fl oz,30.5,
+19100,191,100g,g,100.0,Standard reference
+19101,191,1 cup,cup,244.0,8 fl oz
+19102,191,1 fl oz,fl oz,30.5,
+19200,192,100g,g,100.0,Standard reference
+19201,192,1 cup,cup,244.0,8 fl oz
+19202,192,1 fl oz,fl oz,30.5,
+19300,193,100g,g,100.0,Standard reference
+19301,193,1 oz,oz,28.35,Standard serving
+19302,193,1 slice,slice,21.0,Pre-sliced
+19400,194,100g,g,100.0,Standard reference
+19401,194,1 oz,oz,28.35,Standard serving
+19402,194,1 slice,slice,21.0,Pre-sliced
+19500,195,100g,g,100.0,Standard reference
+19501,195,1 cup,cup,244.0,8 fl oz
+19502,195,1 fl oz,fl oz,30.5,
+19600,196,100g,g,100.0,Standard reference
+19601,196,1 cup,cup,245.0,8 oz container
+19602,196,6 oz container,container,170.0,Single-serve
+19700,197,100g,g,100.0,Standard reference
+19701,197,1 cup,cup,245.0,8 oz container
+19702,197,6 oz container,container,170.0,Single-serve
+19800,198,100g,g,100.0,Standard reference
+19801,198,1 cup,cup,244.0,8 fl oz
+19802,198,1 fl oz,fl oz,30.5,
+19900,199,100g,g,100.0,Standard reference
+19901,199,1 cup,cup,245.0,8 oz container
+19902,199,6 oz container,container,170.0,Single-serve
+20000,200,100g,g,100.0,Standard reference
+20001,200,1 cup,cup,245.0,8 oz container
+20002,200,6 oz container,container,170.0,Single-serve
+20100,201,100g,g,100.0,Standard reference
+20101,201,1 cup,cup,244.0,8 fl oz
+20102,201,1 fl oz,fl oz,30.5,
+20200,202,100g,g,100.0,Standard reference
+20201,202,1 serving,serving,150.0,
+20300,203,100g,g,100.0,Standard reference
+20301,203,1 serving,serving,150.0,
+20400,204,100g,g,100.0,Standard reference
+20401,204,1 serving,serving,150.0,
+20500,205,100g,g,100.0,Standard reference
+20501,205,1 large egg,piece,50.0,US large grade
+20502,205,2 large eggs,pieces,100.0,
+20600,206,100g,g,100.0,Standard reference
+20601,206,1 tbsp,tbsp,13.5,Cooking oil standard
+20602,206,1 tsp,tsp,4.5,
+20700,207,100g,g,100.0,Standard reference
+20701,207,1 serving,serving,150.0,
+20800,208,100g,g,100.0,Standard reference
+20801,208,1 serving,serving,150.0,
+20900,209,100g,g,100.0,Standard reference
+20901,209,1 serving,serving,150.0,
+21000,210,100g,g,100.0,Standard reference
+21001,210,1 serving,serving,150.0,
+21100,211,100g,g,100.0,Standard reference
+21101,211,1 serving,serving,150.0,
+21200,212,100g,g,100.0,Standard reference
+21201,212,1 serving,serving,150.0,
+21300,213,100g,g,100.0,Standard reference
+21301,213,1 serving,serving,150.0,
+21400,214,100g,g,100.0,Standard reference
+21401,214,1 serving,serving,150.0,
+21500,215,100g,g,100.0,Standard reference
+21501,215,1 serving,serving,150.0,
+21600,216,100g,g,100.0,Standard reference
+21601,216,1 serving,serving,150.0,
+21700,217,100g,g,100.0,Standard reference
+21701,217,1 tbsp,tbsp,13.5,Cooking oil standard
+21702,217,1 tsp,tsp,4.5,
+21800,218,100g,g,100.0,Standard reference
+21801,218,1 tbsp,tbsp,13.5,Cooking oil standard
+21802,218,1 tsp,tsp,4.5,
+21900,219,100g,g,100.0,Standard reference
+21901,219,1 serving,serving,150.0,
+22000,220,100g,g,100.0,Standard reference
+22001,220,1 serving,serving,150.0,
+22100,221,100g,g,100.0,Standard reference
+22101,221,1 serving,serving,150.0,
+22200,222,100g,g,100.0,Standard reference
+22201,222,1 tbsp,tbsp,13.5,Cooking oil standard
+22202,222,1 tsp,tsp,4.5,
+22300,223,100g,g,100.0,Standard reference
+22301,223,1 tbsp,tbsp,13.5,Cooking oil standard
+22302,223,1 tsp,tsp,4.5,
+22400,224,100g,g,100.0,Standard reference
+22401,224,1 tbsp,tbsp,13.5,Cooking oil standard
+22402,224,1 tsp,tsp,4.5,
+22500,225,100g,g,100.0,Standard reference
+22501,225,1 tbsp,tbsp,13.5,Cooking oil standard
+22502,225,1 tsp,tsp,4.5,
+22600,226,100g,g,100.0,Standard reference
+22601,226,1 tbsp,tbsp,13.5,Cooking oil standard
+22602,226,1 tsp,tsp,4.5,
+22700,227,100g,g,100.0,Standard reference
+22701,227,1 tbsp,tbsp,13.5,Cooking oil standard
+22702,227,1 tsp,tsp,4.5,
+22800,228,100g,g,100.0,Standard reference
+22801,228,1 tbsp,tbsp,14.2,
+22802,228,1 stick,piece,113.0,US standard stick
+22900,229,100g,g,100.0,Standard reference
+22901,229,1 tbsp,tbsp,13.5,Cooking oil standard
+22902,229,1 tsp,tsp,4.5,
+23000,230,100g,g,100.0,Standard reference
+23001,230,1 tbsp,tbsp,13.5,Cooking oil standard
+23002,230,1 tsp,tsp,4.5,
+23100,231,100g,g,100.0,Standard reference
+23101,231,1 tbsp,tbsp,13.5,Cooking oil standard
+23102,231,1 tsp,tsp,4.5,
+23200,232,100g,g,100.0,Standard reference
+23201,232,1 tbsp,tbsp,13.5,Cooking oil standard
+23202,232,1 tsp,tsp,4.5,
+23300,233,100g,g,100.0,Standard reference
+23301,233,1 tbsp,tbsp,13.5,Cooking oil standard
+23302,233,1 tsp,tsp,4.5,
+23400,234,100g,g,100.0,Standard reference
+23401,234,1 tbsp,tbsp,13.5,Cooking oil standard
+23402,234,1 tsp,tsp,4.5,
+23500,235,100g,g,100.0,Standard reference
+23501,235,1 tbsp,tbsp,13.5,Cooking oil standard
+23502,235,1 tsp,tsp,4.5,
+23600,236,100g,g,100.0,Standard reference
+23601,236,1 tbsp,tbsp,13.5,Cooking oil standard
+23602,236,1 tsp,tsp,4.5,
+23700,237,100g,g,100.0,Standard reference
+23701,237,1 tbsp,tbsp,13.5,Cooking oil standard
+23702,237,1 tsp,tsp,4.5,
+23800,238,100g,g,100.0,Standard reference
+23801,238,1 tbsp,tbsp,13.5,Cooking oil standard
+23802,238,1 tsp,tsp,4.5,
+23900,239,100g,g,100.0,Standard reference
+23901,239,1 cup,cup,30.0,Loosely packed
+23902,239,2 cups,cups,60.0,Salad serving
+24000,240,100g,g,100.0,Standard reference
+24001,240,1 cup,cup,30.0,Loosely packed
+24002,240,2 cups,cups,60.0,Salad serving
+24100,241,100g,g,100.0,Standard reference
+24101,241,1 cup,cup,30.0,Loosely packed
+24102,241,2 cups,cups,60.0,Salad serving
+24200,242,100g,g,100.0,Standard reference
+24201,242,1 cup,cup,30.0,Loosely packed
+24202,242,2 cups,cups,60.0,Salad serving
+24300,243,100g,g,100.0,Standard reference
+24301,243,1 cup,cup,125.0,Chopped
+24302,243,1/2 cup,cup,62.5,
+24400,244,100g,g,100.0,Standard reference
+24401,244,1 cup,cup,125.0,Chopped
+24402,244,1/2 cup,cup,62.5,
+24500,245,100g,g,100.0,Standard reference
+24501,245,1 cup,cup,125.0,Chopped
+24502,245,1/2 cup,cup,62.5,
+24600,246,100g,g,100.0,Standard reference
+24601,246,1 cup,cup,125.0,Chopped
+24602,246,1/2 cup,cup,62.5,
+24700,247,100g,g,100.0,Standard reference
+24701,247,1 cup,cup,125.0,Chopped
+24702,247,1/2 cup,cup,62.5,
+24800,248,100g,g,100.0,Standard reference
+24801,248,1 cup,cup,125.0,Chopped
+24802,248,1/2 cup,cup,62.5,
+24900,249,100g,g,100.0,Standard reference
+24901,249,1 cup,cup,125.0,Chopped
+24902,249,1/2 cup,cup,62.5,
+25000,250,100g,g,100.0,Standard reference
+25001,250,1 cup,cup,125.0,Chopped
+25002,250,1/2 cup,cup,62.5,
+25100,251,100g,g,100.0,Standard reference
+25101,251,1 cup,cup,125.0,Chopped
+25102,251,1/2 cup,cup,62.5,
+25200,252,100g,g,100.0,Standard reference
+25201,252,1 cup,cup,125.0,Chopped
+25202,252,1/2 cup,cup,62.5,
+25300,253,100g,g,100.0,Standard reference
+25301,253,1 cup,cup,30.0,Loosely packed
+25302,253,2 cups,cups,60.0,Salad serving
+25400,254,100g,g,100.0,Standard reference
+25401,254,1 cup,cup,30.0,Loosely packed
+25402,254,2 cups,cups,60.0,Salad serving
+25500,255,100g,g,100.0,Standard reference
+25501,255,1 cup,cup,30.0,Loosely packed
+25502,255,2 cups,cups,60.0,Salad serving
+25600,256,100g,g,100.0,Standard reference
+25601,256,1 cup,cup,30.0,Loosely packed
+25602,256,2 cups,cups,60.0,Salad serving
+25700,257,100g,g,100.0,Standard reference
+25701,257,1 cup,cup,125.0,Chopped
+25702,257,1/2 cup,cup,62.5,
+25800,258,100g,g,100.0,Standard reference
+25801,258,1 cup,cup,125.0,Chopped
+25802,258,1/2 cup,cup,62.5,
+25900,259,100g,g,100.0,Standard reference
+25901,259,1 cup,cup,125.0,Chopped
+25902,259,1/2 cup,cup,62.5,
+26000,260,100g,g,100.0,Standard reference
+26001,260,1 cup,cup,125.0,Chopped
+26002,260,1/2 cup,cup,62.5,
+26100,261,100g,g,100.0,Standard reference
+26101,261,1 cup,cup,125.0,Chopped
+26102,261,1/2 cup,cup,62.5,
+26200,262,100g,g,100.0,Standard reference
+26201,262,1 cup,cup,125.0,Chopped
+26202,262,1/2 cup,cup,62.5,
+26300,263,100g,g,100.0,Standard reference
+26301,263,1 cup,cup,125.0,Chopped
+26302,263,1/2 cup,cup,62.5,
+26400,264,100g,g,100.0,Standard reference
+26401,264,1 cup,cup,125.0,Chopped
+26402,264,1/2 cup,cup,62.5,
+26500,265,100g,g,100.0,Standard reference
+26501,265,1 cup,cup,125.0,Chopped
+26502,265,1/2 cup,cup,62.5,
+26600,266,100g,g,100.0,Standard reference
+26601,266,1 cup,cup,125.0,Chopped
+26602,266,1/2 cup,cup,62.5,
+26700,267,100g,g,100.0,Standard reference
+26701,267,1 cup,cup,125.0,Chopped
+26702,267,1/2 cup,cup,62.5,
+26800,268,100g,g,100.0,Standard reference
+26801,268,1 cup,cup,125.0,Chopped
+26802,268,1/2 cup,cup,62.5,
+26900,269,100g,g,100.0,Standard reference
+26901,269,1 cup,cup,125.0,Chopped
+26902,269,1/2 cup,cup,62.5,
+27000,270,100g,g,100.0,Standard reference
+27001,270,1 cup,cup,125.0,Chopped
+27002,270,1/2 cup,cup,62.5,
+27100,271,100g,g,100.0,Standard reference
+27101,271,1 cup,cup,125.0,Chopped
+27102,271,1/2 cup,cup,62.5,
+27200,272,100g,g,100.0,Standard reference
+27201,272,1 cup,cup,125.0,Chopped
+27202,272,1/2 cup,cup,62.5,
+27300,273,100g,g,100.0,Standard reference
+27301,273,1 cup,cup,125.0,Chopped
+27302,273,1/2 cup,cup,62.5,
+27400,274,100g,g,100.0,Standard reference
+27401,274,1 cup,cup,125.0,Chopped
+27402,274,1/2 cup,cup,62.5,
+27500,275,100g,g,100.0,Standard reference
+27501,275,1 cup,cup,125.0,Chopped
+27502,275,1/2 cup,cup,62.5,
+27600,276,100g,g,100.0,Standard reference
+27601,276,1 cup,cup,125.0,Chopped
+27602,276,1/2 cup,cup,62.5,
+27700,277,100g,g,100.0,Standard reference
+27701,277,1 cup,cup,125.0,Chopped
+27702,277,1/2 cup,cup,62.5,
+27800,278,100g,g,100.0,Standard reference
+27801,278,1 cup,cup,125.0,Chopped
+27802,278,1/2 cup,cup,62.5,
+27900,279,100g,g,100.0,Standard reference
+27901,279,1 medium potato,piece,173.0,
+27902,279,1 cup diced,cup,150.0,
+28000,280,100g,g,100.0,Standard reference
+28001,280,1 medium potato,piece,173.0,
+28002,280,1 cup diced,cup,150.0,
+28100,281,100g,g,100.0,Standard reference
+28101,281,1 medium potato,piece,173.0,
+28102,281,1 cup diced,cup,150.0,
+28200,282,100g,g,100.0,Standard reference
+28201,282,1 medium potato,piece,173.0,
+28202,282,1 cup diced,cup,150.0,
+28300,283,100g,g,100.0,Standard reference
+28301,283,1 cup,cup,125.0,Chopped
+28302,283,1/2 cup,cup,62.5,
+28400,284,100g,g,100.0,Standard reference
+28401,284,1 cup,cup,125.0,Chopped
+28402,284,1/2 cup,cup,62.5,
+28500,285,100g,g,100.0,Standard reference
+28501,285,1 cup,cup,125.0,Chopped
+28502,285,1/2 cup,cup,62.5,
+28600,286,100g,g,100.0,Standard reference
+28601,286,1 cup,cup,125.0,Chopped
+28602,286,1/2 cup,cup,62.5,
+28700,287,100g,g,100.0,Standard reference
+28701,287,1 medium fruit,piece,182.0,
+28800,288,100g,g,100.0,Standard reference
+28801,288,1 medium banana,piece,118.0,
+28900,289,100g,g,100.0,Standard reference
+28901,289,1 medium fruit,piece,182.0,
+29000,290,100g,g,100.0,Standard reference
+29001,290,1 cup,cup,150.0,
+29100,291,100g,g,100.0,Standard reference
+29101,291,1 cup,cup,144.0,Whole berries
+29200,292,100g,g,100.0,Standard reference
+29201,292,1 cup,cup,144.0,Whole berries
+29300,293,100g,g,100.0,Standard reference
+29301,293,1 cup,cup,144.0,Whole berries
+29400,294,100g,g,100.0,Standard reference
+29401,294,1 cup,cup,150.0,
+29500,295,100g,g,100.0,Standard reference
+29501,295,1 medium fruit,piece,182.0,
+29600,296,100g,g,100.0,Standard reference
+29601,296,1 cup,cup,150.0,
+29700,297,100g,g,100.0,Standard reference
+29701,297,1 cup,cup,150.0,
+29800,298,100g,g,100.0,Standard reference
+29801,298,1 medium fruit,piece,182.0,
+29900,299,100g,g,100.0,Standard reference
+29901,299,1 cup,cup,150.0,
+30000,300,100g,g,100.0,Standard reference
+30001,300,1 cup,cup,150.0,
+30100,301,100g,g,100.0,Standard reference
+30101,301,1 cup,cup,150.0,
+30200,302,100g,g,100.0,Standard reference
+30201,302,1 cup,cup,150.0,
+30300,303,100g,g,100.0,Standard reference
+30301,303,1 cup,cup,150.0,
+30400,304,100g,g,100.0,Standard reference
+30401,304,1 cup,cup,150.0,
+30500,305,100g,g,100.0,Standard reference
+30501,305,1 cup,cup,150.0,
+30600,306,100g,g,100.0,Standard reference
+30601,306,1 cup,cup,150.0,
+30700,307,100g,g,100.0,Standard reference
+30800,308,100g,g,100.0,Standard reference
+30801,308,1 cup cooked,cup,158.0,
+30900,309,100g,g,100.0,Standard reference
+31000,310,100g,g,100.0,Standard reference
+31001,310,1 cup cooked,cup,158.0,
+31100,311,100g,g,100.0,Standard reference
+31200,312,100g,g,100.0,Standard reference
+31201,312,1 cup cooked,cup,140.0,
+31300,313,100g,g,100.0,Standard reference
+31400,314,100g,g,100.0,Standard reference
+31401,314,1 cup cooked,cup,140.0,
+31500,315,100g,g,100.0,Standard reference
+31501,315,1 slice,slice,28.0,Standard sliced bread
+31502,315,2 slices,slices,56.0,Sandwich
+31600,316,100g,g,100.0,Standard reference
+31601,316,1 slice,slice,28.0,Standard sliced bread
+31602,316,2 slices,slices,56.0,Sandwich
+31700,317,100g,g,100.0,Standard reference
+31800,318,100g,g,100.0,Standard reference
+31900,319,100g,g,100.0,Standard reference
+32000,320,100g,g,100.0,Standard reference
+32100,321,100g,g,100.0,Standard reference
+32200,322,100g,g,100.0,Standard reference
+32300,323,100g,g,100.0,Standard reference
+32301,323,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32302,323,1/4 cup,cup,36.0,
+32400,324,100g,g,100.0,Standard reference
+32401,324,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32402,324,1/4 cup,cup,36.0,
+32500,325,100g,g,100.0,Standard reference
+32501,325,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32502,325,1/4 cup,cup,36.0,
+32600,326,100g,g,100.0,Standard reference
+32601,326,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32602,326,1/4 cup,cup,36.0,
+32700,327,100g,g,100.0,Standard reference
+32701,327,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32702,327,1/4 cup,cup,36.0,
+32800,328,100g,g,100.0,Standard reference
+32801,328,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32802,328,1/4 cup,cup,36.0,
+32900,329,100g,g,100.0,Standard reference
+32901,329,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+32902,329,1/4 cup,cup,36.0,
+33000,330,100g,g,100.0,Standard reference
+33001,330,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+33002,330,1/4 cup,cup,36.0,
+33100,331,100g,g,100.0,Standard reference
+33101,331,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+33102,331,1/4 cup,cup,36.0,
+33200,332,100g,g,100.0,Standard reference
+33201,332,1 oz,oz,28.35,"Approx 23 almonds, 14 walnut halves"
+33202,332,1/4 cup,cup,36.0,
+33300,333,100g,g,100.0,Standard reference
+33301,333,1 oz,oz,28.35,Standard serving
+33302,333,1 slice,slice,21.0,Pre-sliced
+33400,334,100g,g,100.0,Standard reference
+33401,334,1 serving,serving,250.0,Typical mixed dish serving
+33500,335,100g,g,100.0,Standard reference
+33501,335,1 serving,serving,250.0,Typical mixed dish serving
+33600,336,100g,g,100.0,Standard reference
+33601,336,1 oz,oz,28.35,Standard serving
+33602,336,1 slice,slice,21.0,Pre-sliced
+33700,337,100g,g,100.0,Standard reference
+33701,337,1 serving,serving,250.0,Typical mixed dish serving
+33800,338,100g,g,100.0,Standard reference
+33801,338,1 oz,oz,28.35,Standard serving
+33802,338,1 slice,slice,21.0,Pre-sliced
+33900,339,100g,g,100.0,Standard reference
+33901,339,1 serving,serving,250.0,Typical mixed dish serving
+34000,340,100g,g,100.0,Standard reference
+34001,340,1 serving,serving,250.0,Typical mixed dish serving
+34100,341,100g,g,100.0,Standard reference
+34101,341,1 serving,serving,250.0,Typical mixed dish serving
+34200,342,100g,g,100.0,Standard reference
+34201,342,1 serving,serving,250.0,Typical mixed dish serving
+34300,343,100g,g,100.0,Standard reference
+34301,343,1 serving,serving,250.0,Typical mixed dish serving
+34400,344,100g,g,100.0,Standard reference
+34401,344,1 serving,serving,250.0,Typical mixed dish serving
+34500,345,100g,g,100.0,Standard reference
+34501,345,1 serving,serving,250.0,Typical mixed dish serving
+34600,346,100g,g,100.0,Standard reference
+34601,346,1 serving,serving,250.0,Typical mixed dish serving
+34700,347,100g,g,100.0,Standard reference
+34701,347,1 serving,serving,250.0,Typical mixed dish serving
+34800,348,100g,g,100.0,Standard reference
+34801,348,1 serving,serving,250.0,Typical mixed dish serving
+34900,349,100g,g,100.0,Standard reference
+34901,349,1 serving,serving,250.0,Typical mixed dish serving
+35000,350,100g,g,100.0,Standard reference
+35001,350,1 serving,serving,250.0,Typical mixed dish serving
+35100,351,100g,g,100.0,Standard reference
+35101,351,1 serving,serving,250.0,Typical mixed dish serving
+35200,352,100g,g,100.0,Standard reference
+35201,352,1 serving,serving,250.0,Typical mixed dish serving
+35300,353,100g,g,100.0,Standard reference
+35301,353,1 serving,serving,250.0,Typical mixed dish serving
+35400,354,100g,g,100.0,Standard reference
+35401,354,1 serving,serving,250.0,Typical mixed dish serving
+35500,355,100g,g,100.0,Standard reference
+35501,355,1 serving,serving,250.0,Typical mixed dish serving
+35600,356,100g,g,100.0,Standard reference
+35601,356,1 serving,serving,250.0,Typical mixed dish serving
+35700,357,100g,g,100.0,Standard reference
+35701,357,1 serving,serving,250.0,Typical mixed dish serving
+35800,358,100g,g,100.0,Standard reference
+35801,358,1 serving,serving,250.0,Typical mixed dish serving
+35900,359,100g,g,100.0,Standard reference
+35901,359,1 serving,serving,250.0,Typical mixed dish serving
+36000,360,100g,g,100.0,Standard reference
+36001,360,1 serving,serving,250.0,Typical mixed dish serving
+36100,361,100g,g,100.0,Standard reference
+36101,361,1 serving,serving,250.0,Typical mixed dish serving
+36200,362,100g,g,100.0,Standard reference
+36201,362,1 serving,serving,250.0,Typical mixed dish serving
+36300,363,100g,g,100.0,Standard reference
+36301,363,1 serving,serving,250.0,Typical mixed dish serving
+36400,364,100g,g,100.0,Standard reference
+36401,364,1 serving,serving,250.0,Typical mixed dish serving
+36500,365,100g,g,100.0,Standard reference
+36501,365,1 serving,serving,250.0,Typical mixed dish serving
+36600,366,100g,g,100.0,Standard reference
+36601,366,1 serving,serving,250.0,Typical mixed dish serving
+36700,367,100g,g,100.0,Standard reference
+36701,367,1 serving,serving,250.0,Typical mixed dish serving
+36800,368,100g,g,100.0,Standard reference
+36801,368,1 serving,serving,250.0,Typical mixed dish serving
+36900,369,100g,g,100.0,Standard reference
+36901,369,1 serving,serving,250.0,Typical mixed dish serving
+37000,370,100g,g,100.0,Standard reference
+37001,370,1 serving,serving,250.0,Typical mixed dish serving
+37100,371,100g,g,100.0,Standard reference
+37101,371,1 serving,serving,250.0,Typical mixed dish serving
+37200,372,100g,g,100.0,Standard reference
+37201,372,1 serving,serving,250.0,Typical mixed dish serving
+37300,373,100g,g,100.0,Standard reference
+37301,373,1 serving,serving,250.0,Typical mixed dish serving
+37400,374,100g,g,100.0,Standard reference
+37401,374,1 serving,serving,250.0,Typical mixed dish serving
+37500,375,100g,g,100.0,Standard reference
+37501,375,1 serving,serving,250.0,Typical mixed dish serving
+37600,376,100g,g,100.0,Standard reference
+37601,376,1 serving,serving,250.0,Typical mixed dish serving
+37700,377,100g,g,100.0,Standard reference
+37701,377,1 serving,serving,250.0,Typical mixed dish serving
+37800,378,100g,g,100.0,Standard reference
+37801,378,1 serving,serving,250.0,Typical mixed dish serving
+37900,379,100g,g,100.0,Standard reference
+37901,379,1 serving,serving,250.0,Typical mixed dish serving
+38000,380,100g,g,100.0,Standard reference
+38001,380,1 serving,serving,250.0,Typical mixed dish serving
+38100,381,100g,g,100.0,Standard reference
+38101,381,1 serving,serving,250.0,Typical mixed dish serving
+38200,382,100g,g,100.0,Standard reference
+38201,382,1 serving,serving,250.0,Typical mixed dish serving
+38300,383,100g,g,100.0,Standard reference
+38301,383,1 serving,serving,250.0,Typical mixed dish serving
+38400,384,100g,g,100.0,Standard reference
+38401,384,1 serving,serving,250.0,Typical mixed dish serving
+38500,385,100g,g,100.0,Standard reference
+38501,385,1 serving,serving,250.0,Typical mixed dish serving
+38600,386,100g,g,100.0,Standard reference
+38601,386,1 serving,serving,250.0,Typical mixed dish serving
+38700,387,100g,g,100.0,Standard reference
+38701,387,1 serving,serving,250.0,Typical mixed dish serving
+38800,388,100g,g,100.0,Standard reference
+38801,388,1 serving,serving,250.0,Typical mixed dish serving
+38900,389,100g,g,100.0,Standard reference
+38901,389,1 serving,serving,250.0,Typical mixed dish serving
+39000,390,100g,g,100.0,Standard reference
+39001,390,1 serving,serving,250.0,Typical mixed dish serving
+39100,391,100g,g,100.0,Standard reference
+39101,391,1 serving,serving,250.0,Typical mixed dish serving
+39200,392,100g,g,100.0,Standard reference
+39201,392,1 serving,serving,250.0,Typical mixed dish serving
+39300,393,100g,g,100.0,Standard reference
+39301,393,1 serving,serving,250.0,Typical mixed dish serving
+39400,394,100g,g,100.0,Standard reference
+39401,394,1 serving,serving,250.0,Typical mixed dish serving
+39500,395,100g,g,100.0,Standard reference
+39501,395,1 serving,serving,250.0,Typical mixed dish serving
+39600,396,100g,g,100.0,Standard reference
+39601,396,1 serving,serving,250.0,Typical mixed dish serving
+39700,397,100g,g,100.0,Standard reference
+39701,397,1 serving,serving,250.0,Typical mixed dish serving
+39800,398,100g,g,100.0,Standard reference
+39801,398,1 serving,serving,250.0,Typical mixed dish serving
+39900,399,100g,g,100.0,Standard reference
+39901,399,1 serving,serving,250.0,Typical mixed dish serving
+40000,400,100g,g,100.0,Standard reference
+40001,400,1 serving,serving,250.0,Typical mixed dish serving
+40100,401,100g,g,100.0,Standard reference
+40101,401,1 serving,serving,250.0,Typical mixed dish serving
+40200,402,100g,g,100.0,Standard reference
+40201,402,1 serving,serving,250.0,Typical mixed dish serving
+40300,403,100g,g,100.0,Standard reference
+40301,403,1 serving,serving,250.0,Typical mixed dish serving
+40400,404,100g,g,100.0,Standard reference
+40401,404,1 serving,serving,250.0,Typical mixed dish serving
+40500,405,100g,g,100.0,Standard reference
+40501,405,1 serving,serving,250.0,Typical mixed dish serving
+40600,406,100g,g,100.0,Standard reference
+40601,406,1 serving,serving,250.0,Typical mixed dish serving
+40700,407,100g,g,100.0,Standard reference
+40701,407,1 serving,serving,250.0,Typical mixed dish serving
+40800,408,100g,g,100.0,Standard reference
+40801,408,1 serving,serving,250.0,Typical mixed dish serving
+40900,409,100g,g,100.0,Standard reference
+40901,409,1 serving,serving,250.0,Typical mixed dish serving
+41000,410,100g,g,100.0,Standard reference
+41001,410,1 serving,serving,250.0,Typical mixed dish serving
+41100,411,100g,g,100.0,Standard reference
+41101,411,1 serving,serving,250.0,Typical mixed dish serving
+41200,412,100g,g,100.0,Standard reference
+41201,412,1 serving,serving,250.0,Typical mixed dish serving
+41300,413,100g,g,100.0,Standard reference
+41301,413,1 serving,serving,250.0,Typical mixed dish serving
+41400,414,100g,g,100.0,Standard reference
+41401,414,1 serving,serving,250.0,Typical mixed dish serving
+41500,415,100g,g,100.0,Standard reference
+41501,415,1 serving,serving,250.0,Typical mixed dish serving
+41600,416,100g,g,100.0,Standard reference
+41601,416,1 serving,serving,250.0,Typical mixed dish serving
+41700,417,100g,g,100.0,Standard reference
+41701,417,1 serving,serving,250.0,Typical mixed dish serving
+41800,418,100g,g,100.0,Standard reference
+41801,418,1 serving,serving,250.0,Typical mixed dish serving
+41900,419,100g,g,100.0,Standard reference
+41901,419,1 serving,serving,250.0,Typical mixed dish serving
+42000,420,100g,g,100.0,Standard reference
+42001,420,1 serving,serving,250.0,Typical mixed dish serving
+42100,421,100g,g,100.0,Standard reference
+42101,421,1 serving,serving,250.0,Typical mixed dish serving
+42200,422,100g,g,100.0,Standard reference
+42201,422,1 serving,serving,250.0,Typical mixed dish serving
+42300,423,100g,g,100.0,Standard reference
+42301,423,1 serving,serving,250.0,Typical mixed dish serving
+42400,424,100g,g,100.0,Standard reference
+42401,424,1 serving,serving,250.0,Typical mixed dish serving
+42500,425,100g,g,100.0,Standard reference
+42501,425,1 serving,serving,250.0,Typical mixed dish serving
+42600,426,100g,g,100.0,Standard reference
+42601,426,1 serving,serving,250.0,Typical mixed dish serving
+42700,427,100g,g,100.0,Standard reference
+42701,427,1 serving,serving,250.0,Typical mixed dish serving
+42800,428,100g,g,100.0,Standard reference
+42801,428,1 serving,serving,250.0,Typical mixed dish serving
+42900,429,100g,g,100.0,Standard reference
+42901,429,1 serving,serving,250.0,Typical mixed dish serving
+43000,430,100g,g,100.0,Standard reference
+43001,430,1 serving,serving,250.0,Typical mixed dish serving
+43100,431,100g,g,100.0,Standard reference
+43101,431,1 serving,serving,250.0,Typical mixed dish serving
+43200,432,100g,g,100.0,Standard reference
+43201,432,1 serving,serving,250.0,Typical mixed dish serving
+43300,433,100g,g,100.0,Standard reference
+43301,433,1 serving,serving,250.0,Typical mixed dish serving
+43400,434,100g,g,100.0,Standard reference
+43401,434,1 serving,serving,250.0,Typical mixed dish serving
+43500,435,100g,g,100.0,Standard reference
+43501,435,1 serving,serving,250.0,Typical mixed dish serving
+43600,436,100g,g,100.0,Standard reference
+43601,436,1 serving,serving,250.0,Typical mixed dish serving
+43700,437,100g,g,100.0,Standard reference
+43701,437,1 serving,serving,250.0,Typical mixed dish serving
+43800,438,100g,g,100.0,Standard reference
+43801,438,1 serving,serving,250.0,Typical mixed dish serving
+43900,439,100g,g,100.0,Standard reference
+43901,439,1 serving,serving,250.0,Typical mixed dish serving
+44000,440,100g,g,100.0,Standard reference
+44001,440,1 serving,serving,250.0,Typical mixed dish serving
+44100,441,100g,g,100.0,Standard reference
+44101,441,1 serving,serving,250.0,Typical mixed dish serving
+44200,442,100g,g,100.0,Standard reference
+44201,442,1 serving,serving,250.0,Typical mixed dish serving
+44300,443,100g,g,100.0,Standard reference
+44301,443,1 serving,serving,250.0,Typical mixed dish serving
+44400,444,100g,g,100.0,Standard reference
+44401,444,1 serving,serving,250.0,Typical mixed dish serving
+44500,445,100g,g,100.0,Standard reference
+44501,445,1 serving,serving,250.0,Typical mixed dish serving
+44600,446,100g,g,100.0,Standard reference
+44601,446,1 serving,serving,250.0,Typical mixed dish serving
+44700,447,100g,g,100.0,Standard reference
+44701,447,1 serving,serving,250.0,Typical mixed dish serving
+44800,448,100g,g,100.0,Standard reference
+44801,448,1 serving,serving,250.0,Typical mixed dish serving
+44900,449,100g,g,100.0,Standard reference
+44901,449,1 serving,serving,250.0,Typical mixed dish serving
+45000,450,100g,g,100.0,Standard reference
+45001,450,1 serving,serving,250.0,Typical mixed dish serving
+45100,451,100g,g,100.0,Standard reference
+45101,451,1 serving,serving,250.0,Typical mixed dish serving
+45200,452,100g,g,100.0,Standard reference
+45201,452,1 serving,serving,250.0,Typical mixed dish serving
+45300,453,100g,g,100.0,Standard reference
+45301,453,1 serving,serving,250.0,Typical mixed dish serving
+45400,454,100g,g,100.0,Standard reference
+45401,454,1 serving,serving,250.0,Typical mixed dish serving
+45500,455,100g,g,100.0,Standard reference
+45501,455,1 serving,serving,250.0,Typical mixed dish serving
+45600,456,100g,g,100.0,Standard reference
+45601,456,1 serving,serving,250.0,Typical mixed dish serving
+45700,457,100g,g,100.0,Standard reference
+45701,457,1 serving,serving,250.0,Typical mixed dish serving
+45800,458,100g,g,100.0,Standard reference
+45801,458,1 serving,serving,250.0,Typical mixed dish serving
+45900,459,100g,g,100.0,Standard reference
+45901,459,1 serving,serving,250.0,Typical mixed dish serving
+46000,460,100g,g,100.0,Standard reference
+46001,460,1 serving,serving,250.0,Typical mixed dish serving
+46100,461,100g,g,100.0,Standard reference
+46101,461,1 serving,serving,250.0,Typical mixed dish serving
+46200,462,100g,g,100.0,Standard reference
+46201,462,1 serving,serving,250.0,Typical mixed dish serving
+46300,463,100g,g,100.0,Standard reference
+46301,463,1 serving,serving,250.0,Typical mixed dish serving
+46400,464,100g,g,100.0,Standard reference
+46401,464,1 serving,serving,250.0,Typical mixed dish serving
+46500,465,100g,g,100.0,Standard reference
+46501,465,1 serving,serving,250.0,Typical mixed dish serving
+46600,466,100g,g,100.0,Standard reference
+46601,466,1 serving,serving,250.0,Typical mixed dish serving
+46700,467,100g,g,100.0,Standard reference
+46701,467,1 serving,serving,250.0,Typical mixed dish serving
+46800,468,100g,g,100.0,Standard reference
+46801,468,1 serving,serving,250.0,Typical mixed dish serving
+46900,469,100g,g,100.0,Standard reference
+46901,469,1 serving,serving,250.0,Typical mixed dish serving
+47000,470,100g,g,100.0,Standard reference
+47001,470,1 serving,serving,250.0,Typical mixed dish serving
+47100,471,100g,g,100.0,Standard reference
+47101,471,1 serving,serving,250.0,Typical mixed dish serving
+47200,472,100g,g,100.0,Standard reference
+47201,472,1 serving,serving,250.0,Typical mixed dish serving
+47300,473,100g,g,100.0,Standard reference
+47301,473,1 serving,serving,250.0,Typical mixed dish serving
+47400,474,100g,g,100.0,Standard reference
+47401,474,1 serving,serving,250.0,Typical mixed dish serving
+47500,475,100g,g,100.0,Standard reference
+47501,475,1 serving,serving,250.0,Typical mixed dish serving
+47600,476,100g,g,100.0,Standard reference
+47601,476,1 serving,serving,250.0,Typical mixed dish serving
+47700,477,100g,g,100.0,Standard reference
+47701,477,1 serving,serving,250.0,Typical mixed dish serving
+47800,478,100g,g,100.0,Standard reference
+47801,478,1 serving,serving,250.0,Typical mixed dish serving
+47900,479,100g,g,100.0,Standard reference
+47901,479,1 serving,serving,250.0,Typical mixed dish serving
+48000,480,100g,g,100.0,Standard reference
+48001,480,1 serving,serving,250.0,Typical mixed dish serving
+48100,481,100g,g,100.0,Standard reference
+48101,481,1 serving,serving,250.0,Typical mixed dish serving
+48200,482,100g,g,100.0,Standard reference
+48201,482,1 serving,serving,250.0,Typical mixed dish serving
+48300,483,100g,g,100.0,Standard reference
+48301,483,1 serving,serving,250.0,Typical mixed dish serving
+48400,484,100g,g,100.0,Standard reference
+48401,484,1 serving,serving,250.0,Typical mixed dish serving
+48500,485,100g,g,100.0,Standard reference
+48501,485,1 serving,serving,250.0,Typical mixed dish serving
+48600,486,100g,g,100.0,Standard reference
+48601,486,1 serving,serving,250.0,Typical mixed dish serving
+48700,487,100g,g,100.0,Standard reference
+48701,487,1 serving,serving,250.0,Typical mixed dish serving
+48800,488,100g,g,100.0,Standard reference
+48801,488,1 serving,serving,250.0,Typical mixed dish serving
+48900,489,100g,g,100.0,Standard reference
+48901,489,1 serving,serving,250.0,Typical mixed dish serving
+49000,490,100g,g,100.0,Standard reference
+49001,490,1 serving,serving,250.0,Typical mixed dish serving
+49100,491,100g,g,100.0,Standard reference
+49101,491,1 serving,serving,250.0,Typical mixed dish serving
+49200,492,100g,g,100.0,Standard reference
+49201,492,1 serving,serving,250.0,Typical mixed dish serving
+49300,493,100g,g,100.0,Standard reference
+49301,493,1 serving,serving,250.0,Typical mixed dish serving
+49400,494,100g,g,100.0,Standard reference
+49401,494,1 serving,serving,250.0,Typical mixed dish serving
+49500,495,100g,g,100.0,Standard reference
+49501,495,1 serving,serving,250.0,Typical mixed dish serving
+49600,496,100g,g,100.0,Standard reference
+49601,496,1 serving,serving,250.0,Typical mixed dish serving
+49700,497,100g,g,100.0,Standard reference
+49701,497,1 serving,serving,250.0,Typical mixed dish serving
+49800,498,100g,g,100.0,Standard reference
+49801,498,1 serving,serving,250.0,Typical mixed dish serving
+49900,499,100g,g,100.0,Standard reference
+49901,499,1 serving,serving,250.0,Typical mixed dish serving
+50000,500,100g,g,100.0,Standard reference
+50001,500,1 serving,serving,250.0,Typical mixed dish serving
+50100,501,100g,g,100.0,Standard reference
+50101,501,1 serving,serving,250.0,Typical mixed dish serving
+50200,502,100g,g,100.0,Standard reference
+50201,502,1 serving,serving,250.0,Typical mixed dish serving
+50300,503,100g,g,100.0,Standard reference
+50301,503,1 serving,serving,250.0,Typical mixed dish serving
+50400,504,100g,g,100.0,Standard reference
+50401,504,1 serving,serving,250.0,Typical mixed dish serving
+50500,505,100g,g,100.0,Standard reference
+50501,505,1 serving,serving,250.0,Typical mixed dish serving
+50600,506,100g,g,100.0,Standard reference
+50601,506,1 serving,serving,250.0,Typical mixed dish serving
+50700,507,100g,g,100.0,Standard reference
+50701,507,1 serving,serving,250.0,Typical mixed dish serving
+50800,508,100g,g,100.0,Standard reference
+50801,508,1 serving,serving,250.0,Typical mixed dish serving
+50900,509,100g,g,100.0,Standard reference
+50901,509,1 serving,serving,250.0,Typical mixed dish serving
+51000,510,100g,g,100.0,Standard reference
+51001,510,1 serving,serving,250.0,Typical mixed dish serving
+51100,511,100g,g,100.0,Standard reference
+51101,511,1 serving,serving,250.0,Typical mixed dish serving
+51200,512,100g,g,100.0,Standard reference
+51201,512,1 serving,serving,250.0,Typical mixed dish serving
+51300,513,100g,g,100.0,Standard reference
+51301,513,1 serving,serving,250.0,Typical mixed dish serving
+51400,514,100g,g,100.0,Standard reference
+51401,514,1 serving,serving,250.0,Typical mixed dish serving
+51500,515,100g,g,100.0,Standard reference
+51501,515,1 serving,serving,250.0,Typical mixed dish serving
+51600,516,100g,g,100.0,Standard reference
+51601,516,1 serving,serving,250.0,Typical mixed dish serving
+51700,517,100g,g,100.0,Standard reference
+51701,517,1 serving,serving,250.0,Typical mixed dish serving
+51800,518,100g,g,100.0,Standard reference
+51801,518,1 serving,serving,250.0,Typical mixed dish serving
+51900,519,100g,g,100.0,Standard reference
+51901,519,1 serving,serving,250.0,Typical mixed dish serving
+52000,520,100g,g,100.0,Standard reference
+52001,520,1 serving,serving,250.0,Typical mixed dish serving
+52100,521,100g,g,100.0,Standard reference
+52101,521,1 serving,serving,250.0,Typical mixed dish serving
+52200,522,100g,g,100.0,Standard reference
+52201,522,1 serving,serving,250.0,Typical mixed dish serving
+52300,523,100g,g,100.0,Standard reference
+52301,523,1 serving,serving,250.0,Typical mixed dish serving
+52400,524,100g,g,100.0,Standard reference
+52401,524,1 serving,serving,250.0,Typical mixed dish serving
+52500,525,100g,g,100.0,Standard reference
+52501,525,1 serving,serving,250.0,Typical mixed dish serving
+52600,526,100g,g,100.0,Standard reference
+52601,526,1 serving,serving,250.0,Typical mixed dish serving
+52700,527,100g,g,100.0,Standard reference
+52701,527,1 serving,serving,250.0,Typical mixed dish serving
+52800,528,100g,g,100.0,Standard reference
+52801,528,1 serving,serving,250.0,Typical mixed dish serving
+52900,529,100g,g,100.0,Standard reference
+52901,529,1 serving,serving,250.0,Typical mixed dish serving
+53000,530,100g,g,100.0,Standard reference
+53001,530,1 serving,serving,250.0,Typical mixed dish serving
+53100,531,100g,g,100.0,Standard reference
+53101,531,1 serving,serving,250.0,Typical mixed dish serving
+53200,532,100g,g,100.0,Standard reference
+53201,532,1 serving,serving,250.0,Typical mixed dish serving
+53300,533,100g,g,100.0,Standard reference
+53301,533,1 serving,serving,250.0,Typical mixed dish serving
+53400,534,100g,g,100.0,Standard reference
+53401,534,1 serving,serving,250.0,Typical mixed dish serving
+53500,535,100g,g,100.0,Standard reference
+53501,535,1 serving,serving,250.0,Typical mixed dish serving
+53600,536,100g,g,100.0,Standard reference
+53601,536,1 serving,serving,250.0,Typical mixed dish serving
+53700,537,100g,g,100.0,Standard reference
+53701,537,1 serving,serving,250.0,Typical mixed dish serving
+53800,538,100g,g,100.0,Standard reference
+53801,538,1 serving,serving,250.0,Typical mixed dish serving
+53900,539,100g,g,100.0,Standard reference
+53901,539,1 serving,serving,250.0,Typical mixed dish serving
+54000,540,100g,g,100.0,Standard reference
+54001,540,1 serving,serving,250.0,Typical mixed dish serving
+54100,541,100g,g,100.0,Standard reference
+54101,541,1 serving,serving,250.0,Typical mixed dish serving
+54200,542,100g,g,100.0,Standard reference
+54201,542,1 serving,serving,250.0,Typical mixed dish serving
+54300,543,100g,g,100.0,Standard reference
+54301,543,1 serving,serving,250.0,Typical mixed dish serving
+54400,544,100g,g,100.0,Standard reference
+54401,544,1 serving,serving,250.0,Typical mixed dish serving
+54500,545,100g,g,100.0,Standard reference
+54501,545,1 serving,serving,250.0,Typical mixed dish serving
+54600,546,100g,g,100.0,Standard reference
+54601,546,1 serving,serving,250.0,Typical mixed dish serving
+54700,547,100g,g,100.0,Standard reference
+54701,547,1 serving,serving,250.0,Typical mixed dish serving
+54800,548,100g,g,100.0,Standard reference
+54801,548,1 serving,serving,250.0,Typical mixed dish serving
+54900,549,100g,g,100.0,Standard reference
+54901,549,1 serving,serving,250.0,Typical mixed dish serving
+55000,550,100g,g,100.0,Standard reference
+55001,550,1 serving,serving,250.0,Typical mixed dish serving
+55100,551,100g,g,100.0,Standard reference
+55101,551,1 serving,serving,250.0,Typical mixed dish serving
+55200,552,100g,g,100.0,Standard reference
+55201,552,1 serving,serving,250.0,Typical mixed dish serving
+55300,553,100g,g,100.0,Standard reference
+55301,553,1 serving,serving,250.0,Typical mixed dish serving
+55400,554,100g,g,100.0,Standard reference
+55401,554,1 serving,serving,250.0,Typical mixed dish serving
+55500,555,100g,g,100.0,Standard reference
+55501,555,1 serving,serving,250.0,Typical mixed dish serving
+55600,556,100g,g,100.0,Standard reference
+55601,556,1 serving,serving,250.0,Typical mixed dish serving
+55700,557,100g,g,100.0,Standard reference
+55701,557,1 serving,serving,250.0,Typical mixed dish serving
+55800,558,100g,g,100.0,Standard reference
+55801,558,1 serving,serving,250.0,Typical mixed dish serving
+55900,559,100g,g,100.0,Standard reference
+55901,559,1 serving,serving,250.0,Typical mixed dish serving
+56000,560,100g,g,100.0,Standard reference
+56001,560,1 serving,serving,250.0,Typical mixed dish serving
+56100,561,100g,g,100.0,Standard reference
+56101,561,1 serving,serving,250.0,Typical mixed dish serving
+56200,562,100g,g,100.0,Standard reference
+56201,562,1 serving,serving,250.0,Typical mixed dish serving
+56300,563,100g,g,100.0,Standard reference
+56301,563,1 serving,serving,250.0,Typical mixed dish serving
+56400,564,100g,g,100.0,Standard reference
+56401,564,1 serving,serving,250.0,Typical mixed dish serving
+56500,565,100g,g,100.0,Standard reference
+56501,565,1 serving,serving,250.0,Typical mixed dish serving
+56600,566,100g,g,100.0,Standard reference
+56601,566,1 serving,serving,250.0,Typical mixed dish serving
+56700,567,100g,g,100.0,Standard reference
+56701,567,1 serving,serving,250.0,Typical mixed dish serving
+56800,568,100g,g,100.0,Standard reference
+56801,568,1 serving,serving,250.0,Typical mixed dish serving
+56900,569,100g,g,100.0,Standard reference
+56901,569,1 serving,serving,250.0,Typical mixed dish serving
+57000,570,100g,g,100.0,Standard reference
+57001,570,1 serving,serving,250.0,Typical mixed dish serving
+57100,571,100g,g,100.0,Standard reference
+57101,571,1 serving,serving,250.0,Typical mixed dish serving
+57200,572,100g,g,100.0,Standard reference
+57201,572,1 serving,serving,250.0,Typical mixed dish serving
+57300,573,100g,g,100.0,Standard reference
+57301,573,1 serving,serving,250.0,Typical mixed dish serving
+57400,574,100g,g,100.0,Standard reference
+57401,574,1 serving,serving,250.0,Typical mixed dish serving
+57500,575,100g,g,100.0,Standard reference
+57501,575,1 serving,serving,250.0,Typical mixed dish serving
+57600,576,100g,g,100.0,Standard reference
+57601,576,1 serving,serving,250.0,Typical mixed dish serving
+57700,577,100g,g,100.0,Standard reference
+57701,577,1 serving,serving,250.0,Typical mixed dish serving
+57800,578,100g,g,100.0,Standard reference
+57801,578,1 serving,serving,250.0,Typical mixed dish serving
+57900,579,100g,g,100.0,Standard reference
+57901,579,1 serving,serving,250.0,Typical mixed dish serving
+58000,580,100g,g,100.0,Standard reference
+58001,580,1 serving,serving,250.0,Typical mixed dish serving
+58100,581,100g,g,100.0,Standard reference
+58101,581,1 serving,serving,250.0,Typical mixed dish serving
+58200,582,100g,g,100.0,Standard reference
+58201,582,1 serving,serving,250.0,Typical mixed dish serving
+58300,583,100g,g,100.0,Standard reference
+58301,583,1 serving,serving,250.0,Typical mixed dish serving
+58400,584,100g,g,100.0,Standard reference
+58401,584,1 serving,serving,250.0,Typical mixed dish serving
+58500,585,100g,g,100.0,Standard reference
+58501,585,1 serving,serving,250.0,Typical mixed dish serving
+58600,586,100g,g,100.0,Standard reference
+58601,586,1 serving,serving,250.0,Typical mixed dish serving
+58700,587,100g,g,100.0,Standard reference
+58701,587,1 serving,serving,250.0,Typical mixed dish serving
+58800,588,100g,g,100.0,Standard reference
+58801,588,1 serving,serving,250.0,Typical mixed dish serving
+58900,589,100g,g,100.0,Standard reference
+58901,589,1 serving,serving,250.0,Typical mixed dish serving
+59000,590,100g,g,100.0,Standard reference
+59001,590,1 serving,serving,250.0,Typical mixed dish serving
+59100,591,100g,g,100.0,Standard reference
+59101,591,1 serving,serving,250.0,Typical mixed dish serving
+59200,592,100g,g,100.0,Standard reference
+59201,592,1 serving,serving,250.0,Typical mixed dish serving
+59300,593,100g,g,100.0,Standard reference
+59301,593,1 serving,serving,250.0,Typical mixed dish serving
+59400,594,100g,g,100.0,Standard reference
+59401,594,1 serving,serving,250.0,Typical mixed dish serving
+59500,595,100g,g,100.0,Standard reference
+59501,595,1 serving,serving,250.0,Typical mixed dish serving
+59600,596,100g,g,100.0,Standard reference
+59601,596,1 serving,serving,250.0,Typical mixed dish serving
+59700,597,100g,g,100.0,Standard reference
+59701,597,1 serving,serving,250.0,Typical mixed dish serving
+59800,598,100g,g,100.0,Standard reference
+59801,598,1 serving,serving,250.0,Typical mixed dish serving
+59900,599,100g,g,100.0,Standard reference
+59901,599,1 serving,serving,250.0,Typical mixed dish serving
+60000,600,100g,g,100.0,Standard reference
+60001,600,1 serving,serving,250.0,Typical mixed dish serving
+60100,601,100g,g,100.0,Standard reference
+60101,601,1 serving,serving,250.0,Typical mixed dish serving
+60200,602,100g,g,100.0,Standard reference
+60201,602,1 serving,serving,250.0,Typical mixed dish serving
+60300,603,100g,g,100.0,Standard reference
+60301,603,1 serving,serving,250.0,Typical mixed dish serving
+60400,604,100g,g,100.0,Standard reference
+60401,604,1 serving,serving,250.0,Typical mixed dish serving
+60500,605,100g,g,100.0,Standard reference
+60501,605,1 serving,serving,250.0,Typical mixed dish serving
+60600,606,100g,g,100.0,Standard reference
+60601,606,1 serving,serving,250.0,Typical mixed dish serving
+60700,607,100g,g,100.0,Standard reference
+60701,607,1 serving,serving,250.0,Typical mixed dish serving
+60800,608,100g,g,100.0,Standard reference
+60801,608,1 serving,serving,250.0,Typical mixed dish serving
+60900,609,100g,g,100.0,Standard reference
+60901,609,1 serving,serving,250.0,Typical mixed dish serving
+61000,610,100g,g,100.0,Standard reference
+61001,610,1 serving,serving,250.0,Typical mixed dish serving
+61100,611,100g,g,100.0,Standard reference
+61101,611,1 serving,serving,250.0,Typical mixed dish serving
+61200,612,100g,g,100.0,Standard reference
+61201,612,1 serving,serving,250.0,Typical mixed dish serving
+61300,613,100g,g,100.0,Standard reference
+61301,613,1 serving,serving,250.0,Typical mixed dish serving
+61400,614,100g,g,100.0,Standard reference
+61401,614,1 serving,serving,250.0,Typical mixed dish serving
+61500,615,100g,g,100.0,Standard reference
+61501,615,1 serving,serving,250.0,Typical mixed dish serving
+61600,616,100g,g,100.0,Standard reference
+61601,616,1 serving,serving,250.0,Typical mixed dish serving
+61700,617,100g,g,100.0,Standard reference
+61701,617,1 serving,serving,250.0,Typical mixed dish serving
+61800,618,100g,g,100.0,Standard reference
+61801,618,1 serving,serving,250.0,Typical mixed dish serving
+61900,619,100g,g,100.0,Standard reference
+61901,619,1 serving,serving,250.0,Typical mixed dish serving
+62000,620,100g,g,100.0,Standard reference
+62001,620,1 serving,serving,250.0,Typical mixed dish serving
+62100,621,100g,g,100.0,Standard reference
+62101,621,1 serving,serving,250.0,Typical mixed dish serving
+62200,622,100g,g,100.0,Standard reference
+62201,622,1 serving,serving,250.0,Typical mixed dish serving
+62300,623,100g,g,100.0,Standard reference
+62301,623,1 serving,serving,250.0,Typical mixed dish serving
+62400,624,100g,g,100.0,Standard reference
+62401,624,1 serving,serving,250.0,Typical mixed dish serving
+62500,625,100g,g,100.0,Standard reference
+62501,625,1 serving,serving,250.0,Typical mixed dish serving
+62600,626,100g,g,100.0,Standard reference
+62601,626,1 serving,serving,250.0,Typical mixed dish serving
+62700,627,100g,g,100.0,Standard reference
+62701,627,1 serving,serving,250.0,Typical mixed dish serving
+62800,628,100g,g,100.0,Standard reference
+62801,628,1 serving,serving,250.0,Typical mixed dish serving
+62900,629,100g,g,100.0,Standard reference
+62901,629,1 serving,serving,250.0,Typical mixed dish serving
+63000,630,100g,g,100.0,Standard reference
+63001,630,1 serving,serving,250.0,Typical mixed dish serving
+63100,631,100g,g,100.0,Standard reference
+63101,631,1 serving,serving,250.0,Typical mixed dish serving
+63200,632,100g,g,100.0,Standard reference
+63201,632,1 serving,serving,250.0,Typical mixed dish serving
+63300,633,100g,g,100.0,Standard reference
+63301,633,1 serving,serving,150.0,
+63400,634,100g,g,100.0,Standard reference
+63401,634,1 cup,cup,244.0,8 fl oz
+63402,634,1 fl oz,fl oz,30.5,
+63500,635,100g,g,100.0,Standard reference
+63501,635,1 cup,cup,244.0,8 fl oz
+63502,635,1 fl oz,fl oz,30.5,
+63600,636,100g,g,100.0,Standard reference
+63601,636,1 serving,serving,150.0,
+63700,637,100g,g,100.0,Standard reference
+63701,637,1 serving,serving,150.0,
+63800,638,100g,g,100.0,Standard reference
+63801,638,1 serving,serving,150.0,
+63900,639,100g,g,100.0,Standard reference
+63901,639,1 serving,serving,150.0,
+64000,640,100g,g,100.0,Standard reference
+64001,640,1 cup,cup,244.0,8 fl oz
+64002,640,1 fl oz,fl oz,30.5,
+64100,641,100g,g,100.0,Standard reference
+64101,641,1 cup,cup,244.0,8 fl oz
+64102,641,1 fl oz,fl oz,30.5,
+64200,642,100g,g,100.0,Standard reference
+64201,642,1 cup,cup,244.0,8 fl oz
+64202,642,1 fl oz,fl oz,30.5,
+64300,643,100g,g,100.0,Standard reference
+64301,643,1 cup,cup,244.0,8 fl oz
+64302,643,1 fl oz,fl oz,30.5,
+64400,644,100g,g,100.0,Standard reference
+64401,644,1 serving,serving,150.0,
+64500,645,100g,g,100.0,Standard reference
+64501,645,1 serving,serving,150.0,
+64600,646,100g,g,100.0,Standard reference
+64601,646,1 cup,cup,244.0,8 fl oz
+64602,646,1 fl oz,fl oz,30.5,
+64700,647,100g,g,100.0,Standard reference
+64701,647,1 serving,serving,150.0,
+64800,648,100g,g,100.0,Standard reference
+64801,648,1 serving,serving,150.0,
+64900,649,100g,g,100.0,Standard reference
+64901,649,1 serving,serving,150.0,
+65000,650,100g,g,100.0,Standard reference
+65001,650,1 serving,serving,150.0,
+65100,651,100g,g,100.0,Standard reference
+65101,651,1 serving,serving,150.0,
+65200,652,100g,g,100.0,Standard reference
+65201,652,1 serving,serving,150.0,
+65300,653,100g,g,100.0,Standard reference
+65301,653,1 serving,serving,150.0,
+65400,654,100g,g,100.0,Standard reference
+65401,654,1 serving,serving,150.0,
+65500,655,100g,g,100.0,Standard reference
+65501,655,1 serving,serving,150.0,
+65600,656,100g,g,100.0,Standard reference
+65601,656,1 serving,serving,150.0,
+65700,657,100g,g,100.0,Standard reference
+65701,657,1 serving,serving,150.0,
+65800,658,100g,g,100.0,Standard reference
+65801,658,1 serving,serving,150.0,
+65900,659,100g,g,100.0,Standard reference
+65901,659,1 serving,serving,150.0,
+66000,660,100g,g,100.0,Standard reference
+66001,660,1 serving,serving,150.0,
+66100,661,100g,g,100.0,Standard reference
+66101,661,1 serving,serving,150.0,
+66200,662,100g,g,100.0,Standard reference
+66201,662,1 serving,serving,150.0,
+66300,663,100g,g,100.0,Standard reference
+66301,663,1 serving,serving,150.0,
+66400,664,100g,g,100.0,Standard reference
+66401,664,1 serving,serving,150.0,
+66500,665,100g,g,100.0,Standard reference
+66501,665,1 serving,serving,150.0,
+66600,666,100g,g,100.0,Standard reference
+66601,666,1 serving,serving,150.0,
+66700,667,100g,g,100.0,Standard reference
+66701,667,1 serving,serving,150.0,
+66800,668,100g,g,100.0,Standard reference
+66801,668,1 serving,serving,150.0,
+66900,669,100g,g,100.0,Standard reference
+66901,669,1 serving,serving,150.0,
+67000,670,100g,g,100.0,Standard reference
+67001,670,1 serving,serving,150.0,
+67100,671,100g,g,100.0,Standard reference
+67101,671,1 serving,serving,150.0,
+67200,672,100g,g,100.0,Standard reference
+67201,672,1 serving,serving,150.0,
+67300,673,100g,g,100.0,Standard reference
+67301,673,1 serving,serving,150.0,
+67400,674,100g,g,100.0,Standard reference
+67401,674,1 serving,serving,150.0,
+67500,675,100g,g,100.0,Standard reference
+67501,675,1 serving,serving,150.0,
+67600,676,100g,g,100.0,Standard reference
+67601,676,1 serving,serving,150.0,
+67700,677,100g,g,100.0,Standard reference
+67701,677,1 serving,serving,150.0,
+67800,678,100g,g,100.0,Standard reference
+67801,678,1 serving,serving,150.0,
+67900,679,100g,g,100.0,Standard reference
+67901,679,1 serving,serving,150.0,
+68000,680,100g,g,100.0,Standard reference
+68001,680,1 serving,serving,150.0,
+68100,681,100g,g,100.0,Standard reference
+68101,681,1 serving,serving,150.0,
+68200,682,100g,g,100.0,Standard reference
+68201,682,1 serving,serving,150.0,
+68300,683,100g,g,100.0,Standard reference
+68301,683,1 serving,serving,150.0,
+68400,684,100g,g,100.0,Standard reference
+68401,684,1 serving,serving,150.0,
+68500,685,100g,g,100.0,Standard reference
+68501,685,1 serving,serving,150.0,
+68600,686,100g,g,100.0,Standard reference
+68601,686,1 serving,serving,150.0,
+68700,687,100g,g,100.0,Standard reference
+68701,687,1 serving,serving,150.0,
+68800,688,100g,g,100.0,Standard reference
+68801,688,1 serving,serving,150.0,
+68900,689,100g,g,100.0,Standard reference
+68901,689,1 serving,serving,150.0,
+69000,690,100g,g,100.0,Standard reference
+69001,690,1 serving,serving,150.0,
+69100,691,100g,g,100.0,Standard reference
+69101,691,1 serving,serving,150.0,
+69200,692,100g,g,100.0,Standard reference
+69201,692,1 serving,serving,150.0,
+69300,693,100g,g,100.0,Standard reference
+69301,693,1 serving,serving,150.0,
+69400,694,100g,g,100.0,Standard reference
+69401,694,1 serving,serving,150.0,
+69500,695,100g,g,100.0,Standard reference
+69501,695,1 serving,serving,150.0,
+69600,696,100g,g,100.0,Standard reference
+69601,696,1 serving,serving,150.0,
+69700,697,100g,g,100.0,Standard reference
+69701,697,1 serving,serving,150.0,
+69800,698,100g,g,100.0,Standard reference
+69801,698,1 serving,serving,150.0,
+69900,699,100g,g,100.0,Standard reference
+69901,699,1 serving,serving,150.0,
+70000,700,100g,g,100.0,Standard reference
+70001,700,1 serving,serving,150.0,
+70100,701,100g,g,100.0,Standard reference
+70101,701,1 serving,serving,150.0,
+70200,702,100g,g,100.0,Standard reference
+70201,702,1 serving,serving,150.0,
+70300,703,100g,g,100.0,Standard reference
+70301,703,1 serving,serving,150.0,
+70400,704,100g,g,100.0,Standard reference
+70401,704,1 serving,serving,150.0,
+70500,705,100g,g,100.0,Standard reference
+70501,705,1 serving,serving,150.0,
+70600,706,100g,g,100.0,Standard reference
+70601,706,1 serving,serving,150.0,
+70700,707,100g,g,100.0,Standard reference
+70701,707,1 serving,serving,150.0,
+70800,708,100g,g,100.0,Standard reference
+70801,708,1 serving,serving,150.0,
+70900,709,100g,g,100.0,Standard reference
+70901,709,1 serving,serving,150.0,
+71000,710,100g,g,100.0,Standard reference
+71001,710,1 serving,serving,150.0,
+71100,711,100g,g,100.0,Standard reference
+71101,711,1 serving,serving,150.0,
+71200,712,100g,g,100.0,Standard reference
+71201,712,1 serving,serving,150.0,
+71300,713,100g,g,100.0,Standard reference
+71301,713,1 serving,serving,150.0,
+71400,714,100g,g,100.0,Standard reference
+71401,714,1 serving,serving,150.0,
+71500,715,100g,g,100.0,Standard reference
+71501,715,1 serving,serving,150.0,
+71600,716,100g,g,100.0,Standard reference
+71601,716,1 serving,serving,150.0,
+71700,717,100g,g,100.0,Standard reference
+71701,717,1 serving,serving,150.0,
+71800,718,100g,g,100.0,Standard reference
+71801,718,1 serving,serving,150.0,
+71900,719,100g,g,100.0,Standard reference
+71901,719,1 serving,serving,150.0,
+72000,720,100g,g,100.0,Standard reference
+72001,720,1 serving,serving,150.0,
+72100,721,100g,g,100.0,Standard reference
+72101,721,1 serving,serving,150.0,
+72200,722,100g,g,100.0,Standard reference
+72201,722,1 serving,serving,150.0,
+72300,723,100g,g,100.0,Standard reference
+72301,723,1 serving,serving,150.0,
+72400,724,100g,g,100.0,Standard reference
+72401,724,1 oz,oz,28.35,Standard serving
+72402,724,1 slice,slice,21.0,Pre-sliced
+72500,725,100g,g,100.0,Standard reference
+72501,725,1 serving,serving,150.0,
+72600,726,100g,g,100.0,Standard reference
+72601,726,1 oz,oz,28.35,Standard serving
+72602,726,1 slice,slice,21.0,Pre-sliced
+72700,727,100g,g,100.0,Standard reference
+72701,727,1 serving,serving,150.0,
+72800,728,100g,g,100.0,Standard reference
+72801,728,1 serving,serving,150.0,
+72900,729,100g,g,100.0,Standard reference
+72901,729,1 serving,serving,150.0,
+73000,730,100g,g,100.0,Standard reference
+73001,730,1 serving,serving,150.0,
+73100,731,100g,g,100.0,Standard reference
+73101,731,1 serving,serving,150.0,
+73200,732,100g,g,100.0,Standard reference
+73201,732,1 serving,serving,150.0,
+73300,733,100g,g,100.0,Standard reference
+73301,733,1 serving,serving,150.0,
+73400,734,100g,g,100.0,Standard reference
+73401,734,1 serving,serving,150.0,
+73500,735,100g,g,100.0,Standard reference
+73501,735,1 serving,serving,150.0,
+73600,736,100g,g,100.0,Standard reference
+73601,736,1 serving,serving,150.0,
+73700,737,100g,g,100.0,Standard reference
+73701,737,1 serving,serving,150.0,
+73800,738,100g,g,100.0,Standard reference
+73801,738,1 serving,serving,150.0,
+73900,739,100g,g,100.0,Standard reference
+73901,739,1 serving,serving,150.0,
+74000,740,100g,g,100.0,Standard reference
+74001,740,1 serving,serving,150.0,
+74100,741,100g,g,100.0,Standard reference
+74101,741,1 serving,serving,150.0,
+74200,742,100g,g,100.0,Standard reference
+74201,742,1 serving,serving,150.0,
+74300,743,100g,g,100.0,Standard reference
+74301,743,1 serving,serving,150.0,
+74400,744,100g,g,100.0,Standard reference
+74401,744,1 serving,serving,150.0,
+74500,745,100g,g,100.0,Standard reference
+74501,745,1 serving,serving,150.0,
+74600,746,100g,g,100.0,Standard reference
+74601,746,1 serving,serving,150.0,
+74700,747,100g,g,100.0,Standard reference
+74701,747,1 serving,serving,150.0,
+74800,748,100g,g,100.0,Standard reference
+74801,748,1 serving,serving,150.0,
+74900,749,100g,g,100.0,Standard reference
+74901,749,1 serving,serving,150.0,
+75000,750,100g,g,100.0,Standard reference
+75001,750,1 serving,serving,150.0,
+75100,751,100g,g,100.0,Standard reference
+75101,751,1 serving,serving,150.0,
+75200,752,100g,g,100.0,Standard reference
+75201,752,1 serving,serving,150.0,
+75300,753,100g,g,100.0,Standard reference
+75301,753,1 serving,serving,150.0,
+75400,754,100g,g,100.0,Standard reference
+75401,754,1 serving,serving,150.0,
+75500,755,100g,g,100.0,Standard reference
+75501,755,1 serving,serving,150.0,
+75600,756,100g,g,100.0,Standard reference
+75601,756,1 serving,serving,150.0,
+75700,757,100g,g,100.0,Standard reference
+75701,757,1 serving,serving,150.0,
+75800,758,100g,g,100.0,Standard reference
+75801,758,1 serving,serving,150.0,
+75900,759,100g,g,100.0,Standard reference
+75901,759,1 tbsp,tbsp,14.2,
+75902,759,1 stick,piece,113.0,US standard stick
+76000,760,100g,g,100.0,Standard reference
+76001,760,1 serving,serving,150.0,
+76100,761,100g,g,100.0,Standard reference
+76101,761,1 serving,serving,150.0,
+76200,762,100g,g,100.0,Standard reference
+76201,762,1 cup,cup,244.0,8 fl oz
+76202,762,1 fl oz,fl oz,30.5,
+76300,763,100g,g,100.0,Standard reference
+76301,763,1 serving,serving,150.0,
+76400,764,100g,g,100.0,Standard reference
+76401,764,1 serving,serving,150.0,
+76500,765,100g,g,100.0,Standard reference
+76501,765,1 serving,serving,150.0,
+76600,766,100g,g,100.0,Standard reference
+76601,766,1 serving,serving,150.0,
+76700,767,100g,g,100.0,Standard reference
+76701,767,1 cup,cup,244.0,8 fl oz
+76702,767,1 fl oz,fl oz,30.5,
+76800,768,100g,g,100.0,Standard reference
+76801,768,1 serving,serving,150.0,
+76900,769,100g,g,100.0,Standard reference
+76901,769,1 cup,cup,244.0,8 fl oz
+76902,769,1 fl oz,fl oz,30.5,
+77000,770,100g,g,100.0,Standard reference
+77001,770,1 serving,serving,150.0,
+77100,771,100g,g,100.0,Standard reference
+77101,771,1 serving,serving,150.0,
+77200,772,100g,g,100.0,Standard reference
+77201,772,1 tbsp,tbsp,14.2,
+77202,772,1 stick,piece,113.0,US standard stick
+77300,773,100g,g,100.0,Standard reference
+77301,773,1 serving,serving,150.0,
+77400,774,100g,g,100.0,Standard reference
+77401,774,1 serving,serving,150.0,
+77500,775,100g,g,100.0,Standard reference
+77501,775,1 serving,serving,150.0,
+77600,776,100g,g,100.0,Standard reference
+77601,776,1 serving,serving,150.0,
+77700,777,100g,g,100.0,Standard reference
+77701,777,1 serving,serving,150.0,
+77800,778,100g,g,100.0,Standard reference
+77801,778,1 serving,serving,150.0,
+77900,779,100g,g,100.0,Standard reference
+77901,779,1 serving,serving,150.0,
+78000,780,100g,g,100.0,Standard reference
+78001,780,1 serving,serving,150.0,
+78100,781,100g,g,100.0,Standard reference
+78101,781,1 serving,serving,150.0,
+78200,782,100g,g,100.0,Standard reference
+78201,782,1 serving,serving,150.0,
+78300,783,100g,g,100.0,Standard reference
+78301,783,1 serving,serving,150.0,
+78400,784,100g,g,100.0,Standard reference
+78401,784,1 serving,serving,150.0,
+78500,785,100g,g,100.0,Standard reference
+78501,785,1 tbsp,tbsp,14.2,
+78502,785,1 stick,piece,113.0,US standard stick
+78600,786,100g,g,100.0,Standard reference
+78601,786,1 serving,serving,150.0,
+78700,787,100g,g,100.0,Standard reference
+78701,787,1 serving,serving,150.0,
+78800,788,100g,g,100.0,Standard reference
+78801,788,1 cup,cup,245.0,8 oz container
+78802,788,6 oz container,container,170.0,Single-serve
+78900,789,100g,g,100.0,Standard reference
+78901,789,1 cup,cup,245.0,8 oz container
+78902,789,6 oz container,container,170.0,Single-serve
+79000,790,100g,g,100.0,Standard reference
+79001,790,1 serving,serving,150.0,
+79100,791,100g,g,100.0,Standard reference
+79101,791,1 serving,serving,150.0,
+79200,792,100g,g,100.0,Standard reference
+79201,792,1 serving,serving,150.0,
+79300,793,100g,g,100.0,Standard reference
+79301,793,1 serving,serving,250.0,Typical mixed dish serving
+79400,794,100g,g,100.0,Standard reference
+79401,794,1 serving,serving,250.0,Typical mixed dish serving
+79500,795,100g,g,100.0,Standard reference
+79501,795,1 cup,cup,244.0,8 fl oz
+79502,795,1 fl oz,fl oz,30.5,
+79600,796,100g,g,100.0,Standard reference
+79601,796,1 serving,serving,250.0,Typical mixed dish serving
+79700,797,100g,g,100.0,Standard reference
+79701,797,1 serving,serving,250.0,Typical mixed dish serving
+79800,798,100g,g,100.0,Standard reference
+79801,798,1 serving,serving,250.0,Typical mixed dish serving
+79900,799,100g,g,100.0,Standard reference
+79901,799,1 oz,oz,28.35,Standard serving
+79902,799,1 slice,slice,21.0,Pre-sliced
+80000,800,100g,g,100.0,Standard reference
+80001,800,1 serving,serving,250.0,Typical mixed dish serving
+80100,801,100g,g,100.0,Standard reference
+80101,801,1 serving,serving,250.0,Typical mixed dish serving
+80200,802,100g,g,100.0,Standard reference
+80201,802,1 serving,serving,250.0,Typical mixed dish serving
+80300,803,100g,g,100.0,Standard reference
+80301,803,1 serving,serving,250.0,Typical mixed dish serving
+80400,804,100g,g,100.0,Standard reference
+80401,804,1 serving,serving,250.0,Typical mixed dish serving
+80500,805,100g,g,100.0,Standard reference
+80501,805,1 serving,serving,250.0,Typical mixed dish serving
+80600,806,100g,g,100.0,Standard reference
+80601,806,1 serving,serving,250.0,Typical mixed dish serving
+80700,807,100g,g,100.0,Standard reference
+80701,807,1 serving,serving,250.0,Typical mixed dish serving
+80800,808,100g,g,100.0,Standard reference
+80801,808,1 serving,serving,250.0,Typical mixed dish serving
+80900,809,100g,g,100.0,Standard reference
+80901,809,1 oz,oz,28.35,Standard serving
+80902,809,1 slice,slice,21.0,Pre-sliced
+81000,810,100g,g,100.0,Standard reference
+81001,810,1 serving,serving,250.0,Typical mixed dish serving
+81100,811,100g,g,100.0,Standard reference
+81101,811,1 oz,oz,28.35,Standard serving
+81102,811,1 slice,slice,21.0,Pre-sliced
+81200,812,100g,g,100.0,Standard reference
+81201,812,1 oz,oz,28.35,Standard serving
+81202,812,1 slice,slice,21.0,Pre-sliced
+81300,813,100g,g,100.0,Standard reference
+81301,813,1 slice,slice,8.0,Pan-fried slice
+81302,813,3 slices,slices,24.0,Typical serving
+81400,814,100g,g,100.0,Standard reference
+81401,814,1 serving,serving,250.0,Typical mixed dish serving
+81500,815,100g,g,100.0,Standard reference
+81501,815,1 serving,serving,250.0,Typical mixed dish serving
+81600,816,100g,g,100.0,Standard reference
+81601,816,1 serving,serving,250.0,Typical mixed dish serving
+81700,817,100g,g,100.0,Standard reference
+81701,817,1 serving,serving,250.0,Typical mixed dish serving
+81800,818,100g,g,100.0,Standard reference
+81801,818,4 oz,oz,113.4,Standard serving
+81802,818,1 breast half,piece,174.0,Medium boneless breast
+81900,819,100g,g,100.0,Standard reference
+81901,819,1 serving,serving,250.0,Typical mixed dish serving
+82000,820,100g,g,100.0,Standard reference
+82001,820,1 serving,serving,250.0,Typical mixed dish serving
+82100,821,100g,g,100.0,Standard reference
+82101,821,1 serving,serving,250.0,Typical mixed dish serving
+82200,822,100g,g,100.0,Standard reference
+82201,822,1 serving,serving,250.0,Typical mixed dish serving
+82300,823,100g,g,100.0,Standard reference
+82301,823,1 serving,serving,250.0,Typical mixed dish serving
+82400,824,100g,g,100.0,Standard reference
+82401,824,1 serving,serving,250.0,Typical mixed dish serving
+82500,825,100g,g,100.0,Standard reference
+82501,825,1 serving,serving,250.0,Typical mixed dish serving
+82600,826,100g,g,100.0,Standard reference
+82601,826,1 serving,serving,250.0,Typical mixed dish serving
+82700,827,100g,g,100.0,Standard reference
+82701,827,1 serving,serving,250.0,Typical mixed dish serving
+82800,828,100g,g,100.0,Standard reference
+82801,828,1 serving,serving,250.0,Typical mixed dish serving
+82900,829,100g,g,100.0,Standard reference
+82901,829,1 serving,serving,250.0,Typical mixed dish serving
+83000,830,100g,g,100.0,Standard reference
+83001,830,1 serving,serving,250.0,Typical mixed dish serving
+83100,831,100g,g,100.0,Standard reference
+83101,831,1 oz,oz,28.35,Standard serving
+83102,831,1 slice,slice,21.0,Pre-sliced
+83200,832,100g,g,100.0,Standard reference
+83201,832,1 serving,serving,150.0,
+83300,833,100g,g,100.0,Standard reference
+83301,833,1 serving,serving,150.0,
+83400,834,100g,g,100.0,Standard reference
+83401,834,1 serving,serving,150.0,
+83500,835,100g,g,100.0,Standard reference
+83501,835,1 serving,serving,150.0,
+83600,836,100g,g,100.0,Standard reference
+83601,836,1 serving,serving,150.0,
+83700,837,100g,g,100.0,Standard reference
+83701,837,1 serving,serving,150.0,
+83800,838,100g,g,100.0,Standard reference
+83801,838,1 serving,serving,150.0,
+83900,839,100g,g,100.0,Standard reference
+83901,839,1 serving,serving,150.0,
+84000,840,100g,g,100.0,Standard reference
+84001,840,1 serving,serving,150.0,
+84100,841,100g,g,100.0,Standard reference
+84101,841,1 serving,serving,150.0,
+84200,842,100g,g,100.0,Standard reference
+84201,842,1 serving,serving,150.0,
+84300,843,100g,g,100.0,Standard reference
+84301,843,1 serving,serving,150.0,
+84400,844,100g,g,100.0,Standard reference
+84401,844,3 oz,oz,85.05,Standard serving
+84402,844,6 oz fillet,piece,170.1,Typical dinner portion
+84500,845,100g,g,100.0,Standard reference
+84501,845,3 oz,oz,85.05,Standard serving
+84502,845,6 oz fillet,piece,170.1,Typical dinner portion
+84600,846,100g,g,100.0,Standard reference
+84601,846,1 serving,serving,150.0,
+84700,847,100g,g,100.0,Standard reference
+84701,847,3 oz,oz,85.05,Standard serving
+84702,847,6 oz fillet,piece,170.1,Typical dinner portion
+84800,848,100g,g,100.0,Standard reference
+84801,848,1 serving,serving,150.0,
+84900,849,100g,g,100.0,Standard reference
+84901,849,1 serving,serving,150.0,
+85000,850,100g,g,100.0,Standard reference
+85001,850,1 serving,serving,150.0,
+85100,851,100g,g,100.0,Standard reference
+85101,851,1 serving,serving,150.0,
+85200,852,100g,g,100.0,Standard reference
+85201,852,1 serving,serving,150.0,
+85300,853,100g,g,100.0,Standard reference
+85301,853,1 serving,serving,150.0,
+85400,854,100g,g,100.0,Standard reference
+85401,854,1 serving,serving,150.0,
+85500,855,100g,g,100.0,Standard reference
+85501,855,1 serving,serving,150.0,
+85600,856,100g,g,100.0,Standard reference
+85601,856,1 oz,oz,28.35,Standard serving
+85602,856,1 slice,slice,21.0,Pre-sliced
+85700,857,100g,g,100.0,Standard reference
+85701,857,1 serving,serving,150.0,
+85800,858,100g,g,100.0,Standard reference
+85801,858,1 serving,serving,150.0,
+85900,859,100g,g,100.0,Standard reference
+85901,859,1 serving,serving,150.0,
+86000,860,100g,g,100.0,Standard reference
+86001,860,1 serving,serving,150.0,
+86100,861,100g,g,100.0,Standard reference
+86101,861,1 serving,serving,150.0,
+86200,862,100g,g,100.0,Standard reference
+86201,862,1 tbsp,tbsp,14.2,
+86202,862,1 stick,piece,113.0,US standard stick
+86300,863,100g,g,100.0,Standard reference
+86301,863,1 serving,serving,150.0,
+86400,864,100g,g,100.0,Standard reference
+86401,864,1 serving,serving,150.0,
+86500,865,100g,g,100.0,Standard reference
+86501,865,1 serving,serving,150.0,
+86600,866,100g,g,100.0,Standard reference
+86601,866,1 serving,serving,150.0,
+86700,867,100g,g,100.0,Standard reference
+86701,867,1 serving,serving,150.0,
+86800,868,100g,g,100.0,Standard reference
+86801,868,1 serving,serving,150.0,
+86900,869,100g,g,100.0,Standard reference
+86901,869,1 serving,serving,150.0,
+87000,870,100g,g,100.0,Standard reference
+87001,870,1 serving,serving,150.0,
+87100,871,100g,g,100.0,Standard reference
+87101,871,1 serving,serving,150.0,

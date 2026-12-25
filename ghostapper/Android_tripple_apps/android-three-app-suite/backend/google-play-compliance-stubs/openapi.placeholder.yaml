@@ -1,0 +1,88 @@
+openapi: 3.0.3
+info:
+  title: Android Three App Suite Google Play Compliance Placeholder API
+  version: 0.1.0-placeholder
+  description: >
+    PLACEHOLDER_ONLY API contract. Do not claim production compliance until every
+    endpoint performs real auth, persistence, moderation, deletion, and billing verification.
+servers:
+  - url: https://example.com
+    description: PLACEHOLDER_ONLY. Replace with production API origin.
+paths:
+  /api/account/delete:
+    post:
+      summary: Request authenticated account deletion
+      description: PLACEHOLDER_ONLY. Must delete or queue deletion for account and associated data.
+      operationId: requestAccountDeletion
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [reason, confirm]
+              properties:
+                reason:
+                  type: string
+                confirm:
+                  type: boolean
+      responses:
+        "202":
+          description: Deletion accepted/queued
+        "401":
+          description: Missing or invalid auth
+  /api/report-content:
+    post:
+      summary: Report user-generated content
+      description: PLACEHOLDER_ONLY. Must create a moderation queue item and return a tracking id.
+      operationId: reportContent
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [contentId, contentType, reason]
+              properties:
+                contentId: { type: string }
+                contentType: { type: string }
+                reason: { type: string }
+                details: { type: string }
+      responses:
+        "201": { description: Report stored }
+        "401": { description: Missing or invalid auth }
+  /api/block-user:
+    post:
+      summary: Block another user
+      description: PLACEHOLDER_ONLY. Must persist block and enforce it in all UGC queries.
+      operationId: blockUser
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [blockedUserId]
+              properties:
+                blockedUserId: { type: string }
+                reason: { type: string }
+      responses:
+        "201": { description: Block stored }
+        "401": { description: Missing or invalid auth }
+  /webhooks/google-play-billing:
+    post:
+      summary: Google Play Billing RTDN Pub/Sub push webhook
+      description: >
+        PLACEHOLDER_ONLY. Production must verify Pub/Sub message authenticity, decode RTDN payloads,
+        fetch purchase/subscription state from Google Play Developer API, and update entitlement rows.
+      operationId: googlePlayBillingRtdnWebhook
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+      responses:
+        "204": { description: Notification accepted }
+        "400": { description: Invalid notification }

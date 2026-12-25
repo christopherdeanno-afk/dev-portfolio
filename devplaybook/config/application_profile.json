@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "profile_id": "scaffold",
+  "application_name": "DevPlaybook",
+  "configured": false,
+  "entry_component": null,
+  "entry_point": null,
+  "argument_mode": "none",
+  "smoke_test_entry_point": null,
+  "active_gui": "gui_primary",
+  "disabled_guis": [],
+  "strained_modules": [
+    "legacy_database"
+  ],
+  "active_expansions": [
+    "expansion_b_database"
+  ],
+  "active_database_provider": "expansion_b_database"
+}

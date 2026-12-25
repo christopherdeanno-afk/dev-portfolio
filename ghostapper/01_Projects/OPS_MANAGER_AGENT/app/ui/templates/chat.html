@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Operations Control</h1>
+<p>Ask in plain language. Use Life Ops Intake whenever you need to record or update account details fast.</p>
+
+<div class="cards">
+  <a class="card" href="/app/lost-mode">Lost Mode</a>
+  <a class="card" href="/app/life-ops">Life Ops Intake</a>
+  <a class="card" href="/app/state?file=CURRENT_STATE.md">Where is my app?</a>
+  <a class="card" href="/app/state?file=LAST_ACTION_LOG.md">What changed last?</a>
+  <a class="card" href="/app/state?file=NEXT_ACTION.md">Next safe step</a>
+  <a class="card" href="/app/capabilities">What can you actually do?</a>
+</div>
+
+<form method="post">
+  <label>Question</label>
+  <textarea name="question" rows="5" placeholder="Ask: where is my app, what is broken, where is Lemon Squeezy, can you SSH yet...">{{question}}</textarea>
+  <button>Ask</button>
+</form>
+
+{% if answer %}
+<section class="answer">
+  <h2>Answer</h2>
+  <p><b>Answer:</b></p>
+  <pre>{{answer.answer}}</pre>
+  <p><b>Confidence:</b> {{answer.confidence}}</p>
+  <p><b>Source:</b> {{answer.source}}</p>
+  <p><b>Last verified:</b> {{answer.last_verified}}</p>
+  <p><b>What this means:</b> {{answer.what_this_means}}</p>
+  <p><b>Warnings:</b> {{answer.warnings}}</p>
+  <p><b>Next safe step:</b> {{answer.next_safe_step}}</p>
+</section>
+{% endif %}
+{% endblock %}

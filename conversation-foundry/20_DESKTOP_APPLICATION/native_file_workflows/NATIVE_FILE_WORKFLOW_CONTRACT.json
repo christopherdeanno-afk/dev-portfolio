@@ -1,0 +1,17 @@
+{
+  "contract_version": 1,
+  "inputs": {
+    "native_open_dialog": "universal intake",
+    "native_multi_open_dialog": "universal intake",
+    "drag_drop": "universal intake",
+    "open_with": "universal intake",
+    "vault_inbox": "universal intake",
+    "native_folder_dialog": "library/vault/storage destination selection"
+  },
+  "outputs": {
+    "native_save_dialog": "export/backup/canonical archive destination",
+    "reveal_in_file_manager": "Tauri opener plugin",
+    "open_with_system_default": "Tauri opener plugin"
+  },
+  "invariant": "All path acquisition routes converge on existing product engines; no second file-ingestion implementation is allowed."
+}

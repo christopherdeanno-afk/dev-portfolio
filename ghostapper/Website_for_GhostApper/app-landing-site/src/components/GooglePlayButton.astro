@@ -1,0 +1,7 @@
+---
+const { url = 'NOT_CONFIGURED' } = Astro.props;
+const disabled = !url || url === 'NOT_CONFIGURED';
+---
+<a class={`button google-play ${disabled ? 'disabled' : ''}`} href={disabled ? '#google-play-not-configured' : url} aria-disabled={disabled}>
+  {disabled ? 'Google Play Link Not Configured Yet' : 'Get it on Google Play'}
+</a>

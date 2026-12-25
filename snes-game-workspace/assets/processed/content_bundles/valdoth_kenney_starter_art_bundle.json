@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.valdoth.kenney_starter_art.v1",
+  "format": "bmp_sdl_native",
+  "player_package_policy": {
+    "include": [
+      "assets/processed/content_bundles/valdoth_kenney_starter_art_bundle.json",
+      "assets/processed/tilesets/valdoth_kenney_overworld_grass_v1.bmp",
+      "assets/processed/tilesets/valdoth_kenney_dungeon_floor_v1.bmp",
+      "assets/processed/tilesets/valdoth_kenney_dungeon_wall_v1.bmp",
+      "assets/processed/sprite_atlases/valdoth_kenney_player_adventurer_v1.bmp",
+      "assets/processed/sprite_atlases/valdoth_kenney_encounter_marker_v1.bmp"
+    ],
+    "exclude": [
+      "assets/source/**",
+      "assets/reference/**",
+      "assets/source/_vendor_source_archives/**"
+    ],
+    "native_decoder_requirement": "SDL3 core BMP loader only; SDL_image is not required by this art bundle.",
+    "sdl_runtime_requirement": "A future release staging pass must bundle the tested SDL3 runtime and license material beside the executable; players must not install SDL themselves."
+  },
+  "files": [
+    {
+      "asset_id": "asset.valdoth.frame.overworld.grass.kenney_base.v1",
+      "path": "assets/processed/tilesets/valdoth_kenney_overworld_grass_v1.bmp",
+      "sha256": "52a0ce5715c080eefaacacaf65c10dba273232fdc11d37214c7b0c2df79778b8"
+    },
+    {
+      "asset_id": "asset.valdoth.frame.dungeon.floor.kenney_dungeon.v1",
+      "path": "assets/processed/tilesets/valdoth_kenney_dungeon_floor_v1.bmp",
+      "sha256": "1cd0c6b6909e6642b85995a5f6758e968fcc56897d74b09d342d535303341797"
+    },
+    {
+      "asset_id": "asset.valdoth.frame.dungeon.wall.kenney_dungeon.v1",
+      "path": "assets/processed/tilesets/valdoth_kenney_dungeon_wall_v1.bmp",
+      "sha256": "67eb722c303d083cef4828b08a6bcb2242e1625c29def436a2d9246ae8bb1494"
+    },
+    {
+      "asset_id": "asset.valdoth.frame.player.adventurer.kenney_characters.v1",
+      "path": "assets/processed/sprite_atlases/valdoth_kenney_player_adventurer_v1.bmp",
+      "sha256": "64b17e5f48173384114d325b3de16fc34ec0bb1bb3d381d3f6fbda676e0a3cba"
+    },
+    {
+      "asset_id": "asset.valdoth.frame.encounter.marker.kenney_characters.v1",
+      "path": "assets/processed/sprite_atlases/valdoth_kenney_encounter_marker_v1.bmp",
+      "sha256": "5661d0463dfb09b9847391c2758cb245d42351716b383026fd33eb5e46ea6b7f"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+### health
+GET http://localhost:8080/health
+
+### create
+POST http://localhost:8080/api/compliance/reviewer-seed-data/records
+Content-Type: application/json
+
+{
+  "actorId": "user_001",
+  "payload": {
+    "event": "reviewer seed setup event"
+  }
+}
+
+### list
+GET http://localhost:8080/api/compliance/reviewer-seed-data/records

@@ -1,0 +1,5 @@
+{
+  "job": [
+    {"name": "Example disabled job", "description": "The engine stores this definition but does not execute jobs.", "enabled": false, "timeout_seconds": 60}
+  ]
+}

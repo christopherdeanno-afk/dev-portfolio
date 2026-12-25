@@ -1,0 +1,50 @@
+{
+  "status": "active",
+  "risks": [
+    {
+      "id": "R9-01",
+      "risk": "provider attachment/media pointers may not correspond to recoverable bytes in future dumps",
+      "mitigation": "profile richer owner dump privately and implement only observed binary layouts"
+    },
+    {
+      "id": "R9-02",
+      "risk": "human Vault projection could be mistaken for authoritative database state",
+      "mitigation": "keep SQLite authoritative and generated views explicitly regenerable"
+    },
+    {
+      "id": "R9-03",
+      "risk": "remote provider hooks could be mistaken for implemented cloud support",
+      "mitigation": "implemented=false capability registry plus explicit docs/release gates"
+    },
+    {
+      "id": "R9-04",
+      "risk": "canonical ownership v1 does not preserve universal asset bytes",
+      "mitigation": "dedicated future canonical asset ownership round trip"
+    },
+    {
+      "id": "R9-05",
+      "risk": "file extraction may cause resource exhaustion or parser failure",
+      "mitigation": "bounded extraction, preserve independently, fail/defer explicitly"
+    },
+    {
+      "id": "R9-06",
+      "risk": "pypdf/PyInstaller/Tauri dependencies create packaging/license/platform obligations",
+      "mitigation": "separate development functionality from packaged-runtime evidence and release audit"
+    },
+    {
+      "id": "R9-07",
+      "risk": "documentation drift may cause later instances to trust stale pass/scope claims",
+      "mitigation": "DOCUMENTATION_DISCIPLINE, per-folder reminder, documentation_audit, closure checklists"
+    },
+    {
+      "id": "R9-08",
+      "risk": "customer package could include private dumps/Russian Doll/internal evidence",
+      "mitigation": "maintain private/customer boundary and future release exclusion scans"
+    },
+    {
+      "id": "R10-01",
+      "risk": "development-host GUI simulation could be mistaken for native Tauri/platform verification",
+      "mitigation": "separate host adapters, explicit non-claims, and native build/integration evidence gate"
+    }
+  ]
+}

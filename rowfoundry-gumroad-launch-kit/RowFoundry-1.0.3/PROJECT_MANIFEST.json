@@ -1,0 +1,30 @@
+{
+  "manifest_version": 1,
+  "version": "1.0.3",
+  "product": "RowFoundry",
+  "status": "GUMROAD_READY_SINGLE_DEVELOPER_SOURCE_RELEASE_LINUX_VERIFIED",
+  "python_requires": ">=3.11",
+  "distribution": "rowfoundry",
+  "import_package": "rowfoundry",
+  "commands": ["rowfoundry", "rowfoundry-template-builder"],
+  "local_validation": [
+    "Python 3.11 compileall",
+    "109 pytest tests",
+    "Ruff check and format check",
+    "strict mypy",
+    "truth audit",
+    "working-core verification",
+    "isolated wheel installation",
+    "release archive verification"
+  ],
+  "source_of_truth": [
+    "README.md",
+    "CURRENT_STATE.md",
+    "PRODUCT_BOUNDARY.md",
+    "V1_RELEASE_NOTES.md",
+    "RELEASE_CHECKLIST.md",
+    "BUYER_QUICKSTART.md",
+    "GUMROAD_PUBLISH_GUIDE.md"
+  ],
+  "commercial_status": "SINGLE_DEVELOPER_EULA_AND_GUMROAD_BUYER_POLICIES_INCLUDED; WINDOWS_AND_MACOS_NOT_VALIDATED"
+}

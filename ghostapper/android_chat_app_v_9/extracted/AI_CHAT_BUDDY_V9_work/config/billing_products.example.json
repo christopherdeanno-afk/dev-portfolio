@@ -1,0 +1,28 @@
+{
+  "subscriptions": [
+    {
+      "id": "ai_chat_buddy_monthly_ads",
+      "price": "5.99",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "id": "ai_chat_buddy_monthly_no_ads",
+      "price": "12.99",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "id": "ai_chat_buddy_pro_hidden",
+      "status": "DISABLED_FOR_SAFETY"
+    }
+  ],
+  "one_time": [
+    {
+      "id": "tip_jar_5",
+      "price": "5.00"
+    },
+    {
+      "id": "tip_jar_10",
+      "price": "10.00"
+    }
+  ]
+}

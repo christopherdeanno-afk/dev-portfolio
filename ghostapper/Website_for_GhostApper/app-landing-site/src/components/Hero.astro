@@ -1,0 +1,15 @@
+---
+import ButtonBlock from './ButtonBlock.astro';
+const { config } = Astro.props;
+---
+<section class="hero">
+  <p class="eyebrow">{config.hero.eyebrow}</p>
+  <h1>{config.hero.title}</h1>
+  <p class="hero-subtitle">{config.hero.subtitle}</p>
+  <ButtonBlock
+    primaryText={config.hero.primaryButtonText}
+    primaryUrl={config.hero.primaryButtonUrl}
+    secondaryText={config.hero.secondaryButtonText}
+    secondaryUrl={config.hero.secondaryButtonUrl}
+  />
+</section>

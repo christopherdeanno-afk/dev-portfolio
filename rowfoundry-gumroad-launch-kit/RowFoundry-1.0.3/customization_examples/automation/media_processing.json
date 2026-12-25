@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "_status": "RUNNABLE_WITH_GENERIC_CLI_ENGINE_FEATURE_FLAGS_MAY_BE_UNIMPLEMENTED",
+  "application": {
+    "name": "Media Processing",
+    "package": "media_processing",
+    "description": "Placeholder customization pack for Media Processing.",
+    "theme": "clean_light"
+  },
+  "entities": [
+    {
+      "name": "job",
+      "label": "Job",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "search": true
+  }
+}

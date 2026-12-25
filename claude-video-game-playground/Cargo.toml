@@ -1,0 +1,152 @@
+[package]
+name = "procedural-snes-plus-game"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+publish = false
+
+[lib]
+name = "procedural_snes_plus_game"
+path = "src/lib.rs"
+
+[[bin]]
+name = "procedural-snes-plus-game"
+path = "src/main.rs"
+
+[[bin]]
+name = "procedural-snes-plus-headless"
+path = "src/app/headless_main.rs"
+
+[[test]]
+name = "phase8_graphical_test_room_contract"
+path = "tests/unit/rendering/phase8_graphical_test_room_contract.rs"
+
+[[test]]
+name = "phase9_presentation_primitives_contract"
+path = "tests/unit/input/phase9_presentation_primitives_contract.rs"
+
+[[test]]
+name = "phase10_local_loop_contract"
+path = "tests/unit/input/phase10_local_loop_contract.rs"
+
+[[test]]
+name = "phase11_combat_loop_contract"
+path = "tests/unit/input/phase11_combat_loop_contract.rs"
+
+[[test]]
+name = "phase12_combat_collision_contract"
+path = "tests/unit/combat/phase12_combat_collision_contract.rs"
+
+[[test]]
+name = "phase13_local_session_contract"
+path = "tests/unit/game/phase13_local_session_contract.rs"
+
+[[test]]
+name = "phase14_local_entity_lifecycle_contract"
+path = "tests/unit/game/phase14_local_entity_lifecycle_contract.rs"
+
+[[test]]
+name = "phase15_local_tile_world_contract"
+path = "tests/unit/game/phase15_local_tile_world_contract.rs"
+
+[[test]]
+name = "phase16_local_status_feedback_contract"
+path = "tests/unit/rendering/phase16_local_status_feedback_contract.rs"
+
+[[test]]
+name = "phase17_xbox_controller_contract"
+path = "tests/unit/input/phase17_xbox_controller_contract.rs"
+
+[[test]]
+name = "phase18_valdoth_content_integration"
+path = "tests/generation/overworld/phase18_valdoth_content_integration.rs"
+
+[[test]]
+name = "phase19_generated_expedition_contract"
+path = "tests/generation/overworld/phase19_generated_expedition_contract.rs"
+
+[[test]]
+name = "phase20_playable_generated_expedition_contract"
+path = "tests/unit/game/phase20_playable_generated_expedition_contract.rs"
+
+[[test]]
+name = "phase21_authored_encounter_plan_contract"
+path = "tests/generation/dungeons/phase21_authored_encounter_plan_contract.rs"
+
+[[test]]
+name = "phase22_authored_floor_population_contract"
+path = "tests/generation/dungeons/phase22_authored_floor_population_contract.rs"
+
+[[test]]
+name = "phase23_authored_combat_intent_contract"
+path = "tests/generation/dungeons/phase23_authored_combat_intent_contract.rs"
+
+[[test]]
+name = "phase24_kenney_asset_intake_contract"
+path = "tests/unit/assets/phase24_kenney_asset_intake_contract.rs"
+
+[[test]]
+name = "phase25_runtime_art_contract"
+path = "tests/unit/rendering/phase25_runtime_art_contract.rs"
+
+[[test]]
+name = "phase26_generated_expedition_actors_contract"
+path = "tests/unit/game/phase26_generated_expedition_actors_contract.rs"
+
+[[test]]
+name = "phase28_generated_actor_combat_contract"
+path = "tests/unit/game/phase28_generated_actor_combat_contract.rs"
+
+[[test]]
+name = "phase29_enemy_chase_ai_contract"
+path = "tests/unit/game/phase29_enemy_chase_ai_contract.rs"
+
+[[test]]
+name = "phase30_expedition_session_save_dto"
+path = "tests/unit/game/phase30_expedition_session_save_dto.rs"
+
+[[test]]
+name = "phase31_expedition_session_save_persistence"
+path = "tests/unit/game/phase31_expedition_session_save_persistence.rs"
+
+[[test]]
+name = "phase32_enemy_patrol_ai_contract"
+path = "tests/unit/game/phase32_enemy_patrol_ai_contract.rs"
+
+[[test]]
+name = "phase1_headless_smoke"
+path = "tests/headless/smoke/phase1_headless.rs"
+
+[[test]]
+name = "phase2_determinism"
+path = "tests/determinism/rng/phase2_determinism.rs"
+
+[[test]]
+name = "phase6_save_manifest"
+path = "tests/unit/save/phase6_save_manifest.rs"
+
+[[test]]
+name = "phase6_save_atomic_recovery"
+path = "tests/recovery/interrupted_write/phase6_save_atomic_recovery.rs"
+
+[[test]]
+name = "phase6_save_corruption"
+path = "tests/recovery/save_corruption/phase6_save_corruption.rs"
+
+[[test]]
+name = "phase7_platform_contract"
+path = "tests/unit/platform/phase7_platform_contract.rs"
+
+[dependencies]
+blake3 = "=1.8.7"
+getrandom = "=0.4.3"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.151"
+sdl3 = { version = "=0.18.4", default-features = false, features = ["use-pkg-config", "unsafe_textures"], optional = true }
+
+[features]
+default = []
+sdl3-platform = ["dep:sdl3"]
+
+[profile.release]
+panic = "abort"

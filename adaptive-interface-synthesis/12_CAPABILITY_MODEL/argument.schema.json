@@ -1,0 +1,132 @@
+{
+  "$id": "urn:ais:argument:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "enum": [
+        "store",
+        "store_true",
+        "store_false",
+        "count"
+      ]
+    },
+    "choices": {
+      "items": {
+        "type": [
+          "string",
+          "integer",
+          "number"
+        ]
+      },
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "control": {
+      "enum": [
+        "text_entry",
+        "numeric_entry",
+        "checkbox",
+        "choice_select",
+        "integer_spinner",
+        "repeatable_text",
+        "file_path"
+      ]
+    },
+    "default": {},
+    "default_is_explicit": {
+      "type": "boolean"
+    },
+    "emit_policy": {
+      "enum": [
+        "emit_when_action_state_differs_from_default",
+        "emit_required_or_nondefault_positional",
+        "emit_required_optional",
+        "omit_when_equal_to_default",
+        "emit_when_nonmissing"
+      ]
+    },
+    "evidence": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "flags": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "help": {
+      "type": "string"
+    },
+    "metavar": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mutually_exclusive_group_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "nargs": {
+      "type": [
+        "string",
+        "integer",
+        "null"
+      ]
+    },
+    "positional": {
+      "type": "boolean"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "section_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "value_type": {
+      "enum": [
+        "string",
+        "integer",
+        "number",
+        "boolean",
+        "path"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "flags",
+    "positional",
+    "required",
+    "value_type",
+    "action",
+    "default",
+    "default_is_explicit",
+    "choices",
+    "help",
+    "metavar",
+    "nargs",
+    "control",
+    "emit_policy",
+    "section_id",
+    "mutually_exclusive_group_id",
+    "evidence"
+  ],
+  "title": "AIS Argument v2",
+  "type": "object"
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+data/
+*.log
+.DS_Store
+coverage/
+release/
+*.zip
+# AI/source-zip workflow
+.vite/
+logs/
+*.sqlite
+*.db

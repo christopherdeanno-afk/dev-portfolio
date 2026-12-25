@@ -1,0 +1,391 @@
+# 02 — Norm, Difference, Exactness, and the Tate Obstruction
+
+This is presently the most important mathematical development in the project.
+
+## 1. Two canonical operators
+
+Given an involution
+
+\[
+\Theta^2=1
+\]
+
+on an abelian group \(A\), define
+
+\[
+\boxed{N=1+\Theta}
+\]
+
+and
+
+\[
+\boxed{D=1-\Theta}.
+\]
+
+`N` is the pair/norm operator:
+
+\[
+N(a)=a+\Theta a.
+\]
+
+`D` is the asymmetry/difference operator:
+
+\[
+D(a)=a-\Theta a.
+\]
+
+Because \(\Theta^2=1\),
+
+\[
+DN=(1-\Theta)(1+\Theta)=1-\Theta^2=0,
+\]
+
+and likewise
+
+\[
+ND=0.
+\]
+
+Therefore we obtain a 2-periodic chain complex:
+
+\[
+\boxed{
+\cdots
+\xrightarrow{N}A
+\xrightarrow{D}A
+\xrightarrow{N}A
+\xrightarrow{D}A
+\xrightarrow{N}A
+\xrightarrow{D}\cdots
+}
+\]
+
+This is not invented for ZEC; it is the standard algebra behind Tate cohomology for a \(C_2\) action. What is new here is the proposed ontological interpretation.
+
+## 2. Mirror invariance is not enough
+
+A complete totality \(R\) is mirror-invariant when
+
+\[
+\Theta R=R.
+\]
+
+Equivalently,
+
+\[
+DR=0,
+\]
+
+so
+
+\[
+R\in\ker D.
+\]
+
+But ZEC wants more than symmetry. It wants the symmetric totality to be entirely decomposable into paired contributions:
+
+\[
+R=N(U)=U+\Theta U
+\]
+
+for some \(U\in A\).
+
+Thus
+
+\[
+R\in\operatorname{im}N.
+\]
+
+Since \(DN=0\), every norm is mirror-invariant:
+
+\[
+\operatorname{im}N\subseteq\ker D.
+\]
+
+The converse does not always hold.
+
+That gap is where the theory becomes nontrivial.
+
+## 3. The obstruction group
+
+Define
+
+\[
+\boxed{
+\mathcal O_0(A,\Theta)
+=
+\frac{\ker D}{\operatorname{im}N}.
+}
+\]
+
+This is exactly
+
+\[
+\widehat H^0(C_2,A),
+\]
+
+the zeroth Tate cohomology group of the \(C_2\)-module \(A\).
+
+For a mirror-invariant totality \(R\), its ZEC obstruction is
+
+\[
+\boxed{
+\operatorname{Obs}(R)
+=
+[R]\in\widehat H^0(C_2,A).
+}
+\]
+
+Then
+
+\[
+\operatorname{Obs}(R)=0
+\]
+
+if and only if
+
+\[
+R=N(U)
+\]
+
+for some \(U\), i.e. the totality is exactly a sum of mirror pairs.
+
+### Candidate ZEC principle
+
+\[
+\boxed{
+R\in\ker(1-\Theta)
+\quad\text{and}\quad
+[R]=0\in\widehat H^0(C_2,A).
+}
+\]
+
+Or more compactly:
+
+\[
+\boxed{
+R\in\operatorname{im}(1+\Theta).
+}
+\]
+
+This is **norm-exactness**.
+
+## 4. The companion obstruction
+
+The other Tate group in the 2-periodic complex is
+
+\[
+\boxed{
+\mathcal O_{-1}(A,\Theta)
+=
+\frac{\ker N}{\operatorname{im}D}
+=
+\widehat H^{-1}(C_2,A).
+}
+\]
+
+An element \(a\in\ker N\) satisfies
+
+\[
+a+\Theta a=0.
+\]
+
+So it is already algebraically anti-invariant. The quotient asks whether every such anti-invariant object is a pure difference
+
+\[
+a=b-\Theta b.
+\]
+
+A nonzero \(\widehat H^{-1}\) therefore measures a second sort of residual: anti-invariant structure that cannot be resolved into an ordinary orientation difference.
+
+This may or may not acquire physical meaning later, but mathematically it is unavoidable once the \(C_2\) structure is taken seriously.
+
+## 5. Exact sequence interpretation
+
+The two operators alternate forever:
+
+\[
+\cdots\to A\overset{N}{\to}A\overset{D}{\to}A\overset{N}{\to}A\overset{D}{\to}A\to\cdots.
+\]
+
+If the sequence were exact everywhere, then
+
+\[
+\ker D=\operatorname{im}N
+\]
+
+and
+
+\[
+\ker N=\operatorname{im}D.
+\]
+
+All Tate obstruction groups would vanish.
+
+This suggests a stronger mathematical slogan for ZEC:
+
+\[
+\boxed{\text{Fundamental reality is Theta-exact.}}
+\]
+
+Not merely “the sum is zero,” but “every allowed global cycle has no unpaired homological residue.”
+
+## 6. Two-element mirror orbit
+
+Take
+
+\[
+A=\mathbb Ze_+\oplus\mathbb Ze_-
+\]
+
+with
+
+\[
+\Theta e_+=e_-,\qquad \Theta e_-=e_+.
+\]
+
+A general element is
+
+\[
+a=me_++ne_-.
+\]
+
+Mirror invariance requires \(m=n\), so
+
+\[
+\ker D=\mathbb Z(e_++e_-).
+\]
+
+But
+
+\[
+N(e_+)=e_++e_-,
+\]
+
+therefore
+
+\[
+\operatorname{im}N=\ker D.
+\]
+
+Hence
+
+\[
+\boxed{\widehat H^0(C_2,A)=0.}
+\]
+
+A pure two-branch mirror pair has no obstruction.
+
+## 7. Fixed self-mirror orbit
+
+Now take
+
+\[
+A=\mathbb Ze,
+\qquad
+\Theta e=e.
+\]
+
+Then
+
+\[
+D=0,
+\]
+
+so
+
+\[
+\ker D=\mathbb Ze.
+\]
+
+But
+
+\[
+N(e)=2e,
+\]
+
+so
+
+\[
+\operatorname{im}N=2\mathbb Ze.
+\]
+
+Therefore
+
+\[
+\boxed{
+\widehat H^0(C_2,A)
+\cong
+\mathbb Z/2\mathbb Z.
+}
+\]
+
+This is an important unexpected result.
+
+A primitive self-mirror object does **not** automatically count as zero. It can carry a mod-2 residual.
+
+Two copies do cancel in the norm sense:
+
+\[
+2e=N(e).
+\]
+
+Thus the mathematics predicts a possible distinction between:
+
+- ordinary pair cancellation: \(U+\Theta U\),
+- second-order cancellation of self-mirror sectors: \(U+U\).
+
+If ZEC's physical history category contains fixed points of \(\Theta\), the theory must decide whether these \(\mathbb Z_2\) residues are forbidden, doubled, or physically meaningful.
+
+## 8. Orbit theorem for the Tate obstruction
+
+For a free abelian module generated by a set on which \(\Theta\) acts as a permutation:
+
+- every two-element orbit contributes zero to \(\widehat H^0\),
+- every fixed orbit contributes one \(\mathbb Z_2\).
+
+Therefore, if there are \(f\) independent fixed primitive generators,
+
+\[
+\boxed{
+\widehat H^0(C_2,A)
+\cong
+(\mathbb Z/2\mathbb Z)^f.
+}
+\]
+
+The obstruction is purely 2-primary in this simplest setting.
+
+## 9. Generalization beyond pairs
+
+If the deepest symmetry were a finite group \(G\) rather than just \(C_2\), the norm operator generalizes to
+
+\[
+N_G(a)=\sum_{g\in G}g\cdot a.
+\]
+
+Then one could replace pair-neutrality with orbit-neutrality.
+
+For ZEC this is currently an extension, not a core assumption. The original ontology strongly motivates \(C_2\) because the central intuition is reversal: peak/trough, orientation/inverse, two opposite time arrows.
+
+Still, the generalized norm shows that the mathematics naturally permits neutral multiplets as well as pairs.
+
+## 10. Why this matters
+
+The equation
+
+\[
+U+\Theta U=0
+\]
+
+can always be imposed by definition in a quotient.
+
+The stronger question
+
+\[
+R\in\operatorname{im}(1+\Theta)?
+\]
+
+is a mathematical test.
+
+That distinction is essential. It gives us a route by which ZEC might eventually rule out candidate global structures rather than simply rename them zero.

@@ -1,0 +1,9 @@
+module: compliance-play-billing-rtdn
+title: "Play Billing RTDN"
+slug: play-billing-rtdn
+project_mode: solo
+status: INCOMPLETE
+finish_me: true
+integration_stub: /home/deanno/Desktop/GhostApper/Android_tripple_apps/android-three-app-suite/backend/google-play-compliance-stubs/play-billing-rtdn.stub.json
+source_project: /home/deanno/Desktop/GhostApper/compliance/compliance-play-billing-rtdn/app_scaffold
+primary_table: billing_notifications

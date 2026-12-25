@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "plugin_id": "bounded_black_box_challenger_v1",
+  "disabled_by_default": true,
+  "activation": ["ais behavioral-discover", "ais behavioral-preview", "ais synthesize-project --experimental-behavioral-challenger"],
+  "reason": "Experimental challenger evidence must not silently change accepted support or customer packages."
+}

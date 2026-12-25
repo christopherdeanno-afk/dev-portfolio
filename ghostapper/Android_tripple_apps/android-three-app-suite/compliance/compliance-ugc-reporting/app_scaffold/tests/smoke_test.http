@@ -1,0 +1,16 @@
+### health
+GET http://localhost:8080/health
+
+### create
+POST http://localhost:8080/api/compliance/ugc-reporting/records
+Content-Type: application/json
+
+{
+  "actorId": "user_001",
+  "payload": {
+    "event": "ugc report event"
+  }
+}
+
+### list
+GET http://localhost:8080/api/compliance/ugc-reporting/records

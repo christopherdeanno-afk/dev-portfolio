@@ -1,0 +1,6 @@
+{
+  "document": [
+    {"title": "Welcome", "slug": "welcome", "content": "# Welcome\n\nThis is local sample content.", "status": "published"},
+    {"title": "Draft note", "slug": "draft-note", "content": "Work in progress.", "status": "draft"}
+  ]
+}

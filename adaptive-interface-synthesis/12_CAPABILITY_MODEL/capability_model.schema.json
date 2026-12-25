@@ -1,0 +1,66 @@
+{
+  "$id": "urn:ais:capability-model:2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "evidence_summary": {
+      "type": "object"
+    },
+    "generated_at_utc": {
+      "type": "string"
+    },
+    "gui": {
+      "type": "object"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "model_version": {
+      "const": "0.2.0-dev2"
+    },
+    "operations": {
+      "items": {
+        "$ref": "urn:ais:operation:2"
+      },
+      "maxItems": 1,
+      "minItems": 1,
+      "type": "array"
+    },
+    "program": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object"
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "timestamp_policy": {
+      "const": "fixed_reproducible_package_timestamp_not_wall_clock"
+    },
+    "truth_status": {
+      "enum": [
+        "observed_static_surface_only",
+        "verified_bounded_help_surface"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "model_version",
+    "generated_at_utc",
+    "timestamp_policy",
+    "truth_status",
+    "program",
+    "operations",
+    "gui",
+    "safety",
+    "evidence_summary",
+    "limitations"
+  ],
+  "title": "AIS Capability Model v2",
+  "type": "object"
+}

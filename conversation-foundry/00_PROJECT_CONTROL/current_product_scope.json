@@ -1,0 +1,7 @@
+{
+  "pass": 10,
+  "status": "development_capabilities_only",
+  "product_capability_baseline": "pass_10_shared_gui_development_host",
+  "focus": "canonical host-agnostic React GUI plus constrained development/test host; production Tauri remains native target and uncompiled here",
+  "customer_product": "not packaged or released"
+}

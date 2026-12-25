@@ -4,6 +4,9 @@ A collection of independent software projects by Christopher Frye.
 Each subdirectory is a self-contained project with its own README, source
 code, and tests.
 
+**Hire me:** [Upwork — Christopher Frye](https://www.upwork.com/freelancers/~01c9595dd66a7f5229)
+Local-first apps, tools, and systems work — Rust, TypeScript, Python.
+
 ## Projects
 
 | Project | What it is | Stack |

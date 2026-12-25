@@ -22,7 +22,8 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: pip
       - run: python -m pip install --upgrade pip
-      - run: python -m pip install --no-build-isolation -e ".[dev]"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pip install setuptools wheel
       - run: python -m compileall -q src scripts tests
       - run: python -m pytest -vv -p no:cacheprovider
       - run: python scripts/audit_project_truth.py
@@ -40,7 +41,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: python -m pip install --upgrade pip
-      - run: python -m pip install --no-build-isolation -e ".[dev]"
+      - run: python -m pip install -e ".[dev]"
       - run: python -m ruff check .
       - run: python -m ruff format --check .
       - run: python -m mypy
@@ -56,7 +57,8 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: python -m pip install --upgrade pip
-      - run: python -m pip install --no-build-isolation -e ".[dev]"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pip install setuptools wheel
       - run: python scripts/package_release.py
       - name: Verify packaged release from fresh extraction
         shell: bash

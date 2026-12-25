@@ -832,7 +832,7 @@ def _handler_class(
                     f'<p class="muted">Returned {len(records)} records. Browser UI currently '
                     "displays up to 200 per page.</p><div class=\"table-wrap\"><table>"
                     f"<thead><tr><th>ID</th>{headers}<th>Actions</th></tr></thead>"
-                    f'<tbody>{"".join(rows) or "<tr><td colspan=\"99\">No records found.</td></tr>"}</tbody>'
+                    f"""<tbody>{''.join(rows) or '<tr><td colspan="99">No records found.</td></tr>'}</tbody>"""
                     "</table></div>"
                 )
                 self._send(HTTPStatus.OK, _page(application, entity.label, body))
